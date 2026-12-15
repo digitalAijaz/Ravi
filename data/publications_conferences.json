@@ -1,0 +1,957 @@
+{
+ "_format": "Each row: [number, authors, title, conference (full text from source), place, year]. Source: List of Publications_RAVI.pdf (2026-12-15).",
+ "conferences": [
+  [
+   1,
+   "A. Srivastava, V. Kumar and R. K. Gangwar",
+   "MATLAB-Based 3D Modeling and Comparative C–V/G–V Analysis of Gridded Pt/SiO2/Si and Pd–Au MOS Sensors for Temperature-Dependent Multi-Gas Detection",
+   "2026 International Conference on Intelligent and Smart Computing (iSmartComp), Gorakhpur, India, 2026, pp. 770-774",
+   "",
+   "2026"
+  ],
+  [
+   2,
+   "Anil Rajput, Sanghmitra, and Ravi Kumar Gangwar",
+   "A Wideband SIW Multi-Slot Antenna for 5G mmWave n258/n261 Band Applications",
+   "2026 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), IIM Nagpur campus, India, December 14 – 18, 2026",
+   "",
+   "2026"
+  ],
+  [
+   3,
+   "Nibash Kumar Sahu, and Ravi Kumar Gangwar",
+   "A Compact Wide-Band Circularly Polarized Wearable Antenna Using Polarization Rotating Metasurface",
+   "2026 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), IIM Nagpur campus, India, December 14 – 18, 2026",
+   "",
+   "2026"
+  ],
+  [
+   4,
+   "Divyanshi, and Ravi Kumar Gangwar",
+   "Design and Analysis of Lightweight Conformal Circularly Polarized Antenna for UAV Video Transmission",
+   "2026 IEEE Space, Aerospace and Defence Conference (SPACE), Sheraton Grand Bengaluru Whitefield Hotel & Convention Center, Bangalore, India, 19-21 July 2026",
+   "",
+   "2026"
+  ],
+  [
+   5,
+   "Aks Raj, Ashutosh Kumar, Ravi Kumar Gangwar and P.M. Sarun",
+   "An Ultrawideband Meta-Absorber for the UAV Based Mining Applications in Q, E and W Bands",
+   "IEEE International Conference on Electrical, Electronics, Communication and Computers (ELEXCOM’25), December 20-22, 2025, IIT(ISM) Dhanbad",
+   "",
+   "2025"
+  ],
+  [
+   6,
+   "Kundan Kumar Suman, Aks raj, Varun Chaudhary, and Ravi Kumar Gangwar",
+   "Design and Experimental Validation of a Wideband Antipodal Vivaldi Antenna Array for Drone/UAV Neutralization System",
+   "National Conference on Communications (NCC) 2026, at Indian Institute of Technology Hyderabad, INDIA, 26 February-1 March 2026",
+   "",
+   "2026"
+  ],
+  [
+   7,
+   "Ashok Kumar Sahu, and Ravi Kumar Gangwar",
+   "Cross and Four Quadrant Planar-Based Reconfigurable Intelligent Surface for Multiband",
+   "2025 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), International Convention Centre, Grand Hyatt Bolgatty, Kochi, India, December 14 – 18, 2025",
+   "",
+   "2025"
+  ],
+  [
+   8,
+   "Sanghmitra, Ravi Kumar Gangwar, and R K Chaudhary",
+   "Design of a Wideband Multi-Beam Dielectric Resonator Antenna Array for Millimeter-Wave Applications",
+   "2025 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), International Convention Centre, Grand Hyatt Bolgatty, Kochi, India, December 14 – 18, 2025",
+   "",
+   "2025"
+  ],
+  [
+   9,
+   "Nibash Kumar Sahu, and Ravi Kumar Gangwar",
+   "Zeroth-Order Mode Operated via-Free Metasurface Inspired Miniaturized Circularly Polarized Wearable Antenna",
+   "2025 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), International Convention Centre, Grand Hyatt Bolgatty, Kochi, India, December 14 – 18, 2025",
+   "",
+   "2025"
+  ],
+  [
+   10,
+   "Divyanshi, and Ravi Kumar Gangwar",
+   "Wideband Conformal MIMO 5G Antenna System for Millimeter-Wave Vehicle-To-Everything (V2X) Communications",
+   "2024 IEEE Asia-Pacific Conference on Applied Electromagnetics, LANGKAWI, MALAYSIA, 21-23 December 2024",
+   "",
+   "2024"
+  ],
+  [
+   11,
+   "Anil Kumar, and Ravi Kumar Gangwar",
+   "Electronically Reconfigurable Band Pass Filter for Vehicular Application",
+   "2024 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Hyderabad International Convention Centre (HICC), Hyderabad, India, December 09 – 13, 2024",
+   "",
+   "2024"
+  ],
+  [
+   12,
+   "Sanghmitra, Tripta Kumari, Ravi Kumar Gangwar, and R K Chaudhary",
+   "Investigation of Dual-Band Dual-Sense Circularly Polarized MIMO DRA for 5G Millimetre Wave Applications",
+   "2024 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Hyderabad International Convention Centre (HICC), Hyderabad, India, December 09 – 13, 2024",
+   "",
+   "2024"
+  ],
+  [
+   13,
+   "Amit Kr. Pandey, Sushmita Kumari, Kundan Kumar Suman, Ravi Kumar Gangwar and Raghvendra Kumar Chaudhary",
+   "A Low-Profile SIW-Based Self-Diplexing Antenna for DSRC and WiFi Applications in Vehicular Connectivity",
+   "2024 Asia-Pacific Microwave Conference, November 17 - 20, 2024 - Bali, Indonesia. (Accepted)",
+   "",
+   "2024"
+  ],
+  [
+   14,
+   "Manish Kumar Rauniyar, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "A High-Performance Conformal Antipodal Vivaldi Antenna for Imaging Applications",
+   "6th URSI Regional Conference on Radio Science (URSI-RCRS 2024), Bhimtal, India, from October 22-25, 2024. (Accepted)",
+   "",
+   "2024"
+  ],
+  [
+   15,
+   "Anil Kumar, Sanghmitra, and Ravi Kumar Gangwar",
+   "A Circularly Polarized Cylindrical Dielectric Resonator Filtenna for Vehicular Applications",
+   "6th URSI Regional Conference on Radio Science (URSI-RCRS 2024), Bhimtal, India, from October 22-25, 2024",
+   "",
+   "2024"
+  ],
+  [
+   16,
+   "Karthik Gugulothu, Amit Kr. Pandey, Akash Deep Singh, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "High Gain Wideband 2×8 SIW-Based Antenna Array for Futuristic 6G Applications at W-Band",
+   "2024 IEEE Space, Aerospace and Defence Conference (SPACE), Sheraton Grand Bengaluru Whitefield Hotel & Convention Center, Bangalore, India, from July 22-24, 2024. (Accepted)",
+   "",
+   "2024"
+  ],
+  [
+   17,
+   "Kundan Kumar Suman, Ravi Kumar Gangwar, Tripta Kumari and Veer Singh Gangwar",
+   "High-Gain SIW Antenna with Ridge Gap Waveguide Feed for W-Band Applications",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023",
+   "",
+   "2023"
+  ],
+  [
+   18,
+   "Sanghmitra, Ravi Kumar Gangwar, and R K Chaudhary",
+   "Circularly Polarized Perturbated Dielectric Resonator MIMO Antenna Coupled with sectored Ring-shape Feeding for mmWave Applications",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023",
+   "",
+   "2023"
+  ],
+  [
+   19,
+   "Divyanshi, Tripta Kumari, and Ravi Kumar Gangwar",
+   "Compact Circularly Polarized Conformal Square -Ring Slot Based Antenna for Reliable Vehicular Connectivity",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023. (Accepted)",
+   "",
+   "2023"
+  ],
+  [
+   20,
+   "Milind Yadav, Sachin Maithani, Vivek Sangwan, and Ravi Kumar Gangwar",
+   "Dual-Band Full-Duplex Compact Antenna for DSRC and V2V Application",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023. (Accepted)",
+   "",
+   "2023"
+  ],
+  [
+   21,
+   "Aks Raj, Ravi Kumar Gangwar, and R K Chaudhary",
+   "A Conformal Wideband Metamaterial Absorber Integrated with Chip Resistor for Microwave Shielding in C and X band Applications",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023. (Accepted)",
+   "",
+   "2023"
+  ],
+  [
+   22,
+   "Manish Kumar Rauniyar, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "Design and Performance Evaluation of a Wideband Conformal AVA on a Dielectric Cylinder for Airborne Applications",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023. (Accepted)",
+   "",
+   "2023"
+  ],
+  [
+   23,
+   "Tripta Kumari, Ravi Kumar Gangwar, and and R K Chaudhary",
+   "Intrinsic Isolation in SIW-based MIMO Antenna for 5G mmWave Applications",
+   "2023 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), The Forum Celebration Centre and Wyndham Hotel, Ahmedabad, 10-14 December 2023. (Accepted)",
+   "",
+   "2023"
+  ],
+  [
+   24,
+   "Kundan Kumar Suman, Ravi Kumar Gangwar, Veer Singh Gangwar. And A K Singh",
+   "Dual Band Antenna Array for Concurrent Shared Aperture Operation",
+   "2022 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Hotel Leela Bhartiya, Banglore, 12-15 December 2022",
+   "",
+   "2022"
+  ],
+  [
+   25,
+   "Amit Kumar Pandey, Nikesh Kr. Sahu, Ravi Kumar Gangwar and Raghvendra Kumar Chaudhary",
+   "A Triple-Band mm-Wave SIW Antenna for 5G Applications",
+   "2022 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Hotel Leela Bhartiya, Banglore, 12-15 December 2022",
+   "",
+   "2022"
+  ],
+  [
+   26,
+   "Manish Kumar Rauniyar, Kundan Kumar Suman, Nikesh Kr. Sahu. and Ravi Kumar Gangwar",
+   "Compact Triple Band Circularly Polarized Dielectric Resonator Antenna for Positioning and Navigational Application",
+   "2022 IEEE Microwaves, Antennas, and Propagation Conference (MAPCON), Hotel Leela Bhartiya, Banglore, 12-15 December 2022",
+   "",
+   "2022"
+  ],
+  [
+   27,
+   "Ravi Kumar Agrahari, Rahul Singh, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "Broadband Conformal frequency independent Antenna for Airborne Applications",
+   "URSI Regional conference Radio Science (URSI-RCRS 2022), IIT Indore, 01-04 December 2022",
+   "",
+   "2022"
+  ],
+  [
+   28,
+   "Poonam Kumari, Ravi Kumar Gangwar, and Raghvendra Kumar Chaudhary",
+   "A Two-Step Stair Shaped Dielectric Resonator Antenna with AMC for UWB Applications",
+   "URSI Regional conference Radio Science (URSI-RCRS 2022), IIT Indore, 01-04 December 2022",
+   "",
+   "2022"
+  ],
+  [
+   29,
+   "Virendra Kumar, Shreeshail ., Srinivas D, Pramod Kumar, K Sreenivasulu, Beenamole KS and Ravi Kumar Gangwar",
+   "Demonstration of X-Band Wideband Scanning Using Hybrid Beam Steering Components",
+   "2022 IEEE International Symposium on Phased Array Systems & Technology (PAST), 11–14 October 2022, The Westin Waltham Boston, Waltham, Massachusetts, USA",
+   "",
+   "2022"
+  ],
+  [
+   30,
+   "Virendra Kumar, Shreeshail ., Srinivas D, Pramod Kumar, K Sreenivasulu, Beenamole KS and Ravi Kumar Gangwar",
+   "High-Performance S-Band Dual Transmit/Receive Module for Active Phased Array Radar",
+   "2022 IEEE International Symposium on Phased Array Systems & Technology (PAST), 11–14 October 2022, The Westin Waltham Boston, Waltham, Massachusetts, USA",
+   "",
+   "2022"
+  ],
+  [
+   31,
+   "T. Kumari, K. K. Suman, P. Kumari, R. K. Gangwar and R. K. Chaudhary",
+   "DR Based Compact MIMO Antenna with Resistor-loaded DGS",
+   "2022 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI), 2022, pp. 1180-1181",
+   "",
+   "2022"
+  ],
+  [
+   32,
+   "P. Kumari, T. Kumari, K. K. Suman, R. K. Gangwar and R. K. Chaudhary",
+   "A Circularly Polarized Sub-6 GHz MIMO Antenna for 5G Applications",
+   "2022 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI), 2022, pp. 1186-1187",
+   "",
+   "2022"
+  ],
+  [
+   33,
+   "K. K. Suman, P. Ashwin, R. K. Gangwar and V. S. Gangwar",
+   "Dual-Band Shared-Aperture Antenna Array for High Gain Applications",
+   "2021 XXXIVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS), 2021, pp. 1-4, doi: 10.23919/URSIGASS51995.2021.9560601",
+   "",
+   "2021"
+  ],
+  [
+   34,
+   "V. Kumar, Shreeshail, U. S. Pandey, K. S. Beenamole and R. K. Gangwar",
+   "Low-Cost Hybrid Beamforming Network for 2-D Multi-Beams in Active Phased Array Antenna",
+   "2021 XXXIVth General Assembly and Scientific Symposium of the International Union of Radio Science (URSI GASS), 2021, pp. 1-4, doi: 10.23919/URSIGASS51995.2021.9560328",
+   "",
+   "2021"
+  ],
+  [
+   35,
+   "Jayshri Kulkarni Swapnita Dhabre, Shailesh Kulkarni",
+   "Chow-Yen Desmond Sim, Ravi Kumar Gangwar, and Korhan Cengiz, Six-Port Symmetrical CPW-Fed MIMO Antenna for futuristic Smartphone Devices",
+   "2021 6th International Conference for Convergence in Technology (I2CT) Pune, India. Apr 02-04, 2021",
+   "",
+   "2021"
+  ],
+  [
+   36,
+   "Tarun Prakash, R K Chaudhary, and Ravi Kumar Gangwar",
+   "Quad-Beam Octa Cross-Slotted Pattern Reconfigurable Antenna for 5.8 GHz Band Application",
+   "2020 50th European Microwave Conference (EuMC), January 2021",
+   "",
+   "2021"
+  ],
+  [
+   37,
+   "Kapil Gangwar, Jérôme Tissier, Ravi K. Gangwar",
+   "Dielectric resonator based rectenna for multi-band RF harvesting applications",
+   "2020 IEEE International Symposium on Antennas and Propagation and North American Radio Science Meeting (APS-URSI 2020), July 6-11,2020 Canada",
+   "",
+   "2020"
+  ],
+  [
+   38,
+   "Yatendra Kumar, Ravi Kumar Gangwar, Binod Kumar Kanaujia",
+   "Circularly Polarized Monopole Antenna with Modified Ground structure",
+   "2020 URSI Regional Conference on Radio Science (URSI-RCRS), February 10-12,2020, IIT(BHU) Varanasi",
+   "",
+   "2020"
+  ],
+  [
+   39,
+   "J. K. Modi , K. K. Suman , R. K. Gangwar and V. S. Gangwar",
+   "Investigation on Realistic Synthesis Approach for Shaped Beam Patterns and its validation through EM Simulation study",
+   "International Conference on Electronics, Computing and Communication Technologies, (CONECCT 2020), July 2-4,2020 Bangalore , India",
+   "",
+   "2020"
+  ],
+  [
+   40,
+   "K. K. Suman, A. Kumar R, J. K. Modi , R. K. Gangwar, and V. S. Gangwar",
+   "Novel Synthesis of Shared Aperture Antenna Array Exploiting Concurrently Serving Radiators for Individual Functionality",
+   "International Conference on Electronics, Computing and Communication Technologies, (CONECCT 2020), July 2-4,2020 Bangalore , India",
+   "",
+   "2020"
+  ],
+  [
+   41,
+   "Vasudeva Reddy Ramireddy, Mohammad Ameen, Raghvendra Kumar Chaudhary and Ravi Kumar Gangwar",
+   "Compact Wideband Circularly Polarized Rectangular DRA with Right Angled Conformal Strip Feed",
+   "2nd Indian Conference on Antennas & Propagation (InCAP2019), December 19-22, 2019 | Ahmedabad, India",
+   "",
+   "2019"
+  ],
+  [
+   42,
+   "Virendra Kumar, Ravi Kumar Gangwar and Sreejith. C A.",
+   "Design Investigation of Leaky Coaxial Cable as Coupler for Active Phased Array Calibration",
+   "2nd Indian Conference on Antennas & Propagation (InCAP2019), December 19-22, 2019 | Ahmedabad, India",
+   "",
+   "2019"
+  ],
+  [
+   43,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Dual Segment Dielectric Resonator Antenna for Microwave Applications",
+   "2019 4th International Conference on Computing, Communications and Security (ICCCS-2019), Rome, Italy, 10-12 October, 2019",
+   "",
+   "2019"
+  ],
+  [
+   44,
+   "Nikesh Kumar Sahu, Gourab Das and Ravi Kumar Gangwar",
+   "Dielectric Resonator Based MIMO Antenna with circular polarization diversity for WiMAX Applications",
+   "Progress in Electromegnetic Research Symposium, Faculty of Engineering of the University of Rome \"La Sapienza\" Rome, Italy, 17-20 June, 2019",
+   "",
+   "2019"
+  ],
+  [
+   45,
+   "Gourab Das, Nikesh Kumar Sahu, Anand Sharma and Ravi Kumar Gangwar",
+   "Dual Band four element MIMO Dielectric Resonator Antenna for WLAN/WiMAX Applications",
+   "Progress in Electromegnetic Research Symposium, Faculty of Engineering of the University of Rome \"La Sapienza\" Rome, Italy, 17-20 June, 2019",
+   "",
+   "2019"
+  ],
+  [
+   46,
+   "J. K. Modi, R. K. Gangwar, P. Ashwin and V. S. Gangwar",
+   "An Efficious Strategy for the Synthesis of Large Arrays Thinning with Low PSLL",
+   "2019 International Conference on Wireless Communications Signal Processing and Networking (WiSPNET), 21-23 March 2019, Chennai, India, 2019, pp. 41-43",
+   "",
+   "2019"
+  ],
+  [
+   47,
+   "Yatendra Kumar, Ravi Kumar Gangwar and B. K. Kanaujia",
+   "Circularly Polarized inverted F-Shaped Antenna with asymmetrically F-Shape slotted Modified Ground Plane",
+   "IEEE-INAE Workshop on Electromagnetics 2018 (IIWE 2018), December 6-8, 2018, Mascot Hotel, Trivandrum",
+   "",
+   "2018"
+  ],
+  [
+   48,
+   "Sachin Kalraiya, Mohammad Ameen, Raghvendra Kumar Chaudhary and Ravi Kumar Gangwar",
+   "Compact Dual Band Ultra-thin Conformal Absorber for C-band Application",
+   "IEEE-INAE Workshop on Electromagnetics 2018 (IIWE 2018), December 6-8’2018, Mascot Hotel, Trivandrum",
+   "",
+   "2018"
+  ],
+  [
+   49,
+   "Tripta Kumari, Gourab Das, Ravi Kumar Gangwar and Kundan Kumar Suman",
+   "Dielectric Resonator based 2-port dual band Antenna for MIMO Applications",
+   "IEEE-INAE Workshop on Electromagnetics 2018 (IIWE 2018), December 6-8’2018, Mascot Hotel, Trivandrum",
+   "",
+   "2018"
+  ],
+  [
+   50,
+   "Gourab Das, Nikesh Sahu and Ravi Kumar Gangwar",
+   "Pattern Diversity Based Double Sided Dielectric Resonator Antenna for MIMO Applications",
+   "IEEE Indian Conference on Antenna and Propagation (InCAP 2018), Hyderabad, India, 16-19 December, 2018",
+   "",
+   "2018"
+  ],
+  [
+   51,
+   "Juhi Kumari Modi, Ravi Kumar Gangwar, Ashwin. P, V. S. Gangwar, A. K. Singh and S. P. Singh",
+   "Investigation on Novel Synthesis Approach for Thinned Planar Arrays Employing Modified GA Optimizer",
+   "IEEE Internatioinal Microwabe and RF conference (IMaRC 2018), 28-30 November 2018, Kolkata",
+   "",
+   "2018"
+  ],
+  [
+   52,
+   "Sachin Kalraiya, Mohammad Ameen, Raghvendra Kumar Chaudhary and Ravi Kumar Gangwar",
+   "Polarization Independent Conformal Metamaterial Absorber using Modified Resonators for Dual Band Applications",
+   "IEEE Internatioinal Microwabe and RF conference (IMaRC 2018), 28-30 November 2018, Kolkata",
+   "",
+   "2018"
+  ],
+  [
+   53,
+   "Rishi Kashyap, Verandra Kumar, Ravi Kumar Gangwar, Prashant Vasistha and Ravindra Kumar",
+   "RCS Analysis of scaled down chaff clouds using Ansys ED (HFSS) to understand the behaviour of real time model",
+   "IEEE Internatioinal Microwabe and RF conference (IMaRC 2018), 28-30 November 2018, Kolkata",
+   "",
+   "2018"
+  ],
+  [
+   54,
+   "Ravi Kumar Gangwar, Anand Sharma, Gourab Das, Abhishek Kumar Sukhija and G.S. Reddy",
+   "Dual-Mode Dual-Band Modified Slot Coupled Cylindrical Dielectric Resonator Antenna",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   55,
+   "Surbhi Gupta, Anand Sharma and Ravi Kumar Gangwar",
+   "Dual-Mode Slot Coupled Ring Dielectric Resonator Antenna with Diversified Radiation Characteristics",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   56,
+   "Gourab Das and Ravi Kumar Gangwar",
+   "A High Isolation MIMO Cylindrical Dielectric Resonator Antenna for 4G Applications",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   57,
+   "Tripta Kumari, Gourab Das and Ravi Kumar Gangwar",
+   "Wideband Multi-segment Dielectric Resonator Antenna for MIMO Applications",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   58,
+   "Virendra Kumar, U.S. Pandey, Sreenivasulu K. and Ravi Kumar Gangwar",
+   "Estimation of Pattern Degradation Due to Mutual Coupling and Edge effect in Finite Array",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   59,
+   "Nikesh Kumar Sahu, Ravi Kumar Gangwar and Poonam Kumari",
+   "Dielectric Resonator Based Circularly Polarized MIMO Antenna for WLAN Applications",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   60,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Compact Two-Element Cylindrical Dielectric Resonator Antenna Array for Quad-Band Applications",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   61,
+   "K Yetish Reddy, Bharath Kumar R, Jijenth M, V S Gangwar, K K Suman, and R K Gangwar",
+   "An Expeditious Synthesis of Thinned Planar Antenna Array by Exploitation of Multi-Objective Optimization Technique",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   62,
+   "Kundan Kumar Suman,Ashwin P,Allen V Miranda, V S Gangwar , R K Gangwar",
+   "An Optimization Technique Utilizing Genetic Algorithm for the Synthesis of Large Thinned Planar Antenna Array with Low Peak Side Lobe Level",
+   "3rd International Conference on Microwave and Photonics, IIT(ISM) Dhanbad, India, 09-11 February, 2018",
+   "",
+   "2018"
+  ],
+  [
+   63,
+   "Gourab Das, Nikesh Kumar Sahu, Anand Sharma and Ravi Kumar Gangwar",
+   "Wideband MIMO Hybrid Cylindrical Dielectric Resonator Antenna with Improved Diversity Performanc",
+   "2017 IEEE Conference on Antenna Measurements & Applications (CAMA), AIST,Ibaraki, Tsukuba, Japan, 04-06 December, 2017",
+   "",
+   "2017"
+  ],
+  [
+   64,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Design of a Dual-Polarized Triple-Band Hybrid MIMO Antenna for WLAN/WiMAX Applications",
+   "2017 IEEE Conference on Antenna Measurements & Applications (CAMA), AIST.Ibaraki, Tsukuba, Japan, 04-06 December, 2017",
+   "",
+   "2017"
+  ],
+  [
+   65,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Tri-Band Ring Dielectric Resonator Based Integrated Antenna for WLAN/WiMAX Applications",
+   "2017 IEEE Conference on Antenna Measurements & Applications (CAMA), AIST.Ibaraki, Tsukuba, Japan, 04-06 December, 2017",
+   "",
+   "2017"
+  ],
+  [
+   66,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Dual Conformal Strip fed Cylindrical Dielectric Resonator Antenna for Circular Polarization",
+   "2017 IEEE Conference on Antenna Measurements & Applications (CAMA), AIST.Ibaraki, Tsukuba, Japan, 04-06 December, 2017",
+   "",
+   "2017"
+  ],
+  [
+   67,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Dual-band Dual-polarized Hybrid Cylindrical Dielectric Resonator Antenna for Wireless Applications",
+   "38th Progress In Electromagnetics Research Symposium, St. Petersburg, Russia, 21-25 May, 2017",
+   "",
+   "2017"
+  ],
+  [
+   68,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "A Single Cylindrical Dielectric Resonator Based MIMO Antenna System for WiMAX Applications",
+   "38th Progress In Electromagnetics Research Symposium, St. Petersburg, Russia, 21-25 May, 2017",
+   "",
+   "2017"
+  ],
+  [
+   69,
+   "Pinku Ranjan, Anand Sharma and Ravi Kumar Gangwar",
+   "Experimental Investigation on Probe Feed Equilateral Triangular Dielectric Resonator Antenna for 5.8 GHz ISM Band (IEEE 802.11)",
+   "38th Progress In Electromagnetics Research Symposium, St. Petersburg, Russia, 21-25 May, 2017",
+   "",
+   "2017"
+  ],
+  [
+   70,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly Polarized Rectangular Dielectric Resonator Antenna Fed by Rectangular Patch Microstrip Line",
+   "10th Annual International Conference ATMS – 2017, held at Hydrabad, India, 7-8 February, 2016, pp 113-116",
+   "",
+   "2016"
+  ],
+  [
+   71,
+   "Anand Sharma, Pinku Ranjan and Ravi Kumar Gangwar",
+   "Dual band dual polarized hexagon shaped aperture coupled hybrid cylindrical dielectric resonator antenna for WLAN/WiMAX applications",
+   "10th Annual International Conference ATMS – 2017, held at Hydrabad, India, 7-8 February, 2016, pp 226-228",
+   "",
+   "2016"
+  ],
+  [
+   72,
+   "Gourab Das, Pinku Ranjan, Anand Sharma and Ravi Kumar Gangwar",
+   "A Dual port MIMO cylindrical dielectric resonator antenna for ISM band applications",
+   "10th Annual International Conference ATMS – 2017, held at Hydrabad, India, 7-8 February, 2016, pp 186-189",
+   "",
+   "2016"
+  ],
+  [
+   73,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Tri sector cylindrical dielectric resonator antenna with multi-segment approach for bandwidth enhancement",
+   "10th Annual International Conference ATMS – 2017, held at Hydrabad, India, 7-8 February, 2016, pp 175-178",
+   "",
+   "2016"
+  ],
+  [
+   74,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Asymmetrical Annular Shape Microstrip Line Fed Staked Cylindrical Dielectric Resonator Antenna for UWB Application",
+   "Asia Pacific Microwave Conference (APMC 2016) 5th - 9th December, 2016, New Delhi, India",
+   "",
+   "2016"
+  ],
+  [
+   75,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Investigation on Triple band Hybrid Cylindrical Dielectric Resonator Antenna with Reduction in Cross Polarization and Hybrid Mode Excitation",
+   "Asia Pacific Microwave Conference (APMC 2016) 5th - 9th December, 2016, New Delhi, India",
+   "",
+   "2016"
+  ],
+  [
+   76,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "A High Isolation Cylindrical Dielectric Resonator Antenna for MIMO Application",
+   "11th International Conference on Industrial and Information Systems (ICIIS 2016), pp.118-122, 3-4 December 2016 held at IIT Roorkee, India",
+   "",
+   "2016"
+  ],
+  [
+   77,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Tri-Band Cylindrical Dielectric Resonator Antenna with Novel Microstrip Line Feed for WiMAX/WLAN Applications",
+   "11th International Conference on Industrial and Information Systems (ICIIS 2016), pp. 123-127, 3-4 December 2016 held at IIT Roorkee, India",
+   "",
+   "2016"
+  ],
+  [
+   78,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Conformal Strip Fed Circularly Polarized Cylindrical Dielectric Resonator Antenna With Modified Wilkinson Power Divider",
+   "11th International Conference on Industrial and Information Systems (ICIIS 2016), pp. 345-348, 3-4 December 2016 held at IIT Roorkee, India",
+   "",
+   "2016"
+  ],
+  [
+   79,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Two Elements Dual Segment Cylindrical Dielectric Resonator Antenna Array with Annular Shaped Microstrip Feed",
+   "Twenty Second National Conference on Communications : NCC 2016, held at IIT Guwahati, India, 4-6 March, 2016",
+   "",
+   "2016"
+  ],
+  [
+   80,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Quad-Band Dual-Polarized Cylindrical Dielectric Resonator Antenna for WiMAX/WLAN Applications",
+   "9th Annual International Conference ATMS – 2016, held at Goa, India, 1-3 February, 2016, pp 212-213",
+   "",
+   "2016"
+  ],
+  [
+   81,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Four Element Cylindrical Dielectric Resonator Antenna Array with Annular Shaped Microstrip Feed",
+   "9th Annual International Conference ATMS – 2016, held at Goa, India, 1-3 February, 2016, pp 268-273",
+   "",
+   "2016"
+  ],
+  [
+   82,
+   "Piyuesh Okas, Anand Sharma and Ravi Kumar Gangwar",
+   "Semicircular Microstrip Antenna with Concentric Elliptical slot for Super Wideband Application",
+   "9th Annual International Conference ATMS – 2016, held at Goa, India, 1-3 February, 2016, pp 274-276",
+   "",
+   "2016"
+  ],
+  [
+   83,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly Polarized Cylindrical Dielectric Resonator Antenna fed with Modified Wilkinson Power Divider",
+   "9th Annual International Conference ATMS – 2016, held at Goa, India, 1-3 February, 2016, pp 277-280",
+   "",
+   "2016"
+  ],
+  [
+   84,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Dual Segment Split Cylindrical sector Dielectric Resonator Antenna for X-band application",
+   "9th Annual International Conference ATMS – 2016, held at Goa, India, 1-3 February, 2016, pp 86-89",
+   "",
+   "2016"
+  ],
+  [
+   85,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Quad-Band Hybrid Ring Shape Dielectric Resonator Antenna for WiMAX/WLAN Applications",
+   "2nd URSI Regional Conference on Radio Science, held at JNU, New Delhi, India, 16-19 November, 2015",
+   "",
+   "2015"
+  ],
+  [
+   86,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Tri-Band Dual Segment Ring Dielectric Resonator Antenna for WiMAX/ WLAN Applications",
+   "2nd International Conference on Microwave and Photonics, held at ISM, Dhanbad, India, 11-13 December, 2015",
+   "",
+   "2015"
+  ],
+  [
+   87,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Quad-Band Cylindrical Dielectric Resonator Antenna for WiMAX/WLAN Applications",
+   "6th International Conference on Computers and Devices for Communication (CODEC-2015), held at Kolkata, India, 16-18 December, 2015",
+   "",
+   "2015"
+  ],
+  [
+   88,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Triple Band Hybrid Cylindrical Dielectric Resonator Antenna for WiMAX/WLAN Applications",
+   "5th IEEE Applied Electromagnetics Conference (AEMC-2015), held at IIT, Guwahati, India, 18-21 December, 2015",
+   "",
+   "2015"
+  ],
+  [
+   89,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Analysis of Triangular Shaped Dielectric Resonator Antenna Using FDTD Method",
+   "IEEE International Conference on Computational Electromagnetics (ICCEM) 2015,City University of Hong Kong, Hong Kong 02-05 Feb. 2015",
+   "",
+   "2015"
+  ],
+  [
+   90,
+   "Ravi Kumar Gangwar, Anand Sharma, Ashana Tayal and D H B Roshan",
+   "Wideband Dual Segment Cylindrical Dielectric Resonator Antenna with Annular Shaped Feed",
+   "Antenna Testing and Measurement Society (ATMS-2015), Banglore, 03-04 Feb 2015",
+   "",
+   "2015"
+  ],
+  [
+   91,
+   "Gourab Das, Ravi Kumar Gangwar",
+   "Two Element Cylindrical Dielectric Resonator Antenna Array With with Annular Shaped Feed",
+   "Antenna Testing and Measurement Society (ATMS-2015), Banglore, 03-04 Feb 2015",
+   "",
+   "2015"
+  ],
+  [
+   92,
+   "A. K. Singh, Ravi Kumar Gangwar and B.K. Kanaujia",
+   "Circular patch loaded Annular Ring Microstrip Antenna using L-Probe Feed",
+   "Antenna Testing and Measurement Society (ATMS-2015), Banglore, 03-04 Feb 2015",
+   "",
+   "2015"
+  ],
+  [
+   93,
+   "Anshul Gupta, Ravi Kumar Gangwar",
+   "FDTD Analysis of Conformal Strip Excited Rectangular Dielectric Resonator Antenna Array",
+   "International Symposium on Antennas and Propagation (APSYM 2014), Cochin University of Science & Technology, Kochi, India, December 17 – 19, 2014",
+   "",
+   "2014"
+  ],
+  [
+   94,
+   "Gourab Das, Ravi Kumar Gangwar",
+   "Two Element Ring Dielectric Resonator Antenna Array With Defected Ground Structure",
+   "International Symposium on Antennas and Propagation (APSYM 2014), Cochin University of Science & Technology, Kochi, India, December 17 – 19, 2014",
+   "",
+   "2014"
+  ],
+  [
+   95,
+   "Vipul Ranjan Kahushik, Ravi Kumar Gangwar",
+   "Low Profile Four Element Conical Dielectric Resonator Antenna for Wideband Applications",
+   "International Symposium on Antennas and Propagation (APSYM 2014), Cochin University of Science & Technology, Kochi, India, December 17 – 19, 2014",
+   "",
+   "2014"
+  ],
+  [
+   96,
+   "Pinku Ranjan and R. K. Gangwar",
+   "Four element Quarter Split cylindrical dielectric resonator antenna for Wireless Application",
+   "The 8th European Conference on Antennas and Propagation (IEEE APS/URSI-2014), pp. 1946-1947, 6-11 July 2014 Memphis, TN, USA",
+   "",
+   "2014"
+  ],
+  [
+   97,
+   "A. K. Singh, Ravi Kumar Gangwar and Binod K. Kanaujia",
+   "Cavity Backed Annular Ring Microstrip Antenna Loaded with Concentric Circular Patch",
+   "International Conference on Antennas and Propagation and USNC-URSI Radio Science Meeting (EuCAP-2014), Hague, Netherlands, 6-11 April 2014",
+   "",
+   "2014"
+  ],
+  [
+   98,
+   "Pinku Ranjan and R. K. Gangwar",
+   "Three element cylindrical sector dielectric resonator antenna for wide band Monopole like Radiation",
+   "The 8th European Conference on Antennas and Propagation (EuCAP-2014), pp. 3846-3849, 6-11 April 2014 Hague, Netherlands",
+   "",
+   "2014"
+  ],
+  [
+   99,
+   "Sudhir Bhaskar, Ravi Kumar Gangwar and S. P. Singh",
+   "Simulation Study On H-Shaped Log Periodic Microstrip Antenna Array",
+   "Antenna Testing and measurement society (ATMS-2014), Chennai, 10-12 Feb 2014",
+   "",
+   "2014"
+  ],
+  [
+   100,
+   "Ravi Kumar Gangwar, Abishek Aigel and Pinku Ranjan",
+   "Four element dual segment Triangular dielectric resonator antenna for wideband Application",
+   "Antenna Testing and Measurement Society (ATMS-2014), Chennai, 10-12 Feb 2014",
+   "",
+   "2014"
+  ],
+  [
+   101,
+   "Pinku Ranjan and R. K. Gangwar",
+   "Two element half split cylindrical dielectric resonator antenna for wide band Monopole like Radiation",
+   "IEEE Applied Electromagnetic Conference (AEMC-2013), Bhubaneswar, 18-20 Dec. 2013",
+   "",
+   "2013"
+  ],
+  [
+   102,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Four-Element High Gain Conformal Strip Excited Rectangular Dielectric Resonator Antenna Array",
+   "IEEE Applied Electromagnetic Conference (AEMC-2013), Bhubaneswar, 18-20 Dec. 2013",
+   "",
+   "2013"
+  ],
+  [
+   103,
+   "A. K. Singh, Ravi Kumar Gangwar and Binod K. Kanaujia",
+   "Bandwidth Enhancement of L-Probe Proximity-Fed Annular Ring Microstrip Slot Antenna",
+   "6th IEEE/International Conference on Advanced Infocomm Technology(ICAIT-2013), Tiwan, July 6th -9th, 2013",
+   "",
+   "2013"
+  ],
+  [
+   104,
+   "A. K. Singh, Ravi Kumar Gangwar, Binod K. Kanaujia and Abhishek Sharma",
+   "Effect of Cylindrical Cavity Enclosure on Resonance Frequency of Annular Ring Microstrip Antenna",
+   "International Conference on Microwave and Photonics (ICMAP-2013), Indian School of Mines, Dhanbad, 13th-15th December 2013",
+   "",
+   "2013"
+  ],
+  [
+   105,
+   "Pinku Ranjan, Ravi Kumar Gangwar",
+   "Four element rectangular dielectric resonator antenna for 5.0 GHz WLAN and WiMAX band application",
+   "6th International Conference on Advanced Infocomm Technology (ICAIT), 2013, 192-194, 6-9 July 2013",
+   "",
+   "2013"
+  ],
+  [
+   106,
+   "Ravi Kumar Gangwar and S. P. Singh",
+   "A low profile wideband slotted square dielectric resonator antenna",
+   "European Conference on Antenna and Propagation (EuCAP-2013), 9-13 April 2013, pp. 901-105",
+   "",
+   "2013"
+  ],
+  [
+   107,
+   "Anshul Gupta, Ravi Kumar Gangwar and S. P. Singh",
+   "Three element probe feed triangular dieieletric resonator antenna",
+   "Antenna Testing and measurement society (ATMS-2013), Kokata, 11-13 Feb 2013. (Best Paper Award)",
+   "",
+   "2013"
+  ],
+  [
+   108,
+   "Anshul Gupta, Ravi Kumar Gangwar and S. P. Singh",
+   "A Novel Three element probe feed triangular dieieletric resonator antenna",
+   "International Symposium on Recent Trends in Electronics and Communication (ISRTEC-2012), KNIT-Sultanpur,8-9 November 2012",
+   "",
+   "2012"
+  ],
+  [
+   109,
+   "Ravi Kumar Gangwar, S.P. Singh and D. Kumar",
+   "A Modified Fractal Rectangular Curve Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "International Conference on Electronic Systems (ICES-2011), NIT-Rourkela, India, pp. 268-273, 7-9 January 2011",
+   "",
+   "2011"
+  ],
+  [
+   110,
+   "Ravi Kumar Gangwar, S.P. Singh and D. Kumar",
+   "Wideband dual segment Rectangular Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "4th International Conference on Communications and Information Technology, (CIT-2010), Corfu Island, Greece, pp. 64-68, 22-25 July 2010",
+   "",
+   "2010"
+  ],
+  [
+   111,
+   "Ravi Kumar Gangwar , S.P. Singh, Raghvendra Kumar Chaudhrey and D. Pandey",
+   "Experimental Study on ZST Ceramic Cylindrical Dielectric Resonator Antenna",
+   "Antenna Testing and measurement society (ATMS-2010), New Delhi, pp. 201-204, 11-13 Feb. 2010",
+   "",
+   "2010"
+  ],
+  [
+   112,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "Simulation Study of Four Element Rectangular Dielectric Resonator Antenna Array Terminated in a Bio-medium",
+   "IEEE Applied Electromagnetic Conference (AEMC-2009), Kolkata, 14-16 Dec. 2009",
+   "",
+   "2009"
+  ],
+  [
+   113,
+   "Ravi Kumar Gangwar, S.P. Singh and D. Kumar",
+   "Modified Fractal Rectangular Curve Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "International Symposium on Microwave and Optical Technology (ISMOT-2009), New Delhi, pp. 664-667,16-19 Dec. 2009",
+   "",
+   "2009"
+  ],
+  [
+   114,
+   "Ravi Kumar Gangwar , S.P. Singh and D. Kumar",
+   "A Novel Fractal Rectangular Curve Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "International Conference on Microwave Antenna and Remote Sensing (ICMARS-2009), Jodhpur, pp. 64(abstract book), 19-21 Dec. 2009",
+   "",
+   "2009"
+  ],
+  [
+   115,
+   "Vineet Prakash Singh, Priyanka Singh, C.M. Chaturvedi, R. K. Shukla, A. Dhawan, Ravi Kumar Gangwar and S.P. Singh",
+   "2.45 GHz Low Level CW Microwave Radiation Affects Embryo Implantation Sites and Single Strand DNA Damage in Brain Cells of Mice, Mus musculus",
+   "International Conference on Emerging Trends in Electronic and Photonic Devices & Systems (ELECTRO-2009), Varanasi, pp.385-388, 22-24 Dec. 2009. (No. of citation: 01)",
+   "",
+   "2009"
+  ],
+  [
+   116,
+   "Ravi Kumar Gangwar, Pallavi Gupta, S.P. Singh and D. Kumar",
+   "Measurement of dielectric constant of Zn1−x Mgx TiO3 (ZMT) ceramic material at microwave frequencies",
+   "International Conference on Recent Advances in Microwave Theory and Applications (MICROWAVE-2008), Jaipur India, pp. 607-614, 21-24 Nov. 2008",
+   "",
+   "2008"
+  ],
+  [
+   117,
+   "Ravi Kumar Gangwar , S.P. Singh and D. Kumar",
+   "Comparative Simulation Studies of Rectangular Dielectric Resonator Antenna with Probe and Microstrip line Feeds",
+   "National Conference on Cutting Edge Computers and Electronics Technologies (CECET-2009), Pantnager India, pp. 407-411,14-16 Feb. 2009",
+   "",
+   "2009"
+  ],
+  [
+   118,
+   "Ravi Kumar Gangwar, S.P. Singh and D. Kumar",
+   "Comparative Simulation Studies of Probe and Microstrip line Fed Rectangular Dielectric Resonator Antenna",
+   "Symposium on Vacuum Electronic Devices and applications (VEDA-2009), Varanasi India, pp. Ant.6.1-6.5, 8-10 January 2009",
+   "",
+   "2009"
+  ],
+  [
+   119,
+   "Harsh Vikram Singh, S. P. Gangwar and Ravi Kumar Gangwar",
+   "Security threat in open channel network environment",
+   "National Conference on Cutting Edge Computers and Electronics Technologies (CECET-2009), Pantnagar India, pp. 112-114,14-16 Feb. 2009",
+   "",
+   "2009"
+  ]
+ ]
+}

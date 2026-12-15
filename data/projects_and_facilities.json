@@ -1,0 +1,382 @@
+{
+ "sponsored_projects": [
+  {
+   "title": "Development of Indigenous and cutting-edge technologies for critical mineral exploration and smart/sustainable mining under PAIR scheme",
+   "agency": "DST",
+   "amount": "230.00 Lacs",
+   "duration": "1 Year",
+   "start": "",
+   "role": "Co-Principal Investigator",
+   "status": "Ongoing",
+   "category": "R&D",
+   "n": 1
+  },
+  {
+   "title": "NeTS Small NSF-DST Modernizing Underground Mining Operations with Millimeter-Wave Imaging and Networking",
+   "agency": "NSF-DST",
+   "amount": "190.58 Lacs",
+   "duration": "3 years",
+   "start": "September 2024",
+   "role": "Co-Principal Investigator",
+   "status": "Ongoing",
+   "category": "R&D",
+   "n": 2
+  },
+  {
+   "title": "Development of ceramic dielectric material potentially viable for microwave devices",
+   "agency": "DST",
+   "amount": "50.58 Lacs",
+   "duration": "2.0 Year",
+   "start": "Feb. 2024",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "R&D",
+   "n": 3
+  },
+  {
+   "title": "Critical Analysis, Design, EM Modelling & Optimization of millimeter wave planar antenna",
+   "agency": "DLJ, Defence Research and Development Organisation (DRDO), India",
+   "amount": "14.54 Lacs",
+   "duration": "1.5 Year",
+   "start": "Feb. 2024",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 4
+  },
+  {
+   "title": "Capacity building for human resource development in Unmanned Aircraft System (Drone and related Technology)",
+   "agency": "Ministry of Electronics and Information Technology",
+   "amount": "150.91 Lacs",
+   "duration": "5 Years",
+   "start": "December 2022",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "R&D",
+   "n": 5
+  },
+  {
+   "title": "Design and Development of Compact and Low-profile Multiband Conformal Antenna System for In-vehicle Telecommunications Equipments Supporting Cellular/Communication Bands",
+   "agency": "Science and Engineering Research Board (SERB), DST, GoI, India",
+   "amount": "33.92 Lacs",
+   "duration": "3 Years",
+   "start": "Feb. 2022",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 6
+  },
+  {
+   "title": "Wireless Communication in Mines",
+   "agency": "TexMin, TIH, IIT(ISM) Dhanbad",
+   "amount": "10.0 Lacs",
+   "duration": "1 Year",
+   "start": "June 2021",
+   "role": "Co-Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 7
+  },
+  {
+   "title": "Design and Fabrication of Light-weight Flexible Polarization Independent Broadband RF and Microwave Absorber Based on Active/Passive Anisotropic Metamaterial",
+   "agency": "Science and Engineering Research Board (SERB), DST, GoI, India",
+   "amount": "70.00 Lacs",
+   "duration": "3 Years",
+   "start": "March 2021",
+   "role": "Co-Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 8
+  },
+  {
+   "title": "Design and development of broadband circularly polarized conformal antenna array for airborne applications",
+   "agency": "Defence Research and Development Organisation (DRDO), India",
+   "amount": "61.00 Lacs",
+   "duration": "3 Years",
+   "start": "Sept. 2020",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 9
+  },
+  {
+   "title": "Design and Analysis of Compact Triple Band Circularly Polarized Dielectric Resonator Antenna for GPS and RNSS Wireless Application",
+   "agency": "DLRL, Defence Research and Development Organisation (DRDO), India",
+   "amount": "10.00 Lacs",
+   "duration": "1.5 Year",
+   "start": "May 2020",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 10
+  },
+  {
+   "title": "A Compact Low-volume Dielectric Resonator Antenna Loaded with Metamaterial Structure for Small Satellite Application",
+   "agency": "Space Application Centre, Ahmadabad ISRO, India",
+   "amount": "20.20 Lacs",
+   "duration": "2 Years",
+   "start": "Aug. 2017",
+   "role": "Co-Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 11
+  },
+  {
+   "title": "Investigation on Ultra-thin Conformal Metamaterial Absorbers for Multiband Applications",
+   "agency": "Science and Engineering Research Board (SERB), DST, GoI, India",
+   "amount": "48.74 Lacs",
+   "duration": "3 Years",
+   "start": "March 2017",
+   "role": "Co-Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 12
+  },
+  {
+   "title": "Design and Development of Circular Polarized Dielectric Resonator Antenna for Wireless Application",
+   "agency": "Science and Engineering Research Board (SERB), DST, GoI, India",
+   "amount": "25.45 Lacs",
+   "duration": "3 Years",
+   "start": "Oct. 2015",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 13
+  },
+  {
+   "title": "Studies on Multi-element Multi-segment Dielectric Resonator Antenna for Wireless Application",
+   "agency": "Defence Research and Development Organisation (DRDO), India",
+   "amount": "17.00 Lacs",
+   "duration": "3 Years",
+   "start": "Sept. 2014",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 14
+  },
+  {
+   "title": "Studies on Wideband Dielectric Resonator Antenna",
+   "agency": "Minor Research Project, TEQIP-II",
+   "amount": "1.00 Lacs",
+   "duration": "1 Year",
+   "start": "Oct. 2013",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 15
+  },
+  {
+   "title": "Investigation on Dielectric Resonator Antenna Arrays",
+   "agency": "IIT(ISM) Dhanbad, India",
+   "amount": "6.8 Lacs",
+   "duration": "3 Years",
+   "start": "Jan. 2013",
+   "role": "Principal Investigator",
+   "status": "Completed",
+   "category": "R&D",
+   "n": 16
+  },
+  {
+   "title": "Visvesvarara Ph. D Scheme for Electronics and IT Phase-II at IIT-ISM, Dhanbad",
+   "agency": "Ministry of Electronics and Information Technology",
+   "amount": "12.00 Lacs",
+   "duration": "5 Years",
+   "start": "Feb. 2024",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "Capacity building",
+   "n": 17
+  },
+  {
+   "title": "Visvesvarara Ph. D Scheme for Electronics and IT Phase-II at IIT-ISM, Dhanbad",
+   "agency": "Ministry of Electronics and Information Technology",
+   "amount": "254.15 Lacs",
+   "duration": "5 Years",
+   "start": "Feb. 2024",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "Capacity building",
+   "n": 18
+  },
+  {
+   "title": "Visvesvarara Ph. D Scheme for Electronics and IT Phase-II at IIT-ISM, Dhanbad",
+   "agency": "Ministry of Electronics and Information Technology",
+   "amount": "181.54 Lacs",
+   "duration": "5 Years",
+   "start": "August 2023",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "Capacity building",
+   "n": 19
+  },
+  {
+   "title": "Visvesvarara Ph. D Scheme for Electronics and IT Phase-II at IIT-ISM, Dhanbad",
+   "agency": "Ministry of Electronics and Information Technology",
+   "amount": "108.92 Lacs",
+   "duration": "5 Years",
+   "start": "December 2022",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "Capacity building",
+   "n": 20
+  },
+  {
+   "title": "Capacity building for human resource development in Unmanned Aircraft System (Drone and related Technology)",
+   "agency": "Ministry of Electronics and Information Technology",
+   "amount": "150.91 Lacs",
+   "duration": "5 Years",
+   "start": "December 2022",
+   "role": "Principal Investigator",
+   "status": "Ongoing",
+   "category": "Capacity building",
+   "n": 21
+  },
+  {
+   "title": "Synergistic Training program Utilizing the Scientific and Technological Infrastructure (STUTI)",
+   "agency": "Department of Science and Technology",
+   "amount": "224.47 Lacs",
+   "duration": "1 Year",
+   "start": "Feb. 2022",
+   "role": "Co-Principal Investigator",
+   "status": "Completed",
+   "category": "Capacity building",
+   "n": 22
+  }
+ ],
+ "research_facilities": {
+  "equipment": [
+   {
+    "n": 1,
+    "name": "Vector Network Analyzer",
+    "model": "ZNB20 (100 kHz-20 GHz)",
+    "make": "Rohde & Schwarz",
+    "image": "images/equip/0.jpg"
+   },
+   {
+    "n": 2,
+    "name": "Vector Network Analyzer",
+    "model": "ZNLE3 (1 MHz-3 GHz)",
+    "make": "Rohde & Schwarz",
+    "image": "images/equip/1.jpg"
+   },
+   {
+    "n": 3,
+    "name": "PNA Network Analyzer",
+    "model": "N5221A (10 MHz-13.5 GHz)",
+    "make": "Keysight",
+    "image": "images/equip/2.jpg"
+   },
+   {
+    "n": 4,
+    "name": "Vector Network Analyzer",
+    "model": "ZVA50 (10 MHz-50 GHz)",
+    "make": "Rohde & Schwarz",
+    "image": ""
+   },
+   {
+    "n": 5,
+    "name": "Handheld VNA",
+    "model": "N9916A",
+    "make": "Keysight",
+    "image": "images/equip/8.jpg"
+   },
+   {
+    "n": 6,
+    "name": "VNA",
+    "model": "N9925A",
+    "make": "Keysight",
+    "image": "images/equip/7.jpg"
+   },
+   {
+    "n": 7,
+    "name": "Spectrum Analyzer",
+    "model": "FPC1000",
+    "make": "Rohde & Schwarz",
+    "image": "images/equip/10.jpg"
+   },
+   {
+    "n": 8,
+    "name": "Spectrum Analyzer",
+    "model": "FSL (9 kHz-18 GHz)",
+    "make": "Rohde & Schwarz",
+    "image": ""
+   },
+   {
+    "n": 9,
+    "name": "Handheld Cable and Antenna Analyzer",
+    "model": "ZVH8 (100 kHz-8 GHz)",
+    "make": "Rohde & Schwarz",
+    "image": "images/equip/9.jpg"
+   },
+   {
+    "n": 10,
+    "name": "RF Signal Generator",
+    "model": "N9310A (9 kHz-3 GHz)",
+    "make": "Keysight",
+    "image": "images/equip/3.jpg"
+   },
+   {
+    "n": 11,
+    "name": "Analog Signal Generator",
+    "model": "E8257D (250 kHz-20 GHz)",
+    "make": "Keysight",
+    "image": ""
+   },
+   {
+    "n": 12,
+    "name": "LCR Meter",
+    "model": "E4982A (1 MHz-3 GHz)",
+    "make": "Agilent Technologies",
+    "image": ""
+   },
+   {
+    "n": 13,
+    "name": "CNC Machine",
+    "model": "VERIFY (source showed E4982A, likely a copy error)",
+    "make": "not specified",
+    "image": "images/equip/6.jpg"
+   },
+   {
+    "n": 14,
+    "name": "3D Printer",
+    "model": "M3D12197",
+    "make": "Make3d",
+    "image": "images/equip/4.jpg"
+   }
+  ],
+  "anechoic_chamber": {
+   "title": "Fully Automatic Antenna and RCS Measurement Facility (up to 50 GHz)",
+   "purpose": "Far-field antenna and radar cross-section (RCS) measurements following MIL-STD 285; antenna parameter testing, monostatic/bistatic RCS, metamaterial testing.",
+   "positioner": "Five-axis antenna positioner (three rotations, two linear movements)",
+   "frequency_range": "800 MHz - 50 GHz",
+   "chamber_size": "7 m x 5 m x 3 m (rectangular, with door)",
+   "shielding_effectiveness": ">= -60 dB from 800 MHz to 40 GHz",
+   "quiet_zone": "0.5 m cube",
+   "quietness": ">= -40 dB",
+   "images": [
+    "images/0.jpg",
+    "images/1.jpg"
+   ]
+  }
+ },
+ "careers_page": [
+  {
+   "title": "Capacity building for human resource development in Unmanned Aircraft System (Drone and related Technology)",
+   "notes": "JRF Advertisement August 2023",
+   "links": [
+    "https://people.iitism.ac.in/~ravi/extras/jobs.pdf",
+    "https://forms.gle/ZF5RiWcYs64SYBpt7"
+   ],
+   "status": "Closed"
+  },
+  {
+   "title": "Visvesvaraya Ph.D. Scheme for Electronics & IT (Phase II)",
+   "notes": "MeitY approved five (05) Ph.D. positions in the Department of Electronics Engineering, IIT(ISM) Dhanbad. Notice dated 30-08-2023.",
+   "links": [
+    "https://people.iitism.ac.in/~download/news_and_events/notices/30-08-2023-06:08:09_notices.pdf",
+    "https://admission.iitism.ac.in/index.php/admission/phdef/add_phdef/home"
+   ],
+   "status": "Closed"
+  }
+ ]
+}

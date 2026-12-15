@@ -1,0 +1,1582 @@
+{
+ "_format": "Each row: [number, authors, title, journal, volume/issue, pages, year, link]. Source: List of Publications_RAVI.pdf (2026-12-15). Numbering follows the source (1 = newest).",
+ "books": [
+  {
+   "type": "Book",
+   "title": "Dielectric Resonator Antennas Terminated in a Bio-medium",
+   "publisher": "LAP LAMBERT Academic Publishing",
+   "authors": "",
+   "year": ""
+  },
+  {
+   "type": "Book chapter",
+   "title": "Chapter 10: Dielectric Resonator Based Multiple Input Multiple Output MIMO Antennas (in Printed Antennas: Theory and Design)",
+   "publisher": "CRC Publishers",
+   "authors": "G Das, RK Gangwar",
+   "year": "2020"
+  },
+  {
+   "type": "Book chapter",
+   "title": "Chapter 7: Sierpinski Fractal-Based Ceramic Antenna for Wideband Applications (in Recent Trends in Electronics and Communication, Lecture Notes in Electrical Engineering, vol. 777)",
+   "publisher": "Springer, Singapore",
+   "authors": "Kapil Gangwar, Anand Sharma, Ravi Kumar Gangwar",
+   "year": ""
+  }
+ ],
+ "journals": [
+  [
+   1,
+   "Jayant Kumar Sahu, Gavva Krishna Reddy, Gouri Shankar Sharma, Anshul Gupta, and Ravi Kumar Gangwar",
+   "A Data-Driven Machine Learning Framework for the Design of a Compact Dual-Band 2×2 MIMO Dielectric Resonator Antenna for 5G and IoT Networks",
+   "Journal of Electromagnetic Waves and Applications",
+   "Vol. 40, Issue 16",
+   "2934-2963",
+   "2026",
+   ""
+  ],
+  [
+   2,
+   "Nibash Kumar Sahu, and Ravi Kumar Gangwar",
+   "Zeroth-Order Mode and Anisotropic Behaviour-Based Via-Free Metasurface-Inspired Miniaturized Dual-Band Dual-Polarized Wearable Antenna With High Data Rate and Wider Coverage",
+   "IEEE Transactions on Microwave Theory and Techniques",
+   "",
+   "",
+   "2026",
+   ""
+  ],
+  [
+   3,
+   "Sanghmitra, Ravi Kumar Gangwar, and R K Chaudhary",
+   "A Low-Profile PCB-Compatible Circularly Polarized MIMO Substrate Integrated Octagonal Dielectric Resonator Antenna for mm-Wave IoT-Based Smart Environments",
+   "IEEE Internet of Things Journal",
+   "",
+   "",
+   "2026",
+   ""
+  ],
+  [
+   4,
+   "Kapil Gangwar, Kundan Kumar Suman, Som pal Gangwar and Ravi Kumar Gangwar",
+   "A Novel Compact Printed Inverted-F Antenna Integrated into Biker Helmets for Consumer Internet of Vehicles",
+   "IEEE Transactions on Consumer Electronics",
+   "",
+   "",
+   "2026",
+   ""
+  ],
+  [
+   5,
+   "Divyanshi Srivastava, and Ravi Kumar Gangwar",
+   "Design of Flexible Triple-Band GPS Antenna using PLA-Based Conformal Mold for Vehicle Positioning Applications",
+   "IEEE Transactions on Dielectrics and Electrical Insulation",
+   "",
+   "",
+   "2026",
+   ""
+  ],
+  [
+   6,
+   "Nibash Kumar Sahu, and Ravi Kumar Gangwar",
+   "Zeroth-Mode Metasurface-Based Miniaturized Antenna with Tri-Band and Tri-Polarization Characteristics for WBAN Applications",
+   "IEEE Transactions on Consumer Electronics",
+   "",
+   "",
+   "2026",
+   ""
+  ],
+  [
+   7,
+   "Manish Kumar Rauniyar, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "Advanced Packaging of Conformal Wideband Antennas for UAVs with Optimized RCS Reduction",
+   "IEEE Transactions on Components, Packaging and Manufacturing Technology",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   8,
+   "Divyanshi, Tripta Kumari, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "Wideband Circularly Polarized Conformal MIMO Antenna System for 5G Sub-6GHz Vehicular Applications",
+   "IEEE Transactions on Vehicular Technology",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   9,
+   "Poonam Kumari, Ravi Kumar Gangwar and R K Chaudhary",
+   "Analyzing the CPW modes for Frequency Re – configurability in a Wideband Cylindrical Dielectric Resonator MIMO Antenna",
+   "Microwave and Optical Technology Letters",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   10,
+   "T. Kumari, K. K. Suman, R. K. Gangwar and R. K. Chaudhary",
+   "Metamaterial Absorber-Integrated CP MIMO DRA for EMI Reduction and High Isolation",
+   "in IEEE Letters on Electromagnetic Compatibility Practice and Applications",
+   "doi: 10.1109/LEMCPA.2025.3569448",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   11,
+   "Kapil Gangwar, Manish Kumar Rauniyar, S P Gangwar and Ravi Kumar Gangwar",
+   "Compact Planar Antenna for Wireless Biotelemetry in Implantable Neurostimulation devices",
+   "Microwave and Optical Technology Letters",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   12,
+   "Debashis Das, Rajib Jana, Ravi Kumar Gangwar, Sachin Maithani",
+   "Back-to-back DRA using Single/Double Layered Substrates for Bidirectional Radiation with a Choice of Versatile Polarizations",
+   "IETE Journal of Research",
+   "VOL. 71, NO. 8, Pages 2740-2749",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   13,
+   "Debashis Das, Rajib Jana, Ravi Kumar Gangwar, Sachin Maithani",
+   "Multifunction dielectric resonator antenna featuring omnidirectional switchable patterns",
+   "AEU - International Journal of Electronics and Communications",
+   "155750, ISSN 1434-8411",
+   "",
+   "2025",
+   "https://doi.org/10.1016/j.aeue.2025.155750"
+  ],
+  [
+   14,
+   "A. K. Pandey, R. K. Gangwar and R. K. Chaudhary",
+   "A Compact Frog-Shaped Self-Diplexed MIMO Antenna with SD-HMSIW Technique for WLAN Applications",
+   "in IEEE Transactions on Antennas and Propagation",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   15,
+   "Gouri Shankar Sharma, Anshul Gupta, Ravi Kumar Gangwar, and Amit Kumar Pandey",
+   "Multi-Port MIMO Antenna System with Diverse Radiation Pattern for Sub-6 GHz Wireless Communications",
+   "International Journal of Communication Systems, 20 January 2025. (Accepted)",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   16,
+   "Gouri Shankar Sharma, Anshul Gupta, Ravi Kumar Gangwar, and Amit Kr.Pandey",
+   "Dual-resonance dielectric resonator-based MIMO antenna for Sub-6 GHz 5G and IoT applications",
+   "Frequenz",
+   "2025. https://doi.org/10.1515/freq-2024-0213",
+   "",
+   "2024",
+   ""
+  ],
+  [
+   17,
+   "Tripta Kumari, Kundan Kumar Suman, Ravi Kumar Gangwar, and R. K. Chaudhary",
+   "Al2O3-Based Frequency Agile MIMO System with Beam Tilt Correction Using PLA Concave Parabolic Reflector",
+   "IEEE Transactions on Dielectrics and Electrical Insulation",
+   "",
+   "",
+   "2025",
+   ""
+  ],
+  [
+   18,
+   "A. K. Pandey, R. K. Gangwar and R. K. Chaudhary",
+   "A Compact SD-QMSIW-Based Self-Diplexing MIMO Antenna Using Two Modified L-Shaped Slots as Radiators for IoT Applications",
+   "in IEEE Internet of Things Journal",
+   "vol. 12, no. 3",
+   "2385-2394",
+   "2025",
+   ""
+  ],
+  [
+   19,
+   "Aks Raj, Varun Chaudhary, Ravi Kumar Gangwar, and R. K. Chaudhary",
+   "Pioneering Multi-functionality through VO2-infused Polarization Insensitive Conformal Meta-Structures in Terahertz Regime",
+   "IEEE Transactions on Nanotechnology",
+   "Vol. 30",
+   "673-676",
+   "2024",
+   ""
+  ],
+  [
+   20,
+   "Gouri Shankar Sharma, Anshul Gupta, Ravi Kumar Gangwar, and Amit Kumar Pandey",
+   "Dielectric Resonator-based 8-Port Box-Shaped Wideband MIMO Antenna with Multi-Directional Pattern Diversity",
+   "AEU - International Journal of Electronics and Communications",
+   "Volume 183, August 2024, 155400. (Accepted)",
+   "",
+   "2024",
+   "https://www.sciencedirect.com/science/article/pii/S1434841124002851"
+  ],
+  [
+   21,
+   "Aks Raj, Varun Chaudhary, Ravi Kumar Gangwar, and R. K. Chaudhary",
+   "Experimental and Analytical Analysis of Conformal and Polarization Insensitive Electromagnetic Absorber",
+   "AEU - International Journal of Electronics and Communications, 179 (2024) 155340",
+   "",
+   "",
+   "2024",
+   "https://www.sciencedirect.com/science/article/pii/S1434841124002255"
+  ],
+  [
+   22,
+   "Tarun Prakash, Raghvendra Kumar Chaudhary, Ravi Kumar Gangwar",
+   "Single/ Bi-directional Pattern and Beamwidth Reconfigurable Array Antenna Using Reconfigurable Reflecting Surface",
+   "Microwave and Optical Technology Letters",
+   "Volume 66, Issue 4, April 2024. (Accepted)",
+   "",
+   "2024",
+   "https://onlinelibrary.wiley.com/doi/full/10.1002/mop.34132"
+  ],
+  [
+   23,
+   "Sachin Maithani, and Ravi Kumar Gangwar",
+   "A Compact, Dual-band, Full-Duplex Conformal Filtering Antenna Array for Seamless Vehicular Connectivity",
+   "IEEE Transactions on Vehicular Technology",
+   "vol. 73, no. 7",
+   "10617-10626",
+   "2024",
+   "https://ieeexplore.ieee.org/document/10457532"
+  ],
+  [
+   24,
+   "Kundan Kumar Suman, Ravi Kumar Gangwar, Tripta Kumari and Veer Singh Gangwar",
+   "Design and Optimization of a Monolithic Thinned Dielectric Superstrate for Performance Enhancement in DRAA",
+   "IEEE Antennas and Wireless Propagation Letters",
+   "vol. 23, no. 6",
+   "1904-1908",
+   "2024",
+   "https://ieeexplore.ieee.org/document/10460106"
+  ],
+  [
+   25,
+   "Virendra Kumar, Rakesh Kumar Verma, Shreeshail, U. S. Pandey, K. S. Beenamole, and Ravi Kumar Gangwar",
+   "High-Performance S-Band GaN T/R Module Using Hybrid Microwave Integrated Circuit",
+   "IEEE Access",
+   "February 2024. (Accepted)",
+   "",
+   "2024",
+   "https://ieeexplore.ieee.org/document/10475345"
+  ],
+  [
+   26,
+   "A. K. Pandey, N. K. Sahu, R. K. Gangwar and R. K. Chaudhary",
+   "A SIW-Cavity-Backed Wideband Circularly Polarized Antenna Using Modified Split-Ring Slot as a Radiator for mm-Wave IoT Applications",
+   "in IEEE Internet of Things Journal",
+   "vol. 11, no. 7",
+   "11793-11799",
+   "2024",
+   "https://ieeexplore.ieee.org/document/10315003"
+  ],
+  [
+   27,
+   "Tripta Kumari, Kundan Kumar Suman, Ravi Kumar Gangwar, and R. K. Chaudhary",
+   "An anisotropic PRS for squinting the radiation pattern with a gain improvement of MIMO system",
+   "AEU - International Journal of Electronics and Communications",
+   "Volume 176, March 2024, 155150. (Accepted)",
+   "",
+   "2024",
+   ""
+  ],
+  [
+   28,
+   "Nikesh Kumar Sahu, and Ravi Kumar Gangwar",
+   "MIMO-DRA with triple-band CP & low EM coupling: a methodical design approach",
+   "Waves in Random and Complex Media",
+   "vol. 36, no. 3",
+   "4536-4551",
+   "2026",
+   ""
+  ],
+  [
+   29,
+   "K. K. Suman, P. Ashwin, R. K. Gangwar and V. S. Gangwar",
+   "Compact, Low Profile and high-Performance Monopulse Antenna Array for Missile Seeker",
+   "Journal of Electromagnetic Waves and Applications",
+   "Volume 37, 2023 - Issue 1",
+   "1-14",
+   "2023",
+   ""
+  ],
+  [
+   30,
+   "Virendra Kumar, Rakesh Kumar Verma, Shreeshail, U. S. Pandey, K. S. Beenamole, and Ravi Kumar Gangwar",
+   "Investigation of active phased arrays performance deficiency due to array planarity and misalignment",
+   "Journal of Electromagnetic Waves and Applications",
+   "Vol. 37, Issue 4",
+   "474-489",
+   "2022",
+   ""
+  ],
+  [
+   31,
+   "Virendra Kumar, Chakkandan Arjunan Sreejith, Shreeshail, Upendra Shankar Pandey, Karukunnel Beenamole, and Ravi Kumar Gangwar",
+   "Demonstration and Performance Appraisal of Calibration Network for Multi-Element Calibration in Active Phased Array",
+   "Progress In Electromagnetics Research M",
+   "Vol. 112",
+   "217-230",
+   "2022",
+   ""
+  ],
+  [
+   32,
+   "Ravi Mali, Kundan Kumar Suman, Nikesh Kumar Sahu and R. K. Gangwar",
+   "Dual-element circularly polarized multiple-input-multiple-output-dielectric resonator antenna with high interport isolation for sub-6 GHz applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol 13, Issue 11",
+   "",
+   "2022",
+   ""
+  ],
+  [
+   33,
+   "Poonam Kumari, Ravi Kumar Gangwar and R K Chaudhary",
+   "An Aperture Coupled Stepped Dielectric Resonator UWB MIMO Antenna with AMC",
+   "IEEE Antennas and Wireless Propagation Letters",
+   "Volume 21, Issue 10",
+   "2040-2044",
+   "2022",
+   ""
+  ],
+  [
+   34,
+   "Nikesh Kumar Sahu, and Ravi Kumar Gangwar",
+   "Dual-Port Compact MIMO-DRAs: Exploiting Metallic Sheets to Increase Inter-Port Isolation at 28 GHz 5G-Band",
+   "IEEE Transactions on Circuits and Systems--II: Express Briefs",
+   "vol. 69, no. 12",
+   "4814-4818",
+   "2022",
+   ""
+  ],
+  [
+   35,
+   "Yatendra Kumar, Ravi Kumar Gangwar & Binod Kumar Kanaujia",
+   "Characterization of Dual-Band Circularly Polarized Mushroom-shaped Monopole Antenna with Modified Ground Plane",
+   "Frequenz",
+   "vol. 77, no. 1-2",
+   "39-51",
+   "2023",
+   ""
+  ],
+  [
+   36,
+   "Tarun Prakash, Raghvendra Kumar Chaudhary, Ravi Kumar Gangwar",
+   "A reconfigurable active microstrip antenna for agile switching: Pattern, beamwidth, and multibeam",
+   "AEU - International Journal of Electronics and Communications",
+   "Volume 149, 2022, 154181",
+   "",
+   "2022",
+   ""
+  ],
+  [
+   37,
+   "Jayshri Kulkarni, Chow-Yen-Desmond Sim, Ravi Kumar Gangwar, Jaume Anguera",
+   "Broadband and Compact Circularly Polarized MIMO Antenna with Concentric Rings and Oval Slots for 5G Application",
+   "IEEE Access",
+   "vol. 10",
+   "29925-29936",
+   "2022",
+   ""
+  ],
+  [
+   38,
+   "Yatendra Kumar, Ravi Kumar Gangwar & Binod Kumar Kanaujia",
+   "Multi-Band Different Polarized Monopole Antenna with Modified Ground for WLAN & Wi-MAX Applications",
+   "International Journal of Electronics",
+   "Vol. 110, issue 3",
+   "564-585",
+   "2022",
+   ""
+  ],
+  [
+   39,
+   "Preeti Kumari, Ravi Kumar Gangwar, P M Sarun and Devendra Kumar",
+   "Effect of BaTiO3 addition on the microwave dielectric properties of MgO–Al2O3–SiO2–TiO2 glass-ceramic",
+   "Materials Chemistry and Physics",
+   "Volume 275, 125276, 1",
+   "",
+   "2022",
+   ""
+  ],
+  [
+   40,
+   "Nikesh Kumar Sahu, Gourab Das, Ravi Kumar Gangwar and K Rambabu",
+   "An Arrangement for four-element MIMO DRA with Complementary CP Diversity",
+   "IEEE Antennas and Wireless Propagation Letter",
+   "",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   41,
+   "Tarun Prakash, R K Chaudhary, and Ravi Kumar Gangwar",
+   "Pattern Reconfigurable Antenna in Azimuth Plane Using SP3T Reconfigurable Switching Network",
+   "IET Microwaves, Antennas & Propagation, 15 (1), 62-68",
+   "",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   42,
+   "Reena Kumari, Ravi Kumar Gangwar & R K Chaudhary",
+   "Investigation on Rotated Rectangular Slots to Improve the Circular Polarization in Cylindrical Dielectric Resonator Antenna",
+   "IEEE Access",
+   "Vol. 9",
+   "97327-97336",
+   "2021",
+   ""
+  ],
+  [
+   43,
+   "Anand Sharma, Gourab Das, Surbhi Gupta, and Ravi Kumar Gangwar",
+   "Quad Band Quad Sense Circularly Polarized Dielectric Resonator Antenna for GPS/CNSS/WLAN/WiMAX Applications",
+   "IEEE Antennas and Wireless Propagation Letter",
+   "Vol. 19, Issue 03",
+   "403 – 407",
+   "2020",
+   ""
+  ],
+  [
+   44,
+   "Gourab Das, Anand Sharma, Ravi Kumar Gangwar and M. S. Sharawi",
+   "Performance Improvement of Multiband MIMO Dielectric Resonator Antenna System with a Partially Reflecting Surface",
+   "IEEE Antennas and Wireless Propagation Letter",
+   "Vol. 18, Issue 10",
+   "2105 – 2109",
+   "2019",
+   ""
+  ],
+  [
+   45,
+   "Gourab Das, Anand Sharma, Ravi Kumar Gangwar and M. S. Sharawi",
+   "FSS Based Spatially Decoupled Back to Back Four Port MIMO DRA with Multi-Directional Pattern Diversity",
+   "IEEE Antennas and Wireless Propagation Letter",
+   "Vol. 18, Issue 8",
+   "1552 – 1556",
+   "2019",
+   ""
+  ],
+  [
+   46,
+   "Surbhi Gupta, Gourab Das, Anand Sharma, Ravi Kumar Gangwar and M. Khalily",
+   "Wideband Circularly Polarized Dielectric Resonator Antenna Array with Polarization Diversity",
+   "IEEE Access",
+   "Vol. 7, issue 1",
+   "49069-49076",
+   "2019",
+   ""
+  ],
+  [
+   47,
+   "Sachin Kalraiya, Raghvendra Kumar Chaudhary, Ravi Kumar Gangwar and, Mahmoud Abdelrahman Abdalla",
+   "Polarization Independent Dual-Band Conformal Metamaterial Absorber for X-Band Microwave Application",
+   "Electronics Letter",
+   "Volume 55, Issue 9, 02 May 2019, p. 546 – 548",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   48,
+   "Gourab Das, Anand Sharma, Ravi Kumar Gangwar and M. S. Sharawi",
+   "Dielectric Resonator Based 4-Element 8-Port MIMO Antenna with Multi-directional Pattern Diversity",
+   "IET Microwaves, Antennas & Propagation",
+   "vol. 13, issue 1",
+   "16-22",
+   "2019",
+   ""
+  ],
+  [
+   49,
+   "Yatendra Kumar, Ravi Kumar Gangwar & Binod Kumar Kanaujia",
+   "Characterization of CP radiations in a Planar Monopole Antenna using Tuning Fork Fractal Slot for LTE Band13 / Wi-Max and Wi-Fi Applications",
+   "IEEE Access",
+   "Vol. 8",
+   "127123-127133",
+   "2020",
+   ""
+  ],
+  [
+   50,
+   "Kapil Gangwar, Anand Sharma, and Ravi Kumar Gangwar",
+   "A conceptual design approach for Wideband Fractal Dielectric Resonator Antenna",
+   "IET Microwaves, Antennas & Propagation, 14 (12), 1377-1383",
+   "",
+   "",
+   "2020",
+   ""
+  ],
+  [
+   51,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Dual-Band Circularly Polarized Aperture Coupled Rectangular Dielectric Resonator Antenna for Wireless Applications",
+   "IEEE Access",
+   "vol. 6",
+   "11388-11396",
+   "2018",
+   ""
+  ],
+  [
+   52,
+   "Anand Sharma, Gourab Das, and Ravi Kumar Gangwar",
+   "Design and Analysis of Tri-Band Dual-Port Dielectric Resonator Based Hybrid Antenna for WLAN/WiMAX Applications",
+   "IET Microwaves, Antennas & Propagation",
+   "vol. 12, issue 6",
+   "986-992",
+   "2018",
+   ""
+  ],
+  [
+   53,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Dielectric Resonator Based Two Element MIMO Antenna System with Dual Band Characteristics",
+   "IET Microwaves, Antennas & Propagation",
+   "vol. 12, issue 5",
+   "734-741",
+   "2018",
+   ""
+  ],
+  [
+   54,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Wideband Self Complementary Hybrid Ring Dielectric Resonator Antenna for MIMO Applications",
+   "IET Microwaves, Antennas & Propagation",
+   "vol. 12, issue 1",
+   "108-114",
+   "2018",
+   ""
+  ],
+  [
+   55,
+   "Anand Sharma, Gourab Das, and Ravi Kumar Gangwar",
+   "Composite Antenna for Ultrawide Bandwidth Applications",
+   "IEEE Antennas & Propagation Magzine",
+   "Volume: 60, Issue: 3, June 2018, Pages 57-65",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   56,
+   "Anand Sharma, Gourab Das, Pinku Ranjan, Nikesh Kumar Sahu and Ravi Kumar Gangwar",
+   "Novel Feeding Mechanism to Stimulate Triple Radiating Modes in Cylindrical Dielectric Resonator Antenna",
+   "IEEE Access",
+   "Vol. 4",
+   "9986-9992",
+   "2016",
+   ""
+  ],
+  [
+   57,
+   "Anand Sharma, Pinku Ranjan and Ravi Kumar Gangwar",
+   "Multiband cylindrical dielectric resonator antenna for WLAN/WiMAX application",
+   "Electronics Letters",
+   "2017, 53 (3), 132-134",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   58,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Circularly Polarized Hybrid Z-Shaped Cylindrical Dielectric Resonator Antenna for Multiband Applications",
+   "IET Microwaves, Antennas & Propagation",
+   "Vol. 10, Issue 12",
+   "1259 - 1267",
+   "2016",
+   ""
+  ],
+  [
+   59,
+   "Yatendra Kumar, Ravi Kumar Gangwar & Binod Kumar Kanaujia",
+   "Multi-Band Different Polarized Monopole Antenna with Modified Ground for WLAN & Wi-MAX Applications",
+   "International Journal of Electronics",
+   "Volume 36 Issue 8",
+   "",
+   "2022",
+   ""
+  ],
+  [
+   60,
+   "Nikesh Kumar Sahu, Gourab Das, and Ravi Kumar Gangwar",
+   "Circularly Polarized Offset-Fed DRA Elements & their Application in Compact MIMO Antenna",
+   "Engineering Science and Technology, an International Journal",
+   "",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   61,
+   "Nikesh Kumar Sahu, Gourab Das, and Ravi Kumar Gangwar",
+   "A Simple Conformal-Strip Fed Composite Antenna with Wideband & Enhanced Isolation for MIMO Applications",
+   "Journal of Electromagnetic Waves and Applications",
+   "",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   62,
+   "K. Gangwar, G. C. -Y. Chen, K. K. -M. Chan, R. K. Gangwar and K. Rambabu",
+   "Antenna System for Communication in Underground Mining Environment to Ensure Miners Safety",
+   "IEEE Access",
+   "vol. 9, 2021, doi: 10.1109/ACCESS.2021.3125445",
+   "150162-150171",
+   "2021",
+   "doi: 10.1109/ACCESS.2021.3125445"
+  ],
+  [
+   63,
+   "Gourab Das, Nikesh Kumar Sahu, and Ravi Kumar Gangwar",
+   "Dielectric resonator-based multiport antenna system with multi-diversity and built-in decoupling mechanism",
+   "AEU-International Journal of Electronics and Communications",
+   "Vol. 119",
+   "",
+   "2020",
+   ""
+  ],
+  [
+   64,
+   "Reena Kumari and Ravi Kumar Gangwar, and Raghvendra Kumar Chaudhary",
+   "Sinusoidal-Shaped Aperture-Coupled Dual-Band Circularly Polarized Cylindrical Dielectric Resonator Antenna",
+   "Microwave and Optical Technology Letters",
+   "",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   65,
+   "Sachin Kalraiya, Raghvendra Kumar Chaudhary, and Ravi Kumar Gangwar",
+   "Polarization Independent Triple Band Ultrathin Conformal Metamaterial Absorber for C-and X-Frequency Bands",
+   "AEU-International Journal of Electronics and Communications",
+   "",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   66,
+   "Anand Sharma, Gourab Das, and Ravi Kumar Gangwar",
+   "Triple Band Dual Sense Circularly Polarized Ceramic Based Antenna: Exploring Conceptual Design Methodology",
+   "Progress In Electromagnetics Research C",
+   "Vol. 110",
+   "107 – 113",
+   "2021",
+   ""
+  ],
+  [
+   67,
+   "Tripta Kumari, Gourab Das, and Ravi Kumar Gangwar",
+   "Spatially Decoupled 8-Port Box Shaped MIMO DRA with Quad-Directional Pattern Diversity",
+   "Journal of Electromagnetic Waves and Applications",
+   "January 2021. (Accepted)",
+   "",
+   "2021",
+   ""
+  ],
+  [
+   68,
+   "P. Ranjan and R. K. Gangwar",
+   "Investigation of Wideband Multi-Element Multi-Segment Half-Sectored Cylindrical Dielectric Resonator Antenna for Wireless Applications",
+   "Progress In Electromagnetics Research C",
+   "Vol. 100, 31-43",
+   "",
+   "2020",
+   ""
+  ],
+  [
+   69,
+   "Yatendra Kumar, Ravi Kumar Gangwar & Binod Kumar Kanaujia",
+   "Asymmetrical mirror imaged monopole antenna with modified ground structure for DBDP radiations",
+   "International Journal of Electronics",
+   "Volume 107, Issue 4",
+   "596-612",
+   "2020",
+   ""
+  ],
+  [
+   70,
+   "Tripta Kumari, Gourab Das, Ravi Kumar Gangwar, and Kundan Kumar Suman",
+   "Dielectric Resonator based 2-port dual band Antenna for MIMO Applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Volume 29, Issue 12",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   71,
+   "Kapil Gangwar, Gourab Das, Anand Sharma, and Ravi Kumar Gangwar",
+   "Investigation on Novel Wideband Fractal Antenna Design based on Cylindrical Shape Dielectric Resonator",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Volume 29, Issue 11",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   72,
+   "Sachin Kalraiya, Mohammad Ameen, Raghvendra Kumar Chaudhary, and Ravi Kumar Gangwar",
+   "Compact Ultrathin Conformal Metamaterial Dual Band Absorber for Curved Surfaces",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Volume 29, Issue 12",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   73,
+   "Anand Sharma, D. Tripathi, Gourab Das, Ravi Kumar Gangwar and Pinku Ranjan",
+   "Compact Dual Band Cylindrical Dielectric Resonator Antenna with Stimulation of Triple Radiating Mode and Diversified Polarization Characteristics",
+   "International Journal of Electronics",
+   "Volume 107, Issue 4",
+   "46-59",
+   "2020",
+   ""
+  ],
+  [
+   74,
+   "Sachin Kalraiya, Raghvendra Kumar Chaudhary, Ravi Kumar Gangwar and, Mahmoud Abdelrahman Abdalla",
+   "Compact quad-band polarization-independent metamaterial absorber using circular/square metallic ring resonator",
+   "Materials Research Express",
+   "Volume 6, Issue 5",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   75,
+   "Sachin Kalraiya, Raghvendra Kumar Chaudhary, Mahmoud Abdelrahman Abdalla and Ravi Kumar Gangwar",
+   "Polarization and incident angle independent metasurface absorber for X-Band application",
+   "Materials Research Express",
+   "Volume 6, Issue 5",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   76,
+   "Surbhi Gupta, Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Dual-Band Circularly Polarized Antenna with Aid of Dual Cylindrical Dielectric Resonator Blocks",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 29, Issue 4",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   77,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Probe feed Multi-element Multi-segment Triangular Dielectric Resonator Antenna with RCS Analysis",
+   "Journal of Circuits, Systems, and Computers",
+   "Vol. 28, No. 12(1-18)",
+   "1950208",
+   "2019",
+   ""
+  ],
+  [
+   78,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Hybrid Rectangular Dielectric Resonator Antenna For Multiband Applications",
+   "IETE Technical Review",
+   "Volume 37, Issue 1, Jan-",
+   "83-90",
+   "2019",
+   ""
+  ],
+  [
+   79,
+   "Debolina Sur Anand Sharma Ravi Kumar Gangwar and Nikesh Kumar Sahu",
+   "A novel wideband Minkowski fractal antenna with assistance of triangular dielectric resonator elements",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Volume 29, Issue 2",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   80,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Wideband Circularly Polarized Square Dielectric Resonator Antenna for WLAN/WiMAX Application",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Volume 29, Issue 2",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   81,
+   "Tripta Kumari, Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Design Approach for Dual Element Hybrid MIMO Antenna Arrangement for Wideband Applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 29, Issue 1",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   82,
+   "Anand Sharma, D. Tripathi, Gourab Das, and Ravi Kumar Gangwar",
+   "Novel Asymmetrical Swastik Shaped Aperture Coupled Cylindrical Dielectric Resonator Antenna with Dual-Band and Dual-Sense Circular Polarization Characteristics",
+   "Microwave and Optical Technology Letters Volume 61, Issue 2",
+   "February 2019, Pages 405-411",
+   "",
+   "2019",
+   ""
+  ],
+  [
+   83,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "New excitation scheme to excite higher-order radiating modes in rectangular dielectric resonator antenna for microwave applications",
+   "Journal of Microwave Power and Electromagnetic Energy",
+   "Volume 52, Issue 3",
+   "240-251",
+   "2018",
+   ""
+  ],
+  [
+   84,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly polarized slot‐coupled square dielectric resonator antenna for WLAN applications",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 11, November 2018, Pages 2787-2794",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   85,
+   "A. Iqbal, A. Bouazizi, O. A. Saraereh, A. Basir, and R. K. Gangwar",
+   "Design of Multiple Band, Meandered Strips Connected Patch Antenna",
+   "Progress In Electromagnetics Research Letters",
+   "Vol. 79, 51-57",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   86,
+   "Nikesh Kumar Sahu, Gourab Das and Ravi Kumar Gangwar",
+   "Dielectric Resonator Based Wide Band Circularly Polarized MIMO Antenna with Pattern Diversity for WLAN Applications",
+   "Microwave and Optical Technology Letters Volume 60, Issue 12",
+   "December 2018, Pages 2855-2862",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   87,
+   "P. Ranjan, R. K. Gangwar, A. P. Singh, and A. Varshney",
+   "Investigation of Wideband Two Elements Dual Segment Half-Cylindrical Dielectric Resonator Antenna (DS h -CDRA) with RCS Analysis",
+   "Progress In Electromagnetics Research C",
+   "Vol. 85, 235-246",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   88,
+   "Gourab Das, Anand Sharma, Ravi Kumar Gangwar and M. S. Sharawi",
+   "Compact Back to Back DRA Based Four Port MIMO Antenna System with Bi-directional Diversity",
+   "Electronics Letters",
+   "Volume 54, Issue 14, 12 July 2018, p. 884 – 886",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   89,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly Polarized Rectangular Dielectric Resonator Antenna fed by a Flag shape Microstrip Line for Wideband Applications",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 10, October 2018, Pages 2577-2584",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   90,
+   "Nikesh Kumar Sahu, Gourab Das and Ravi Kumar Gangwar",
+   "L-Shaped Dielectric Resonator Based Circularly Polarized multi-input-multi-output (MIMO Antenna for Wireless Local Area Network (WLAN) Applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "vol. 28, issue 9",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   91,
+   "Nikesh Kumar Sahu, Anand Sharma and Ravi Kumar Gangwar",
+   "Design and Analysis of Wideband Composite Antenna with Dual-Sense Circular Polarization Characteristics",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 8",
+   "2048-2054",
+   "2018",
+   ""
+  ],
+  [
+   92,
+   "Piyuesh Okas, Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Elliptical Slot Loaded Partially Segmented Circular Monopole Antenna for Super Wideband Application",
+   "AEU-International Journal of Electronics and Communications",
+   "Vol. 88",
+   "63-69",
+   "2018",
+   ""
+  ],
+  [
+   93,
+   "Yatendra Kumar, Ravi Kumar Gangwar and B. K. Kanaujia",
+   "Compact Broadband Circularly Polarized Hook-shaped Microstrip Antenna with DGS Plane",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "August 2018, Vol. 28, Issue 6",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   94,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Triple-band hybrid antenna with integral isolation mechanism for MIMO applications",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 6",
+   "1482-1491",
+   "2018",
+   ""
+  ],
+  [
+   95,
+   "Gourab Das, Anand Sharma, Ravi Kumar Gangwar, and M. S. Sharawi",
+   "Triple-Port, Two-Mode Based Two Element Cylindrical Dielectric Resonator Antenna for MIMO Applications",
+   "Microwave and Optical Technology Letters",
+   "Vol. 60, issue 6, June 2018, Pages 1566–1573",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   96,
+   "Yatendra Kumar, Ravi Kumar Gangwar and B. K. Kanaujia",
+   "Broadband Circularly Polarized Dipole Look-Like F-Shaped Antenna With Symmetrically Inverted F-Shaped Modified Ground Plane",
+   "Microwave and Optical Technology Letters",
+   "Vol. 60, issue 5, May 2018, Pages 1100–1108",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   97,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly Polarized Rectangular Dielectric Resonator Antenna Fed By A Cross Aperture Coupled Spiral Microstrip Line",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 28, issue 2",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   98,
+   "Piyuesh Okas, Anand Sharma, and Ravi Kumar Gangwar",
+   "Super-Wideband CPW Fed Modified Square Monopole Antenna with Stabilized Radiation Characteristics",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 3, Pages 568-575",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   99,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Dielectric Resonator based Circularly Polarized MIMO Antenna with Polarization Diversity",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 3, Pages 685-693",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   100,
+   "Nikesh Kumar Sahu, Anand Sharma and Ravi Kumar Gangwar",
+   "Dual Polarized Triple-Band Dielectric Resonator based Hybrid MIMO Antenna For WLAN/WiMAX Application",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 4, April 2018, Pages 1033-1041",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   101,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Dielectric Resonator Antenna Array For X-Band And Microwave Imaging Applications",
+   "Microwave and Optical Technology Letters",
+   "Volume 60, Issue 4, Pages 960-965",
+   "",
+   "2018",
+   ""
+  ],
+  [
+   102,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Two Element Half Split Cylindrical Dielectric Resonator Antenna for Wireless Applications",
+   "Wireless Personal Communications",
+   "Volume 96, Issue 1, Pages 895–907",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   103,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Dual-Band Circularly Polarized Hybrid Antenna for WLAN/WiMAX Applications",
+   "Microwave and Optical Technology Letters",
+   "Volume 59, Issue 10, October 2017, Pages 2450–2457",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   104,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly Polarized Cylindrical Dielectric Resonator Antenna excited by square ring slot with a T-shaped microstrip line",
+   "Microwave and Optical Technology Letters",
+   "Volume 59, Issue 10, October 2017, Pages 2507–2514",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   105,
+   "Anshul Gupta and Ravi Kumar Gangwar.",
+   "Theoretical and Experimental Investigations on Rectangular Dielectric Resonator Antenna Array for Radar and Satellite Application",
+   "Electromagnetics",
+   "vol. 37",
+   "27-39",
+   "2017",
+   ""
+  ],
+  [
+   106,
+   "Piyuesh Okas, Anand Sharma, and Ravi Kumar Gangwar",
+   "Circular Base Loaded Modified Rectangular Monopole Radiator for Super Wideband Application",
+   "Microwave and Optical Technology Letters",
+   "Volume 59, Issue 10, October 2017, Pages 2421–2428",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   107,
+   "Nikesh Kumar Sahu, Anand Sharma and Ravi Kumar Gangwar",
+   "Dual-Sense Dual-Polarized Hybrid Rectangular Dielectric Resonator Antenna For Multiband Applications",
+   "Progress in Electromegnetic Research C",
+   "Vol. 74, 161-170",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   108,
+   "Anand Sharma, and Ravi Kumar Gangwar",
+   "Tri-Band Composite Cylindrical Dielectric Resonator Antenna with Hybrid Mode Excitation and Cross-Polarization Suppression",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Volume 27, Issue 8",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   109,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Dual-Band Circularly Polarized Modified Circular Aperture Loaded Cylindrical Dielectric Resonator Antenna for Wireless Applications",
+   "Microwave and Optical Technology Letters",
+   "59 (7)",
+   "1562-1570",
+   "",
+   ""
+  ],
+  [
+   110,
+   "Gourab Das, Anand Sharma and Ravi Kumar Gangwar",
+   "Dual Feed MIMO Cylindrical Dielectric Resonator Antenna with High Isolation",
+   "Microwave and Optical Technology Letters",
+   "59 (7)",
+   "1686-1692",
+   "",
+   ""
+  ],
+  [
+   111,
+   "Gourab Das, Anand Sharma, and Ravi Kumar Gangwar",
+   "Dual Port Aperture Coupled MIMO Cylindrical Dielectric Resonator Antenna with High Isolation for WiMAX Application",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 27, Issue 7",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   112,
+   "Anand Sharma, Gourab Das, and Ravi Kumar Gangwar",
+   "Dual‐band dual‐polarized hybrid aperture‐cylindrical dielectric resonator antenna for wireless applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 27, Issue 25",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   113,
+   "Nikesh Kumar Sahu, Anand Sharma and Ravi Kumar Gangwar",
+   "Modified Annular Ring Patch Fed Cylindrical Dielectric Resonator Antenna for WLAN/WiMAX Applications",
+   "Microwave and Optical Technology Letters",
+   "Volume 59, Issue 1, January 2017, Pages 120–125",
+   "",
+   "2017",
+   ""
+  ],
+  [
+   114,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circularly Polarized Cylindrical Dielectric Resonator Antenna Excited by Dual Conformal Strips alongwith Modified Wilkinson Power Divider for High Gain Application",
+   "Microwave and Optical Technology Letters",
+   "Vol. 59, Issue 4",
+   "908-913",
+   "2017",
+   ""
+  ],
+  [
+   115,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Quarter Cylindrical Dielectric Resonator Antenna in Multi-element composite form for Wideband Applications",
+   "International Journal of Microwave and Wireless Technology",
+   "Volume 9, Issue 3",
+   "639-647",
+   "2017",
+   ""
+  ],
+  [
+   116,
+   "Ravi Kumar Gangwar, Pinku Ranjan and Abhishek Aigel",
+   "Wideband Four Element Two Segment Triangular Dielectric Resonator Antenna with Monopole-Like Radiation",
+   "International Journal of Microwave and Wireless Technology",
+   "Volume 9, Issue 2",
+   "411-418",
+   "2017",
+   ""
+  ],
+  [
+   117,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Triple-Band Dual-Polarized Hybrid Cylindrical Dielectric Resonator Antenna With Hybrid Modes Excitation",
+   "Progress In Electromagnetic Research C",
+   "Vol. 67, page 97-105",
+   "",
+   "2016",
+   ""
+  ],
+  [
+   118,
+   "Ravi Kumar Gangwar, Anand Sharma, Mohit Gupta and Shailja Chaudhary",
+   "Hybrid Cylindrical Dielectric Resonator Antenna with HE11δ and HE12δ mode Excitation for Wireless Applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "August 2016, 26(9), 812-818",
+   "",
+   "2016",
+   ""
+  ],
+  [
+   119,
+   "Anand Sharma, Gourab Das and Ravi Kumar Gangwar",
+   "Dual Polarized Triple Band Hybrid MIMO Cylindrical Dielectric Resonator Antenna for LTE2500/WLAN/WiMAX Applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 26, Issue 9",
+   "763-772",
+   "2016",
+   ""
+  ],
+  [
+   120,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Experimental and Simulation Investigation of Tri-sector Cylindrical Dielectric Resonator Antenna in composite forms for Wireless Applications",
+   "Frequenz",
+   "Volume 70, Issue 11-12, Pages 527–537",
+   "",
+   "2016",
+   ""
+  ],
+  [
+   121,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Segmented Quarter Cylindrical Dielectric Resonator Antenna: Simulation and experimental investigation in composite form for Wideband Applications",
+   "International Journal of Microwave and Wireless Technology",
+   "June 2016, 9 (4), 881-890",
+   "",
+   "2016",
+   ""
+  ],
+  [
+   122,
+   "A.K. Singh, Ravi Kumar Gangwar and B.K. Kanaujia",
+   "Circularly Polarized Annular Ring Microstrip Antenna for High Gain Application",
+   "Taylor and Francis, Electromagnetics",
+   "Vol. 36, No. 06",
+   "379-391",
+   "2016",
+   ""
+  ],
+  [
+   123,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Compact Dual-Band Ring Dielectric Resonator Antenna with Moon Shaped Defected Ground Structure for WiMAX/WLAN Applications",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "March 2016, 26(6), 503-511",
+   "",
+   "2016",
+   ""
+  ],
+  [
+   124,
+   "Anshul Gupta and Ravi Kumar Gangwar",
+   "Design, Fabrication and Measurement of Dual Segment Rectangular Dielectric Resonator Antenna Array Excited with Conformal Strip for S-band Application",
+   "Taylor and Francis, Electromagnetics. Vol. 36, No. 4",
+   "",
+   "236-248",
+   "2016",
+   ""
+  ],
+  [
+   125,
+   "A.K. Singh, Ravi Kumar Gangwar and B.K. Kanaujia",
+   "Sectored Annular Ring Microstrip Antenna with DGS for Circular Polarization",
+   "Microwave and Optical Technology Letters",
+   "Vol. 58, issue 03",
+   "569-573",
+   "2016",
+   ""
+  ],
+  [
+   126,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Compact Quad-Band Cylindrical Dielectric Resonator Antenna with Complementary C-Shaped Defected Ground Structure",
+   "Microwave and Optical Technology Letters",
+   "Vol. 58, issue 03",
+   "611-615",
+   "2016",
+   ""
+  ],
+  [
+   127,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Hybrid two segments ring dielectric resonator antenna for ultrawideband application",
+   "International Journal of RF and Microwave Computer-Aided Engineering",
+   "Vol. 26, issue 1, pages 47–53",
+   "",
+   "2016",
+   ""
+  ],
+  [
+   128,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Compact triband cylindrical dielectric resonator antenna with circular slots for wireless application",
+   "Journal of Electromagnetic Waves and Applications",
+   "Vol. 30, Issue 6",
+   "331-340",
+   "2016",
+   ""
+  ],
+  [
+   129,
+   "Pinku Ranjan and Ravi Kumar Gangwar",
+   "Probe feed half split Cylindrical Dielectric Resonator Antenna for Wideband Application",
+   "AEU-International Journal of Electronics and Communications",
+   "Vol. 69, Issue 11",
+   "1709-1714",
+   "2015",
+   ""
+  ],
+  [
+   130,
+   "Reena Kumari and Ravi Kumar Gangwar",
+   "Circular Polarized Dielectric Resonator Antenna: Design and Developments",
+   "Wireless Personal Communications",
+   "Volume 86, Issue 2",
+   "851-886",
+   "2016",
+   ""
+  ],
+  [
+   131,
+   "Anand Sharma and Ravi Kumar Gangwar",
+   "Triple Band Two-Segment Cylindrical Dielectric Resonator Antenna with a Novel Microstrip Feed for WLAN/WiMAX Applications",
+   "Microwave and Optical Technology Letters",
+   "Vol. 57, issue 11",
+   "2649-2655",
+   "2015",
+   ""
+  ],
+  [
+   132,
+   "A.K. Singh, Ravi Kumar Gangwar and B.K. Kanaujia",
+   "Orthogonal slot-loaded coaxially stacked annular ring antenna with circular patch for multiband application",
+   "Journal of Electromagnetic Waves and Applications",
+   "2015. Vol. 29, Issue 12",
+   "1630-1643",
+   "2015",
+   ""
+  ],
+  [
+   133,
+   "Ravi Kumar Ganwgar, Pinku Ranjan and Abhishek Aigel",
+   "Four Element Triangular Dielectric Resonator Antenna for Wireless Application",
+   "International Journal of Microwave and Wireless Technology",
+   "Vol. 9, Issue 1",
+   "113-119",
+   "2017",
+   ""
+  ],
+  [
+   134,
+   "A.K. Singh, Ravi Kumar Gangwar and B.K. Kanaujia",
+   "Wideband and Compact Slot Loaded Annular Ring Microstrip Antenna using L-Probe Proximity-Feed for Wireless Communications",
+   "International Journal of Microwave and Wireless Technology",
+   "Vol. 8, Issue 7",
+   "1085-1093",
+   "2016",
+   ""
+  ],
+  [
+   135,
+   "A.K. Singh, Ravi Kumar Gangwar, B.K. Kanaujia and Abhishek Sharma",
+   "Design and Analysis of Cavity Backed Annular Ring Microstrip Antenna for Personal Wireless Communication",
+   "Wireless Personal Communications",
+   "vol. 83, issue 4",
+   "2647-2656",
+   "2015",
+   ""
+  ],
+  [
+   136,
+   "Ravi Kumar Gangwar, S.P. Singh and D. Kumar",
+   "A Modified Fractal Rectangular Curve Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "International Journal of Signal and Imaging System Engineering",
+   "Vol. 7, No. 1",
+   "43–51",
+   "2014",
+   ""
+  ],
+  [
+   137,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "A New Four Element Wideband Rectangular Dielectric Resonator Antenna Array Terminated in a Bio-medium",
+   "Springer Wireless Personal Communications",
+   "Vol. 73, Issue 3",
+   "663–677",
+   "2013",
+   ""
+  ],
+  [
+   138,
+   "Ravi Kumar Gangwar, S. P. Singh, Meenakshi Choudhary and D. Kumar",
+   "LTCC Glass Ceramic based Dual Segment Cylindrical Dielectric Resonator Antenna",
+   "Journal of Ceramic",
+   "Vol. 2013",
+   "1-8",
+   "2013",
+   ""
+  ],
+  [
+   139,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "Cylindrical dielectric resonator antenna Terminated in a Bio-medium",
+   "Springer Wireless Personal Communications",
+   "Vol. 72, Issue 2",
+   "843–855",
+   "2013",
+   ""
+  ],
+  [
+   140,
+   "Anshul Gupta, Ravi Kumar Gangwar and S. P. Singh",
+   "Three element dual segment triangular dielectric resonator antenna for X-band application",
+   "Progress In Electromagnetic Research C",
+   "Vol. 34",
+   "139-150",
+   "2013",
+   ""
+  ],
+  [
+   141,
+   "Saba Shahin, Vineet Prakash Singh, R. K. Shukla, A. Dhawan, Ravi Kumar Gangwar, S.P. Singh and C.M. Chaturvedi",
+   "2.45 GHz Microwave Irradiation-Induced oxidative Stress affects implementation or pregnancy in Male Mice, Mus musculus",
+   "Applied Biochemistry and Biotechnology",
+   "",
+   "",
+   "2013",
+   ""
+  ],
+  [
+   142,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "SAR distribution in a bio-medium in close proximity with dual segment cylindrical dielectric resonator antenna",
+   "Journal of Medical Engineering and Technology",
+   "Vol. 36, No. 4 , Pages 199-204",
+   "",
+   "2012",
+   ""
+  ],
+  [
+   143,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "SAR distribution in a bio-medium in close proximity with dual segment rectangular dielectric resonator antenna",
+   "International Journal of Microwave and Optical Technology",
+   "Vol.7, no. 1",
+   "26-34",
+   "2012",
+   ""
+  ],
+  [
+   144,
+   "Ravi Kumar Gangwar, S. P. Singh, Meenakshi Choudhary, Nitish Kumar Singh and D. Kumar",
+   "Microwave Dielectric Properties of (Zn1-xMgx)TiO3 (ZMT) Ceramics for Dielectric Resonator Antenna Application",
+   "Journal of Alloy and Compounds",
+   "Vol. 509, issue 42",
+   "10195-10202",
+   "2011",
+   ""
+  ],
+  [
+   145,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "SAR distribution in a bio-medium in close proximity with rectangular dielectric resonator antenna",
+   "Progress in Electromagnetic Research B",
+   "Vol. 31",
+   "157-173",
+   "2011",
+   ""
+  ],
+  [
+   146,
+   "Ravi Kumar Gangwar, S.P. Singh and D. Kumar",
+   "Modified dual segment Rectangular Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "International Journal of Communication, Network and Systems",
+   "vol. 4",
+   "377-383",
+   "2011",
+   ""
+  ],
+  [
+   147,
+   "Vineet Prakash Singh, Priyanka Singh, C.M. Chaturvedi, R. K.Shukla, A. Dhawan, Ravi Kumar Gangwar and S.P. Singh",
+   "2.45 GHz Low CW Microwave Irradiation Alters Circadian organization, spatial memory, DNA structure in Brain Cells and Blood counts of Male Mice, Mus musculus",
+   "Progress in Electromagnetic Research B",
+   "Vol. 29",
+   "23-42",
+   "2011",
+   ""
+  ],
+  [
+   148,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "Wideband dual segment Cylindrical Dielectric Resonator Antenna Terminated in a Bio-medium",
+   "IEEE Microwave Review",
+   "Vol. 16, No. 2",
+   "14-21",
+   "2010",
+   ""
+  ],
+  [
+   149,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "A Modified Fractal Rectangular Curve Dielectric Resonator Antenna for WiMAX Application",
+   "Progress in Electromagnetic Research C",
+   "Vol. 12, 37-51",
+   "",
+   "2010",
+   ""
+  ],
+  [
+   150,
+   "Ravi Kumar Gangwar, S. P. Singh, Meenakshi Choudhary, Nitish Kumar Singh, D. Kumar and Om Prakash",
+   "Study of Dielectric Constant of (1-x) Zn.xMg.TiO3 (ZMT) Ceramic Material at Microwave Frequencies as a Function of Composition x and Processing Temperature",
+   "Journal of Electromagnetic Analysis and Application",
+   "Vol. 2",
+   "664-671",
+   "2010",
+   ""
+  ],
+  [
+   151,
+   "Ravi Kumar Gangwar, S. P. Singh and D. Kumar",
+   "Comparative Studies of Rectangular Dielectric Resonator Antenna with Probe and Microstrip line Feeds",
+   "Archives of Applied Science Research",
+   "Vol. 2(3), 1-10",
+   "",
+   "2010",
+   ""
+  ]
+ ],
+ "patents": [
+  {
+   "inventors": "Tripta Kumari, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "title": "A compact Al2O3 material-based CP MIMO Antenna System with Radome Integration for UAV Video Transmission",
+   "status": "Granted",
+   "date": "10 February 2025",
+   "number": "Patent No. 570367, Application No. 202531010883"
+  },
+  {
+   "inventors": "Kundan Kumar Suman, Tripta Kumari, and Ravi Kumar Gangwar",
+   "title": "Design and Implementation of a CDRA Array for 256-QAM mmWave Transmission using LM",
+   "status": "Granted",
+   "date": "20 January 2025",
+   "number": "Patent No. 572164, Application No. 202531004486"
+  },
+  {
+   "inventors": "Amit Kumar Pandey, Kundan Kumar Suman, and Ravi Kumar Gangwar",
+   "title": "A SD-HMSIW-Based Self-Diplexing Antenna Array for Vehicular DSRC and Public Safety Applications",
+   "status": "Granted",
+   "date": "19 March 2026",
+   "number": "Patent No. 584040, Application No. 202531066824"
+  },
+  {
+   "inventors": "Divyanshi Srivastava, and Ravi Kumar Gangwar",
+   "title": "Conformal AMC-Integrated MIMO Antenna System for Vehicular Applications",
+   "status": "Filed",
+   "date": "October 2025",
+   "number": "Application No. 202631010951"
+  },
+  {
+   "inventors": "Nibash Kumar Sahu, and Ravi Kumar Gangwar",
+   "title": "Compact Dual-band Dual-polarized Wearable Antenna with a via-free Metasurface",
+   "status": "Filed",
+   "date": "July 2026",
+   "number": "Application No. 202631086876"
+  },
+  {
+   "inventors": "Nibash Kumar Sahu, and Ravi Kumar Gangwar",
+   "title": "Compact Dual Band Wearable Antenna with Polarization Diversity Characteristic for Biomedical Applications",
+   "status": "Submitted",
+   "date": "13 July 2026",
+   "number": "Application No. 202631096925"
+  }
+ ]
+}
