@@ -24,16 +24,19 @@
   ],
   "project_staff": [
    {
-    "name": "Sachin Maithani",
-    "joined": "2022",
-    "image": "images/research/10.jpg"
-   },
-   {
     "name": "Dr. Mohd Aijaz Siddiqui",
     "joined": "2025",
     "image": "assets/images/aijaz.jpeg",
     "role": "Project Leader",
-    "project": "MeitY SwaYaan Project"
+    "project": "MeitY SwaYaan Project",
+    "cv": "cv.html?id=aijaz",
+    "email": "aijaz@iisc.ac.in",
+    "linkedin": "https://www.linkedin.com/in/eraijaz/"
+   },
+   {
+    "name": "Sachin Maithani",
+    "joined": "2022",
+    "image": "images/research/10.jpg"
    }
   ],
   "alumni": [

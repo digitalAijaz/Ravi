@@ -6,6 +6,7 @@
 Run after editing anything in data/ or the page list:
     python build.py
 """
+import hashlib
 import json
 import pathlib
 
@@ -42,7 +43,7 @@ TEMPLATE = """<!doctype html>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v={v}">
 </head>
 <body data-page="{page}">
   <header class="site-header">
@@ -63,8 +64,8 @@ TEMPLATE = """<!doctype html>
 
   <footer class="site-footer" id="footer"></footer>
 
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/app.js"></script>
+  <script src="assets/js/data.js?v={v}"></script>
+  <script src="assets/js/app.js?v={v}"></script>
 </body>
 </html>
 """
@@ -79,7 +80,9 @@ OUT.write_text(
 print(f"Wrote {OUT.relative_to(ROOT)} ({OUT.stat().st_size:,} bytes) from {len(bundle)} data files")
 
 name = bundle["profile"]["name"]
+# Version tag from file contents, so browsers fetch fresh CSS/JS after every change.
+v = hashlib.md5(b"".join((ROOT / f).read_bytes() for f in ("assets/css/style.css", "assets/js/app.js", "assets/js/data.js"))).hexdigest()[:8]
 for fname, key, prefix, desc in PAGES:
     title = (f"{prefix} | " if prefix else "") + f"{name} | IIT (ISM) Dhanbad"
-    (ROOT / fname).write_text(TEMPLATE.format(title=title, desc=desc, page=key), encoding="utf-8")
+    (ROOT / fname).write_text(TEMPLATE.format(title=title, desc=desc, page=key, v=v), encoding="utf-8")
 print("Wrote pages:", ", ".join(p[0] for p in PAGES))

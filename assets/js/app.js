@@ -47,7 +47,16 @@
     award: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>',
     users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>',
     book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
+  };  const LINKEDIN_SVG = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>';
+  // Coloured round icon links on a person card: email, LinkedIn, CV.
+  const personIcons = (m) => {
+    const a = [];
+    if (m.email) a.push(`<a class="pi pi-mail" href="mailto:${esc(m.email)}" title="Email" aria-label="Email ${esc(m.name)}">${ICON.mail}</a>`);
+    if (m.linkedin) a.push(`<a class="pi pi-in" href="${esc(m.linkedin)}" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn profile of ${esc(m.name)}">${LINKEDIN_SVG}</a>`);
+    if (m.cv) a.push(`<a class="pi pi-cv" href="${esc(m.cv)}" title="CV" aria-label="CV of ${esc(m.name)}">${ICON.doc}</a>`);
+    return a.length ? `<div class="person-icons">${a.join("")}</div>` : "";
   };
+
   ICON.layers = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></svg>';
   ICON.flask = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6M10 2v7L4.5 19A2 2 0 0 0 6.3 22h11.4a2 2 0 0 0 1.8-3L14 9V2"/><path d="M7 15h10"/></svg>';
   ICON.drone = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.5 5.5h6M16.5 5.5h6"/><path d="M4.5 5.5v3.5M19.5 5.5v3.5M4.5 9h15"/><rect x="8.5" y="9" width="7" height="4.5" rx="2"/><circle cx="12" cy="16" r="1.3"/><path d="m9.5 13.5-2 5M14.5 13.5l2 5M6.5 18.5h2M15.5 18.5h2"/></svg>';
@@ -464,7 +473,7 @@
   function group() {
     const cm = GRP.current_members;
     const people = (arr, role) => arr.map((m) => `
-      <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}</div>`).join("");
+      <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("");
     const sections = [
       ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile }], "Principal Investigator"],
       ["Ph.D. Scholars", cm.phd_students, "Ph.D. Scholar"],

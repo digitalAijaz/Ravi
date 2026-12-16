@@ -439,3 +439,11 @@ td .s { color: var(--muted); font-size: .86rem; }
 .site-nav { margin-left: auto; }
 .grid-auto { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
 img.avatar { object-position: center 20%; }
+/* Coloured icon links on person cards */
+.person-icons { display: flex; justify-content: center; gap: 10px; margin-top: 10px; }
+.person-icons .pi { width: 36px; height: 36px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; transition: transform .15s, box-shadow .15s; }
+.person-icons .pi svg { width: 18px; height: 18px; }
+.person-icons .pi:hover { transform: translateY(-2px); box-shadow: 0 4px 10px rgba(0,0,0,.12); }
+.pi-mail { background: #fde8e7; color: #d93025; }
+.pi-in { background: #e3effb; color: #0a66c2; }
+.pi-cv { background: #e0f5ec; color: #0f9d63; }
