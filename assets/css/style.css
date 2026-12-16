@@ -507,3 +507,5 @@ img.avatar { object-position: center 20%; }
 .ss-nav-s { width: 32px; height: 32px; flex: none; border-radius: 50%; border: 1px solid var(--line); background: var(--surface); color: var(--brand); font-size: 1.3rem; line-height: 1; cursor: pointer; }
 .ss-nav-s:hover { background: var(--brand-soft); }
 .uav-bar.single .ss-nav-s, .uav-bar.single .uav-count { display: none; }
+.kv3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 700px) { .kv3 { grid-template-columns: 1fr; } }
