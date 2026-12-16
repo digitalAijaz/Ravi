@@ -33,12 +33,19 @@
    {
     "name": "Zeeshan Alam",
     "joined": "2025",
-    "role": "Ph.D. Scholar"
+    "image": "assets/images/cv-zeeshan.jpg",
+    "role": "Ph.D. Scholar",
+    "email": "25dr0240@iitism.ac.in",
+    "cv": "cv.html?id=zeeshan"
    },
    {
     "name": "Ankit Sharma",
     "joined": "2026",
-    "role": "Ph.D. Scholar"
+    "image": "assets/images/cv-ankit.jpg",
+    "role": "Ph.D. Scholar",
+    "email": "26dr0008@iitism.ac.in",
+    "linkedin": "https://www.linkedin.com/in/ankit-sharma-b5599822b",
+    "cv": "cv.html?id=ankit"
    },
    {
     "name": "M. Sanjay Vardhan",
@@ -140,17 +147,28 @@
    {
     "name": "Ravi Kumar Agrahari",
     "joined": "2022",
-    "role": "M.Tech."
+    "image": "assets/images/cv-agrahari.jpg",
+    "role": "M.Tech.",
+    "email": "raviagrahari0307@gmail.com",
+    "cv": "cv.html?id=agrahari"
    },
    {
     "name": "Milind Yadav",
     "joined": "2022",
-    "role": "M.Tech."
+    "image": "assets/images/cv-milind.jpg",
+    "role": "M.Tech.",
+    "email": "milindy007@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/milind-yadav-17b446169",
+    "cv": "cv.html?id=milind"
    },
    {
     "name": "Ishu Kumar",
     "joined": "2024",
-    "role": "M.Tech."
+    "image": "assets/images/cv-ishu.jpg",
+    "role": "M.Tech.",
+    "email": "ishukumar174@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/ishu-kumar-b2096b217",
+    "cv": "cv.html?id=ishu"
    }
   ],
   "former_project_staff": [

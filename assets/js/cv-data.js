@@ -150,7 +150,7 @@ window.CV_DATA = {
     joined: "2026",
     email: "26dr0008@iitism.ac.in",
     orcid: "",
-    scholar: "",
+    scholar: "https://share.google/RV8GvIKecSsQbUUfM",
     linkedin: "https://www.linkedin.com/in/ankit-sharma-b5599822b",
     summary: "Ultra wide band antenna for vehicular application.",
     interests: "Antenna design by CST software",
