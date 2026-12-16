@@ -3,7 +3,7 @@
   "phd_students": [
    {
     "name": "Aks Raj",
-    "joined": "2019",
+    "joined": "2018",
     "image": "images/research/5.jpg"
    },
    {
@@ -34,9 +34,38 @@
     "linkedin": "https://www.linkedin.com/in/eraijaz/"
    },
    {
-    "name": "Sachin Maithani",
-    "joined": "2022",
-    "image": "images/research/10.jpg"
+    "name": "Nekkalapu Harichand",
+    "joined": "2026",
+    "image": "assets/images/cv-harichand.jpg",
+    "role": "Project Associate-I",
+    "email": "harichandnekkalapu@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/harichandnekkalapu",
+    "cv": "cv.html?id=harichand",
+    "project": "MeitY SwaYaan Project"
+   },
+   {
+    "name": "Jogesh Nammi",
+    "joined": "2026",
+    "image": "assets/images/cv-jogesh.jpg",
+    "role": "Project Assistant",
+    "email": "jogeshnammi068@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/jogesh-nammi-676760293",
+    "cv": "cv.html?id=jogesh",
+    "project": "MeitY SwaYaan Project"
+   }
+  ],
+  "interns": [
+   {
+    "name": "Md. Kaif Nezami",
+    "joined": "2026",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project"
+   },
+   {
+    "name": "Vinay Singh",
+    "joined": "2026",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project"
    }
   ],
   "alumni": [
@@ -66,7 +95,7 @@
    },
    {
     "name": "Dr. Amit Pandey",
-    "joined": "2019",
+    "joined": "2018",
     "image": "images/research/4.jpg",
     "role": "Ph.D."
    },
@@ -75,6 +104,13 @@
     "joined": "2020",
     "image": "images/research/6.jpg",
     "role": "Ph.D."
+   }
+  ],
+  "former_project_staff": [
+   {
+    "name": "Sachin Maithani",
+    "joined": "2022",
+    "image": "images/research/10.jpg"
    }
   ]
  },
@@ -200,7 +236,7 @@
    "n": 14,
    "name": "Amit Kumar Pandey",
    "title": "Design and Analysis of SIW-Based Self-Diplexing Antennas for IoT Applications",
-   "registered": "2019",
+   "registered": "2018",
    "completed": "2026",
    "submitted": "",
    "position": ""
@@ -218,7 +254,7 @@
    "n": 16,
    "name": "Aksraj",
    "title": "Design, Analysis, and Realization of Frequency Scalable Meta-Structures for Electromagnetic Applications",
-   "registered": "2019",
+   "registered": "2018",
    "completed": "",
    "submitted": "2025",
    "position": ""

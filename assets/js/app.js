@@ -47,7 +47,8 @@
     award: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.5 13 17 22l-5-3-5 3 1.5-9"/></svg>',
     users: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg>',
     book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>',
-  };  const LINKEDIN_SVG = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>';
+  };
+  const LINKEDIN_SVG = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>';
   // Coloured round icon links on a person card: email, LinkedIn, CV.
   const personIcons = (m) => {
     const a = [];
@@ -475,9 +476,10 @@
     const people = (arr, role) => arr.map((m) => `
       <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("");
     const sections = [
-      ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile }], "Principal Investigator"],
-      ["Ph.D. Scholars", cm.phd_students, "Ph.D. Scholar"],
+      ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: "cv.html?id=ravi" }], "Principal Investigator"],
+      ["Research Scholars", cm.phd_students, "Ph.D. Scholar"],
       ["Project Staff", cm.project_staff, "Project Staff"],
+      ["Interns", cm.interns, "Intern"],
       ["Alumni", cm.alumni, "Alumni"],
     ];
     const phdDone = GRP.phd_supervision.filter((p) => p.completed).length;
@@ -501,7 +503,7 @@
           <td class="num">${p.n}</td>
           <td><div class="t">${esc(p.name)}</div><div class="s">${esc(p.title)}</div></td>
           <td>${esc(p.registered)}</td>
-          <td>${p.completed ? esc(p.completed) : p.submitted ? `<span class="badge warn dot">Submitted ${esc(p.submitted)}</span>` : `<span class="badge warn dot">Ongoing</span>`}</td>
+          <td>${p.completed ? esc(p.completed) : p.submitted ? `Submitted ${esc(p.submitted)}` : `<span class="badge warn dot">Ongoing</span>`}</td>
           <td class="s">${esc(p.position || "—")}</td></tr>`).join("")}</tbody>
       </table></div>
     </div></section>
@@ -515,7 +517,12 @@
         <thead><tr><th>#</th><th>Student</th><th>Project title</th><th>Status</th></tr></thead>
         <tbody>${GRP.mtech_supervision.map((p) => `<tr><td class="num">${p.n}</td><td class="t">${esc(p.name)}</td><td>${esc(p.title)}</td><td>${statusBadge(p.status)}</td></tr>`).join("")}</tbody>
       </table></div>
-    </div></section>`;
+    </div></section>
+    ${(cm.former_project_staff || []).length ? `
+    <section class="section alt"><div class="container">
+      <div class="group-title"><h3>Former Project Staff</h3><span class="badge">${cm.former_project_staff.length}</span></div>
+      <div class="grid grid-4">${people(cm.former_project_staff, "Project Staff")}</div>
+    </div></section>` : ""}`;
   }
 
   /* ---------- Teaching ---------- */
@@ -649,6 +656,33 @@
     home: [home], about: [about], research: [research], projects: [projects, projectsMount], facilities: [facilities], publications: [publications, publicationsMount],
     group: [group], teaching: [teaching], administration: [administration], activities: [activities], awards: [awards], careers: [careers], dronelab: [dronelab],
   };
+  // Email icons copy the address and show a short note; if copying fails, the mailto link opens instead.
+  const showToast = (msg, el) => {
+    let t = document.querySelector(".toast");
+    if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
+    t.textContent = msg;
+    const r = el.getBoundingClientRect();
+    t.style.left = `${r.left + r.width / 2 + scrollX}px`;
+    t.style.top = `${r.bottom + 8 + scrollY}px`;
+    t.classList.add("show");
+    clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove("show"), 2200);
+  };
+  const legacyCopy = (text) => {
+    const ta = document.createElement("textarea");
+    ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    let ok = false; try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
+    ta.remove(); return ok;
+  };
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest("a.pi-mail");
+    if (!a) return;
+    e.preventDefault();
+    const email = a.getAttribute("href").replace(/^mailto:/, "");
+    const done = () => showToast("Email ID copied to clipboard", a);
+    const fallback = () => (legacyCopy(email) ? done() : (location.href = a.href));
+    if (navigator.clipboard) navigator.clipboard.writeText(email).then(done, fallback); else fallback();
+  });
   const [view, mount] = VIEWS[PAGE] || VIEWS.home;
   document.getElementById("app").innerHTML = view();
   if (mount) mount();

@@ -447,3 +447,6 @@ img.avatar { object-position: center 20%; }
 .pi-mail { background: #fde8e7; color: #d93025; }
 .pi-in { background: #e3effb; color: #0a66c2; }
 .pi-cv { background: #e0f5ec; color: #0f9d63; }
+/* Short note shown after copying an email address */
+.toast { position: absolute; transform: translate(-50%, -4px); white-space: nowrap; background: linear-gradient(var(--brand-soft), var(--brand-soft)), var(--surface); color: var(--brand); border: 1px solid var(--line); border-radius: 12px; padding: 6px 12px; font-size: .8rem; font-weight: 600; box-shadow: 0 8px 24px rgba(15,23,42,.12); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 1000; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }

@@ -20,6 +20,7 @@
     education: "[Degree, subject], [Institute] | [Year]\n[Degree, subject], [Institute] | [Year]",
     experience: "[Role], [Organisation] | [From] to [To]\n[Role], [Organisation] | [From] to [To]",
     skills: "[Skill or software 1], [Skill or software 2], [Skill or software 3]",
+    // extra: optional [[section title, rows text], ...] for sections beyond the form (used for the PI).
   };
 
   // Current members are all in this department; alumni show their current organization instead.
@@ -37,11 +38,11 @@
       return `<li><span class="main">${t(main)}</span>${side ? `<span class="side">${t(side)}</span>` : ""}</li>`;
     }).join("")}</ul>`;
   }
-  const chips = (s) => `<div class="cv-chips">${String(s).split(",").map((x) => x.trim()).filter(Boolean).map((x) => `<span>${t(x)}</span>`).join("")}</div>`;
+  const chips = (s) => `<div class="cv-chips">${String(s).split(/,(?![^()]*\))/).map((x) => x.trim()).filter(Boolean).map((x) => `<span>${t(x)}</span>`).join("")}</div>`;
   const sec = (title, val, body) => (String(val || "").trim() ? `<section class="cv-sec"><h2>${title}</h2>${body(val)}</section>` : "");
 
   function render(d) {
-    const contact = [["Email", d.email], ["ORCID", d.orcid], ["Scholar", d.scholar], ["LinkedIn", d.linkedin], ["Joined", d.joined]]
+    const contact = [["Email", d.email], ["ORCID", d.orcid], ["Scholar", d.scholar], ["LinkedIn", d.linkedin]]
       .filter(([, v]) => v).map(([k, v]) => `<span><b>${k}</b>${link(v)}</span>`).join("");
     const photo = d.photo
       ? `<img class="cv-photo" src="${esc(d.photo)}" alt="Photo of ${esc(d.name)}">`
@@ -61,6 +62,7 @@
       ${sec("Thesis", d.thesis, rows)}
       ${sec("Education", d.education, rows)}
       ${sec("Experience", d.experience, rows)}
+      ${(d.extra || []).map(([title, val]) => sec(title, val, rows)).join("")}
       ${sec("Technical skills", d.skills, chips)}
       <footer class="cv-foot">
         <span>Research Group of Prof. Ravi Kumar Gangwar, Department of Electronics Engineering, IIT (ISM) Dhanbad</span>
