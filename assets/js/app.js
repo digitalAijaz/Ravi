@@ -475,26 +475,28 @@
     const cm = GRP.current_members;
     const people = (arr, role) => arr.map((m) => `
       <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("");
+    // Fourth value: colour tone of the section (see .grp-* in style.css). Past members share one tone.
     const sections = [
-      ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: "cv.html?id=ravi" }], "Principal Investigator"],
-      ["Research Scholars and Masters Students", cm.phd_students, "Ph.D. Scholar"],
-      ["Project Staff", cm.project_staff, "Project Staff"],
-      ["Interns", cm.interns, "Intern"],
-      ["Alumni", cm.alumni, "Alumni"],
+      ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: "cv.html?id=ravi" }], "Principal Investigator", "pi"],
+      ["Research Scholars and Students", cm.phd_students, "Ph.D. Scholar", "scholar"],
+      ["Project Staff", cm.project_staff, "Project Staff", "staff"],
+      ["Interns", cm.interns, "Intern", "intern"],
+      ["Alumni", cm.alumni, "Alumni", "past"],
+      ["Former Project Staff", cm.former_project_staff || [], "Project Staff", "past"],
     ];
-    return pageHero("Research Group", "People",
-      "Current members of the group.") + `
-    <section class="section"><div class="container">
-      ${sections.filter(([, a]) => a && a.length).map(([t, a, r]) => `
-        <div class="group-title"><h3>${t}</h3>${t === "Principal Investigator" ? "" : `<span class="badge">${a.length}</span>`}</div>
-        <div class="grid grid-4">${people(a, r)}</div>`).join("")}
-    </div></section>
+    const live = sections.filter(([, a]) => a && a.length);
+    const lead = live.filter(([, , , tone]) => tone === "pi");
+    const present = live.filter(([, , , tone]) => tone !== "past" && tone !== "pi");
 
-    ${(cm.former_project_staff || []).length ? `
-    <section class="section alt"><div class="container">
-      <div class="group-title"><h3>Former Project Staff</h3><span class="badge">${cm.former_project_staff.length}</span></div>
-      <div class="grid grid-4">${people(cm.former_project_staff, "Project Staff")}</div>
-    </div></section>` : ""}`;
+    const past = live.filter(([, , , tone]) => tone === "past");
+    const block = (list) => list.map(([t, a, r, tone]) => `<div class="grp grp-${tone}">
+        <div class="group-title"><h3>${t}</h3>${t === "Principal Investigator" ? "" : `<span class="badge">${a.length}</span>`}</div>
+        <div class="grid grid-4">${people(a, r)}</div></div>`).join("");
+    return pageHero("Research Group", "Members and Alumni", "") + `
+    <section class="section"><div class="container">
+      ${block(lead)}${block(present)}
+    </div></section>
+    ${past.length ? `<section class="section alt"><div class="container">${block(past)}</div></section>` : ""}`;
   }
 
   /* ---------- Supervision ---------- */

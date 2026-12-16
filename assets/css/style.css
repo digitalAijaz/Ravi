@@ -350,6 +350,28 @@ mark { background: var(--mark); color: inherit; border-radius: 3px; padding: 0 2
 .group-title:first-child { margin-top: 0; }
 .group-title h3 { margin: 0; }
 
+/* Group page: one colour tone per section; past members (Alumni and below) share the grey tone. */
+.grp-pi      { --tone: #5b3df5; --tone-soft: #f3f0ff; }
+.grp-scholar { --tone: #be185d; --tone-soft: #fdf0f6; }
+.grp-staff   { --tone: #047857; --tone-soft: #e9f7f0; }
+.grp-intern  { --tone: #2563eb; --tone-soft: #edf3ff; }
+.grp-past    { --tone: #64748b; --tone-soft: #f2f4f7; }
+:root[data-theme="dark"] .grp-pi      { --tone: #a594ff; --tone-soft: rgba(165, 148, 255, .10); }
+:root[data-theme="dark"] .grp-scholar { --tone: #f49ac1; --tone-soft: rgba(244, 154, 193, .09); }
+:root[data-theme="dark"] .grp-staff   { --tone: #5eddb0; --tone-soft: rgba(94, 221, 176, .09); }
+:root[data-theme="dark"] .grp-intern  { --tone: #8fb4ff; --tone-soft: rgba(143, 180, 255, .10); }
+:root[data-theme="dark"] .grp-past    { --tone: #a3adc2; --tone-soft: rgba(163, 173, 194, .08); }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .grp-pi      { --tone: #a594ff; --tone-soft: rgba(165, 148, 255, .10); }
+  :root:not([data-theme="light"]) .grp-scholar { --tone: #f49ac1; --tone-soft: rgba(244, 154, 193, .09); }
+  :root:not([data-theme="light"]) .grp-staff   { --tone: #5eddb0; --tone-soft: rgba(94, 221, 176, .09); }
+  :root:not([data-theme="light"]) .grp-intern  { --tone: #8fb4ff; --tone-soft: rgba(143, 180, 255, .10); }
+  :root:not([data-theme="light"]) .grp-past    { --tone: #a3adc2; --tone-soft: rgba(163, 173, 194, .08); }
+}
+.grp + .grp { margin-top: 36px; }
+.grp .group-title h3 { color: var(--tone); }
+.grp .group-title .badge { background: var(--tone-soft); color: var(--tone); }
+
 /* ---------- Table ---------- */
 .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
 table { width: 100%; border-collapse: collapse; font-size: .93rem; }

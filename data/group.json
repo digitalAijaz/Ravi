@@ -31,6 +31,16 @@
     "image": "images/research/9.jpg"
    },
    {
+    "name": "Zeeshan Alam",
+    "joined": "2025",
+    "role": "Ph.D. Scholar"
+   },
+   {
+    "name": "Ankit Sharma",
+    "joined": "2026",
+    "role": "Ph.D. Scholar"
+   },
+   {
     "name": "M. Sanjay Vardhan",
     "joined": "2025",
     "role": "M.Tech. Student"
@@ -126,6 +136,24 @@
     "joined": "2020",
     "image": "images/research/0.jpg",
     "role": "Post-Doctoral Fellow"
+   },
+   {
+    "name": "Ravi Kumar Agrahari",
+    "joined": "2022",
+    "role": "M.Tech.",
+    "project": "Assistant Director, Ministry of Defence, Government of India"
+   },
+   {
+    "name": "Milind Yadav",
+    "joined": "2022",
+    "role": "M.Tech. (2024)",
+    "project": "Senior Engineer, Qualcomm"
+   },
+   {
+    "name": "Ishu Kumar",
+    "joined": "2024",
+    "role": "M.Tech. (2026)",
+    "project": "Project Engineer, HAL Kanpur"
    }
   ],
   "former_project_staff": [
