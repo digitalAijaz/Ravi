@@ -27,7 +27,7 @@ PAGES = [
     ("administration.html", "administration", "Administration", "Administrative experience: leadership roles, committee service and laboratories set up."),
     ("activities.html", "activities", "Activities", "Invited talks, editorial roles, workshops organised and professional service."),
     ("awards.html", "awards", "Awards", "Awards, fellowships and honours."),
-    ("careers.html", "careers", "Careers", "Open positions in the research group."),
+    ("gallery.html", "gallery", "Gallery", "Photos of the group's events, workshops and outreach."),
     ("dronelab.html", "dronelab", "Drone Lab", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
 ]
 

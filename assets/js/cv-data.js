@@ -45,6 +45,32 @@ window.CV_DATA = {
     experience: "Project Assistant, IIT (ISM) Dhanbad | November 2026 – Present\nUAV Engineer Intern | March 2026 – October 2026\nVLSI Physical Design Intern, Abhyasa Semicon Technologies\nTelecom Intern, Visakhapatnam Steel Plant (RINL) | Feb 2025 to march 2025\nEmbedded Systems Intern, Emertxe",
     skills: "Drone Assembly and Integration, UAV Electronics, PCB Design, Electronic Circuit Design using NI Multisim, Microcontroller Programming using MPLAB IDE, Arduino, Embedded Systems, Pixhawk, Mission Planner, VLSI Physical Design, Static Timing Analysis (STA), MATLAB",
   },
+  nibash: {
+    photo: "assets/images/cv-nibash.jpg",
+    name: "Dr. Nibash Kumar Sahu",
+    role: "Post-Doctoral Fellow",
+    email: "nibash11@gmail.com",
+    orcid: "0000-0003-2403-7564",
+    scholar: "https://scholar.google.com/citations?user=edAB8jQAAAAJ&hl=en",
+    linkedin: "https://www.linkedin.com/in/dr-nibash-sahu-85898032/",
+    summary: "Improvement of Next-generation Communication using Metasurface-based Antennas",
+    interests: "Metasurface Based Monopole Antenna, Microstrip Antenna, CPW-fed Monopole Antenna",
+    thesis: "Design and Development of Metasurface Inspired Dual Band Dual Circularly Polarized Monopole Antennas for WBAN Applications | 2024",
+    education: "PhD, Electronics and Communication Engineering, IIIT Bhubaneswar | 2024\nM.Tech, Electronics and Communication Engineering, VSSUT Burla | 2019",
+    experience: "Institute Post Doctoral Fellow (IPDF), IIT (ISM) Dhanbad | 2024 to Continuing",
+    skills: "CST Studio Suite, HFSS, MATLAB, ADS",
+  },
+  nikesh: {
+    photo: "assets/images/cv-nikesh.jpg",
+    name: "Dr. Nikesh Kumar Sahu",
+    role: "Alumni",
+    current_position: "Lead - RF Design (Kavveri Defence & Wireless Technologies Ltd)",
+    email: "nikesh.sahu100@gmail.com",
+    interests: "Panel & Omni Antennas, Massive MIMO, Antenna Array, Filters, RF Switches, RADARs",
+    thesis: "Dielectric Resonator Antennas with Improved Isolation Characteristics for MIMO Applications | 2022",
+    education: "Ph.D., RF & microwave, IIT (ISM) Dhanbad | 2022",
+    skills: "HFSS, CST Studio Suite, ADS, AWR Microwave Office, Empire XPU, MATLAB",
+  },
 };
 
 // The PI's CV is built from the site data (data/*.json, bundled in data.js), so it stays in step with the site.

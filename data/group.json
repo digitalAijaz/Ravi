@@ -2,8 +2,17 @@
  "current_members": {
   "phd_students": [
    {
+    "name": "Dr. Nibash Kumar Sahu",
+    "joined": "2024",
+    "image": "assets/images/cv-nibash.jpg",
+    "role": "Post-Doctoral Fellow",
+    "email": "nibash11@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/dr-nibash-sahu-85898032/",
+    "cv": "cv.html?id=nibash"
+   },
+   {
     "name": "Aks Raj",
-    "joined": "2018",
+    "joined": "2019",
     "image": "images/research/5.jpg"
    },
    {
@@ -70,10 +79,12 @@
   ],
   "alumni": [
    {
-    "name": "Dr. Vivek Sangwan",
-    "joined": "2020",
-    "image": "images/research/0.jpg",
-    "role": "Post-Doctoral Fellow"
+    "name": "Dr. Nikesh Kumar Sahu",
+    "joined": "2015",
+    "image": "assets/images/cv-nikesh.jpg",
+    "role": "Ph.D.",
+    "email": "nikesh.sahu100@gmail.com",
+    "cv": "cv.html?id=nikesh"
    },
    {
     "name": "Dr. Poonam Kumari",
@@ -95,7 +106,7 @@
    },
    {
     "name": "Dr. Amit Pandey",
-    "joined": "2018",
+    "joined": "2019",
     "image": "images/research/4.jpg",
     "role": "Ph.D."
    },
@@ -104,6 +115,12 @@
     "joined": "2020",
     "image": "images/research/6.jpg",
     "role": "Ph.D."
+   },
+   {
+    "name": "Dr. Vivek Sangwan",
+    "joined": "2020",
+    "image": "images/research/0.jpg",
+    "role": "Post-Doctoral Fellow"
    }
   ],
   "former_project_staff": [
@@ -236,7 +253,7 @@
    "n": 14,
    "name": "Amit Kumar Pandey",
    "title": "Design and Analysis of SIW-Based Self-Diplexing Antennas for IoT Applications",
-   "registered": "2018",
+   "registered": "2019",
    "completed": "2026",
    "submitted": "",
    "position": ""
@@ -245,7 +262,7 @@
    "n": 15,
    "name": "Divyanshi Srivastava",
    "title": "Compact Multiband Conformal Antenna for Vehicular Applications",
-   "registered": "2019",
+   "registered": "2020",
    "completed": "2026",
    "submitted": "",
    "position": ""
@@ -254,7 +271,7 @@
    "n": 16,
    "name": "Aksraj",
    "title": "Design, Analysis, and Realization of Frequency Scalable Meta-Structures for Electromagnetic Applications",
-   "registered": "2018",
+   "registered": "2019",
    "completed": "",
    "submitted": "2025",
    "position": ""

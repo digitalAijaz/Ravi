@@ -91,7 +91,7 @@
     ["home", "Home"],
     ["About", [["about", "Profile"], ["administration", "Administration"]]],
     ["Research", [["research", "Research Areas"], ["facilities", "Facilities"]]],
-    ["projects", "Projects"], ["publications", "Publications"], ["group", "Group"], ["teaching", "Teaching"], ["activities", "Activities"], ["awards", "Awards"], ["careers", "Careers"], ["dronelab", "Drone Lab"],
+    ["projects", "Projects"], ["publications", "Publications"], ["group", "Group"], ["teaching", "Teaching"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["dronelab", "Drone Lab"],
   ];
   const pageUrl = (k) => (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
@@ -604,6 +604,30 @@
     </div></section>`;
   }
 
+  /* ---------- Gallery ---------- */
+  function gallery() {
+    const ph = D.gallery.photos;
+    return pageHero("Moments", "Gallery", "Events, workshops and outreach of the group.") + `
+    <section class="section"><div class="container">
+      <div class="slideshow" aria-roledescription="carousel">
+        ${ph.map((p, i) => `<figure class="slide${i ? "" : " active"}"><img src="${esc(img(p.image))}" alt="${esc(p.caption)}" ${i ? 'loading="lazy"' : ""}><figcaption>${esc(p.caption)}</figcaption></figure>`).join("")}
+        <button class="ss-nav ss-prev" aria-label="Previous photo">&#8249;</button>
+        <button class="ss-nav ss-next" aria-label="Next photo">&#8250;</button>
+      </div>
+      <div class="ss-dots">${ph.map((p, i) => `<button class="${i ? "" : "active"}" aria-label="Photo ${i + 1}"></button>`).join("")}</div>
+    </div></section>`;
+  }
+  function galleryMount() {
+    const ss = document.querySelector(".slideshow"), slides = [...ss.querySelectorAll(".slide")], dots = [...document.querySelectorAll(".ss-dots button")];
+    let cur = 0, timer;
+    const show = (n) => { cur = (n + slides.length) % slides.length; slides.forEach((s, i) => s.classList.toggle("active", i === cur)); dots.forEach((d, i) => d.classList.toggle("active", i === cur)); };
+    const play = () => { clearInterval(timer); timer = setInterval(() => show(cur + 1), 5000); };
+    ss.querySelector(".ss-prev").onclick = () => { show(cur - 1); play(); };
+    ss.querySelector(".ss-next").onclick = () => { show(cur + 1); play(); };
+    dots.forEach((d, i) => (d.onclick = () => { show(i); play(); }));
+    play();
+  }
+
   /* ---------- Careers ---------- */
   function careers() {
     const label = (u) => /forms\.gle/.test(u) ? "Application form" : /admission/.test(u) ? "Apply online" : /notice/.test(u) ? "Notice (PDF)" : "Advertisement (PDF)";
@@ -654,9 +678,9 @@
   /* ---------- render this page ---------- */
   const VIEWS = {
     home: [home], about: [about], research: [research], projects: [projects, projectsMount], facilities: [facilities], publications: [publications, publicationsMount],
-    group: [group], teaching: [teaching], administration: [administration], activities: [activities], awards: [awards], careers: [careers], dronelab: [dronelab],
+    group: [group], teaching: [teaching], administration: [administration], activities: [activities], awards: [awards], gallery: [gallery, galleryMount], dronelab: [dronelab],
   };
-  // Email icons copy the address and show a short note; if copying fails, the mailto link opens instead.
+  // On computers, email links and icons copy the address and show a short note; if copying fails, the mailto link opens instead.
   const showToast = (msg, el) => {
     let t = document.querySelector(".toast");
     if (!t) { t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); document.body.appendChild(t); }
@@ -675,10 +699,10 @@
     ta.remove(); return ok;
   };
   document.addEventListener("click", (e) => {
-    const a = e.target.closest("a.pi-mail");
-    if (!a) return;
+    const a = e.target.closest('a[href^="mailto:"]');
+    if (!a || matchMedia("(pointer: coarse)").matches) return; // phones: let the mailto link open the mail-app chooser
     e.preventDefault();
-    const email = a.getAttribute("href").replace(/^mailto:/, "");
+    const email = a.getAttribute("href").replace(/^mailto:/, "").split("?")[0];
     const done = () => showToast("Email ID copied to clipboard", a);
     const fallback = () => (legacyCopy(email) ? done() : (location.href = a.href));
     if (navigator.clipboard) navigator.clipboard.writeText(email).then(done, fallback); else fallback();
