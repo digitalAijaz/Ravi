@@ -22,12 +22,16 @@ PAGES = [
     ("projects.html", "projects", "Sponsored Projects", "Sponsored research and capacity building projects."),
     ("facilities.html", "facilities", "Facilities", "Anechoic chamber and laboratory equipment."),
     ("publications.html", "publications", "Publications", "Journal papers, conference papers, books and book chapters."),
-    ("group.html", "group", "Research Group", "Current group members, Ph.D. theses and M.Tech. projects supervised."),
+    ("group.html", "group", "Research Group", "Current group members."),
+    ("supervision.html", "supervision", "Supervision", "Ph.D. theses and M.Tech. projects supervised."),
     ("teaching.html", "teaching", "Teaching", "UG and PG courses and laboratories taught."),
     ("administration.html", "administration", "Administration", "Administrative experience: leadership roles, committee service and laboratories set up."),
     ("activities.html", "activities", "Activities", "Invited talks, editorial roles, workshops organised and professional service."),
     ("awards.html", "awards", "Awards", "Awards, fellowships and honours."),
     ("gallery.html", "gallery", "Gallery", "Photos of the group's events, workshops and outreach."),
+    ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
+    ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
+    ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
     ("dronelab.html", "dronelab", "Drone Lab", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
 ]
 

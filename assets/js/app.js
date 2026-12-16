@@ -89,9 +89,9 @@
   // [page key, label] or [label, [[page key, label], ...]] for a drop-down
   const NAV = [
     ["home", "Home"],
-    ["About", [["about", "Profile"], ["administration", "Administration"]]],
-    ["Research", [["research", "Research Areas"], ["facilities", "Facilities"]]],
-    ["projects", "Projects"], ["publications", "Publications"], ["group", "Group"], ["teaching", "Teaching"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["dronelab", "Drone Lab"],
+    ["About", [["about", "Profile"], ["administration", "Administration"], ["teaching", "Teaching"], ["supervision", "Supervision"]]],
+    ["Research", [["research", "Research Areas"], ["facilities", "Facilities"], ["publications", "Publications"]]],
+    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", [["dronelab", "Drone Electronics Lab"], ["uav", "UAV Systems"], ["bootcamps", "Drone Bootcamps & Workshop"], ["fleet", "Drone Fleet & Facilities"]]],
   ];
   const pageUrl = (k) => (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
@@ -204,7 +204,7 @@
         ${[
           ["publications", ICON.book, "Publications", `${N.journals} journal and ${N.confs} conference papers, searchable by title, author and year.`],
           ["projects", ICON.antenna, "Sponsored projects", `${N.projects} sponsored research projects funded by MeitY, DST, SERB, DRDO, ISRO and others.`],
-          ["group", ICON.users, "Research group", "Current members, Ph.D. theses and M.Tech. projects."],
+          ["group", ICON.users, "Research group", "Current members, project staff and alumni."],
         ].map(([r, ic, t, d]) => `<a class="card card-hover" href="${pageUrl(r)}" style="color:inherit;text-decoration:none"><div class="icon-badge">${ic}</div><h3>${t}</h3><p class="muted mt-0" style="margin:0">${d}</p></a>`).join("")}
       </div>
     </div></section>
@@ -477,22 +477,32 @@
       <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("");
     const sections = [
       ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: "cv.html?id=ravi" }], "Principal Investigator"],
-      ["Research Scholars", cm.phd_students, "Ph.D. Scholar"],
+      ["Research Scholars and Masters Students", cm.phd_students, "Ph.D. Scholar"],
       ["Project Staff", cm.project_staff, "Project Staff"],
       ["Interns", cm.interns, "Intern"],
       ["Alumni", cm.alumni, "Alumni"],
     ];
-    const phdDone = GRP.phd_supervision.filter((p) => p.completed).length;
-    const mtDone = GRP.mtech_supervision.filter((p) => /completed/i.test(p.status)).length;
     return pageHero("Research Group", "People",
-      "Current members of the group, along with the Ph.D. theses and M.Tech. projects supervised.") + `
+      "Current members of the group.") + `
     <section class="section"><div class="container">
       ${sections.filter(([, a]) => a && a.length).map(([t, a, r]) => `
         <div class="group-title"><h3>${t}</h3>${t === "Principal Investigator" ? "" : `<span class="badge">${a.length}</span>`}</div>
         <div class="grid grid-4">${people(a, r)}</div>`).join("")}
     </div></section>
 
+    ${(cm.former_project_staff || []).length ? `
     <section class="section alt"><div class="container">
+      <div class="group-title"><h3>Former Project Staff</h3><span class="badge">${cm.former_project_staff.length}</span></div>
+      <div class="grid grid-4">${people(cm.former_project_staff, "Project Staff")}</div>
+    </div></section>` : ""}`;
+  }
+
+  /* ---------- Supervision ---------- */
+  function supervision() {
+    const phdDone = GRP.phd_supervision.filter((p) => p.completed).length;
+    const mtDone = GRP.mtech_supervision.filter((p) => /completed/i.test(p.status)).length;
+    return pageHero("Supervision", "Ph.D. and M.Tech. supervision", "Ph.D. theses and M.Tech. projects supervised.") + `
+    <section class="section"><div class="container">
       <div class="toolbar">
         <div><div class="eyebrow">Supervision</div><h2 style="margin:0">Ph.D. theses</h2></div>
         <div class="filters"><span class="badge ok dot">${phdDone} completed</span><span class="badge warn dot">${GRP.phd_supervision.length - phdDone} in progress</span></div>
@@ -508,7 +518,7 @@
       </table></div>
     </div></section>
 
-    <section class="section"><div class="container">
+    <section class="section alt"><div class="container">
       <div class="toolbar">
         <div><div class="eyebrow">Supervision</div><h2 style="margin:0">M.Tech. projects</h2></div>
         <div class="filters"><span class="badge ok dot">${mtDone} completed</span><span class="badge warn dot">${GRP.mtech_supervision.length - mtDone} ongoing</span></div>
@@ -517,12 +527,7 @@
         <thead><tr><th>#</th><th>Student</th><th>Project title</th><th>Status</th></tr></thead>
         <tbody>${GRP.mtech_supervision.map((p) => `<tr><td class="num">${p.n}</td><td class="t">${esc(p.name)}</td><td>${esc(p.title)}</td><td>${statusBadge(p.status)}</td></tr>`).join("")}</tbody>
       </table></div>
-    </div></section>
-    ${(cm.former_project_staff || []).length ? `
-    <section class="section alt"><div class="container">
-      <div class="group-title"><h3>Former Project Staff</h3><span class="badge">${cm.former_project_staff.length}</span></div>
-      <div class="grid grid-4">${people(cm.former_project_staff, "Project Staff")}</div>
-    </div></section>` : ""}`;
+    </div></section>`;
   }
 
   /* ---------- Teaching ---------- */
@@ -597,11 +602,128 @@
 
   /* ---------- Drone Lab ---------- */
   function dronelab() {
-    return pageHero("Drone Lab", "Drone Electronics Laboratory", "") + `
+    const L = D.dronelab;
+    const row = (x) => { const [m, side] = x.split(" | "); return `<li>${esc(m)}${side ? ` <span class="muted">· ${esc(side)}</span>` : ""}</li>`; };
+    const box = (title, arr) => `<div class="card"><h3>${title}</h3><ul class="list-clean">${arr.map(row).join("")}</ul></div>`;
+    return pageHero("Drone Lab", "Drone Electronics Laboratory", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
     <section class="section"><div class="container">
-      <div class="card" style="text-align:center;padding:56px 24px"><div class="icon-badge" style="margin:0 auto 16px">${ICON.drone}</div>
-        <h2 style="margin:0">This page is under construction.</h2></div>
+      <div class="card"><div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p style="margin:0;text-align:justify">${esc(L.intro)}</p></div>
+        <div class="kv">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
+      <div class="dl-stats">${L.stats.map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
+      <div class="slideshow" style="margin-top:24px" aria-roledescription="carousel">
+        ${L.slides.map((p, i) => `<figure class="slide${i ? "" : " active"}"><img src="${esc(img(p.image))}" alt="${esc(p.caption)}" ${i ? 'loading="lazy"' : ""}><figcaption>${esc(p.caption)}</figcaption></figure>`).join("")}
+        <button class="ss-nav ss-prev" aria-label="Previous photo">&#8249;</button>
+        <button class="ss-nav ss-next" aria-label="Next photo">&#8250;</button>
+      </div>
+    </div></section>
+    <section class="section alt"><div class="container">
+      <div class="grid grid-2">
+        ${box("Achievements", L.achievements)}
+        <div style="display:grid;gap:24px;align-content:start">${box("Academic programmes", L.academics)}${box("Training manuals", L.manuals)}</div>
+      </div>
+    </div></section>
+    <section class="section"><div class="container">
+      <div class="grid grid-2">
+        ${box("Events and outreach", L.training)}
+        ${box("Drone platforms and student projects", L.platforms)}
+      </div>
+      <div style="margin-top:24px">${box("Antenna research for UAVs", L.research)}</div>
+      <div class="btn-row" style="margin-top:24px"><a class="btn btn-solid" href="bootcamps.html">Drone Bootcamps &amp; Workshop</a><a class="btn btn-outline" href="fleet.html">Drone Fleet &amp; Facilities</a></div>
+      <p class="muted" style="text-align:center;margin:40px 0 0">This page is under construction.</p>
     </div></section>`;
+  }
+
+  /* ---------- Drone Bootcamps & Workshop ---------- */
+  function bootcamps() {
+    const L = D.dronelab;
+    return pageHero("Drone Lab", "Drone Bootcamps & Workshop", "Theoretical and practical training on all aspects of drone designing, assembling and flying, for students and armed forces across India.") + `
+    <section class="section"><div class="container">
+      <div class="dl-stats" style="margin-top:0">${L.stats.slice(0, 3).map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
+      <div class="group-title" style="margin-top:32px"><h3>Major topics covered</h3></div>
+      <ul class="chips">${L.topics.map((x) => `<li class="chip">${esc(x)}</li>`).join("")}</ul>
+      <div class="grid grid-3">
+        ${L.bootcamps.map((b, i) => `<div class="card bc-card">
+          <button class="bc-thumb" data-bc="${i}" aria-label="View ${b.photos.length} photos, ${esc(b.place)}"><img src="${esc(img(b.photos[0]))}" alt="${esc(b.type || "Drone bootcamp")}, ${esc(b.place)}" loading="lazy"><span class="bc-count">${b.photos.length} photos</span></button>
+          <h4>${esc(b.place)}</h4><div class="meta">${esc(b.date)}${b.type ? ` <span class="badge">${esc(b.type)}</span>` : ""}${b.defence ? ` <span class="badge blue">Armed forces</span>` : ""}</div>
+        </div>`).join("")}
+      </div>
+    </div></section>
+    <div class="bc-viewer" role="dialog" aria-modal="true" aria-label="Photo slideshow" hidden>
+      <button class="bv-close" aria-label="Close">&times;</button>
+      <button class="ss-nav bv-prev" aria-label="Previous photo">&#8249;</button>
+      <figure><img alt=""><figcaption></figcaption></figure>
+      <button class="ss-nav bv-next" aria-label="Next photo">&#8250;</button>
+    </div>`;
+  }
+  function bootcampsMount() {
+    const L = D.dronelab, v = document.querySelector(".bc-viewer"), im = v.querySelector("img"), cap = v.querySelector("figcaption");
+    let b = null, cur = 0, timer;
+    const show = (n) => { cur = (n + b.photos.length) % b.photos.length; im.src = img(b.photos[cur]); im.alt = `${b.place}, photo ${cur + 1}`; cap.textContent = `${b.type || "Drone Bootcamp"}, ${b.place}, ${b.date} · ${cur + 1} / ${b.photos.length}`; };
+    const play = () => { clearInterval(timer); timer = setInterval(() => show(cur + 1), 4000); };
+    const close = () => { v.hidden = true; clearInterval(timer); document.body.style.overflow = ""; };
+    document.querySelectorAll(".bc-thumb").forEach((t) => (t.onclick = () => { b = L.bootcamps[+t.dataset.bc]; show(0); v.hidden = false; document.body.style.overflow = "hidden"; play(); }));
+    v.querySelector(".bv-prev").onclick = () => { show(cur - 1); play(); };
+    v.querySelector(".bv-next").onclick = () => { show(cur + 1); play(); };
+    v.querySelector(".bv-close").onclick = close;
+    v.addEventListener("click", (e) => { if (e.target === v) close(); });
+    document.addEventListener("keydown", (e) => { if (v.hidden) return; if (e.key === "Escape") close(); if (e.key === "ArrowLeft") { show(cur - 1); play(); } if (e.key === "ArrowRight") { show(cur + 1); play(); } });
+  }
+
+  /* ---------- Drone Fleet & Facilities ---------- */
+  function fleet() {
+    const L = D.dronelab;
+    return pageHero("Drone Lab", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory.") + `
+    <section class="section"><div class="container">
+      <div class="group-title"><h3>Drone fleet</h3><span class="badge">${L.fleet.length}</span></div>
+      <div class="grid grid-3">
+        ${L.fleet.map((f) => `<div class="card fleet-card"><div class="fleet-img">${f.images.map((p, i) => `<img src="${esc(img(p))}" alt="${esc(f.name)}" loading="lazy" class="${i ? "" : "on"}">`).join("")}</div><h4>${esc(f.name)}</h4></div>`).join("")}
+      </div>
+    </div></section>
+    <section class="section alt"><div class="container">
+      <div class="group-title"><h3>Facilities</h3></div>
+      <div class="grid grid-3">
+        ${L.facilities.map((f) => `<div class="card fleet-card"><div class="fleet-img"><img src="${esc(img(f.image))}" alt="${esc(f.name)}" loading="lazy" class="on"></div><h4>${esc(f.name)}</h4></div>`).join("")}
+      </div>
+      <p class="muted" style="text-align:center;margin:32px 0 0">This section is under construction.</p>
+    </div></section>`;
+  }
+  function fleetMount() {
+    const sets = [...document.querySelectorAll(".fleet-img")].filter((s) => s.children.length > 1);
+    setInterval(() => sets.forEach((s) => { const k = [...s.children], c = k.findIndex((x) => x.classList.contains("on")); k[c].classList.remove("on"); k[(c + 1) % k.length].classList.add("on"); }), 3000);
+  }
+
+  /* ---------- UAV Systems ---------- */
+  function uav() {
+    const U = D.uav;
+    return pageHero("Drone Lab", "UAV Systems", U.intro) + `
+    <section class="section"><div class="container"><div class="grid grid-2">
+      ${U.projects.map((p) => `<article class="card uav-card">
+        <h3>${esc(p.title)}${p.status ? ` <span class="badge warn dot" style="margin-left:6px;vertical-align:middle">${esc(p.status)}</span>` : ""}</h3>
+        <div class="uav-ss" aria-roledescription="carousel" aria-label="${esc(p.title)}">
+          <div class="uav-slides">${p.slides.map((s, i) => `<figure class="uav-slide${i ? "" : " active"}" data-caption="${esc(s.caption)}">${s.type === "video"
+            ? `<video src="${esc(img(s.src))}" ${s.poster ? `poster="${esc(img(s.poster))}"` : ""} muted playsinline preload="${i ? "none" : "metadata"}" controls aria-label="${esc(s.alt)}"></video>`
+            : `<img src="${esc(img(s.src))}" alt="${esc(s.alt)}" loading="lazy">`}</figure>`).join("")}</div>
+          <div class="uav-bar${p.slides.length > 1 ? "" : " single"}"><button class="ss-nav-s" data-dir="-1" aria-label="Previous">&#8249;</button><p class="uav-cap">${esc(p.slides[0].caption)}</p><span class="uav-count">1 / ${p.slides.length}</span><button class="ss-nav-s" data-dir="1" aria-label="Next">&#8250;</button></div>
+        </div>
+        <p style="margin:0;text-align:justify">${esc(p.desc)}</p>
+        ${p.tags.length ? `<ul class="chips" style="margin:0">${p.tags.map((x) => `<li class="chip">${esc(x)}</li>`).join("")}</ul>` : ""}
+      </article>`).join("")}
+    </div></div></section>`;
+  }
+  function uavMount() {
+    document.querySelectorAll(".uav-ss").forEach((ss) => {
+      const sl = [...ss.querySelectorAll(".uav-slide")], cap = ss.querySelector(".uav-cap"), cnt = ss.querySelector(".uav-count");
+      let cur = 0, timer;
+      const show = (n) => {
+        sl.forEach((s) => s.querySelector("video") && s.querySelector("video").pause());
+        cur = (n + sl.length) % sl.length; sl.forEach((s, i) => s.classList.toggle("active", i === cur));
+        cap.textContent = sl[cur].dataset.caption; cnt.textContent = `${cur + 1} / ${sl.length}`;
+      };
+      const play = () => { clearInterval(timer); timer = setInterval(() => { const v = sl[cur].querySelector("video"); if (v && !v.paused) return; show(cur + 1); }, 4500); };
+      ss.querySelectorAll(".ss-nav-s").forEach((b) => (b.onclick = () => { show(cur + +b.dataset.dir); play(); }));
+      ss.querySelectorAll("video").forEach((v) => { v.addEventListener("play", () => clearInterval(timer)); v.addEventListener("pause", play); v.addEventListener("ended", () => { show(cur + 1); play(); }); });
+      play();
+    });
   }
 
   /* ---------- Gallery ---------- */
@@ -678,7 +800,7 @@
   /* ---------- render this page ---------- */
   const VIEWS = {
     home: [home], about: [about], research: [research], projects: [projects, projectsMount], facilities: [facilities], publications: [publications, publicationsMount],
-    group: [group], teaching: [teaching], administration: [administration], activities: [activities], awards: [awards], gallery: [gallery, galleryMount], dronelab: [dronelab],
+    group: [group], teaching: [teaching], supervision: [supervision], administration: [administration], activities: [activities], awards: [awards], gallery: [gallery, galleryMount], dronelab: [dronelab, galleryMount], bootcamps: [bootcamps, bootcampsMount], uav: [uav, uavMount], fleet: [fleet, fleetMount],
   };
   // On computers, email links and icons copy the address and show a short note; if copying fails, the mailto link opens instead.
   const showToast = (msg, el) => {
