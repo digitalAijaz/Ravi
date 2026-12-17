@@ -10,11 +10,19 @@
    "Prof. Jaisingh T"
   ],
   [
+   "Domain Expert",
+   "Prof. Jeevesh Kumar"
+  ],
+  [
    "Sponsor",
    "Ministry of Electronics and Information Technology (MeitY)"
   ],
   [
-   "Project",
+   "Project Name",
+   "SwaYaan Project"
+  ],
+  [
+   "Project Duration",
    "Started December 2022, 5 years"
   ]
  ],
@@ -809,6 +817,54 @@
   {
    "name": "Creality K2 Plus 3D Printer",
    "image": "assets/images/fleet/k2plus.webp"
+  }
+ ],
+ "team": {
+  "staff": [
+   {
+    "name": "Aks Raj",
+    "role": "Research Associate-I",
+    "project": "MeitY SwaYaan Project",
+    "joined": "2024",
+    "image": "images/research/5.jpg"
+   }
+  ],
+  "interns": [
+   {
+    "name": "Md. Kaif Nezami",
+    "joined": "2026",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project"
+   },
+   {
+    "name": "Vinay Singh",
+    "joined": "2026",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project"
+   }
+  ],
+  "former": [
+   {
+    "name": "Sachin Maithani",
+    "joined": "2022",
+    "image": "images/research/10.jpg"
+   }
+  ]
+ },
+ "faculty": [
+  {
+   "name": "Prof. Ravi Kumar Gangwar",
+   "role": "Principal Investigator"
+  },
+  {
+   "name": "Prof. Jaisingh T",
+   "role": "Co-Principal Investigator",
+   "project": "Associate Professor, Department of Electronics Engineering"
+  },
+  {
+   "name": "Prof. Jeevesh Kumar",
+   "role": "Domain Expert",
+   "project": "Assistant Professor, Department of Electronics Engineering"
   }
  ]
 }

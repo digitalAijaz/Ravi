@@ -32,6 +32,7 @@ PAGES = [
     ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
     ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
     ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
+    ("team.html", "team", "Project Team", "Project team of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
     ("dronelab.html", "dronelab", "Drone Lab", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
 ]
 

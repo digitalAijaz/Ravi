@@ -91,7 +91,7 @@
     ["home", "Home"],
     ["About", [["about", "Profile"], ["administration", "Administration"], ["teaching", "Teaching"], ["supervision", "Supervision"]]],
     ["Research", [["research", "Research Areas"], ["facilities", "Facilities"], ["publications", "Publications"]]],
-    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", [["dronelab", "Drone Electronics Lab"], ["uav", "UAV Systems"], ["bootcamps", "Drone Bootcamps & Workshop"], ["fleet", "Drone Fleet & Facilities"]]],
+    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", [["dronelab", "Drone Electronics Lab"], ["uav", "UAV Systems"], ["bootcamps", "Drone Bootcamps & Workshop"], ["fleet", "Drone Fleet & Facilities"], ["team", "Project Team"]]],
   ];
   const pageUrl = (k) => (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
@@ -471,10 +471,12 @@
   }
 
   /* ---------- Group ---------- */
+  const peopleCards = (arr, role) => arr.map((m) => `
+    <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("");
+
   function group() {
     const cm = GRP.current_members;
-    const people = (arr, role) => arr.map((m) => `
-      <div class="card person card-hover">${avatar(m.name, m.image)}<h4>${esc(m.name)}</h4><div class="meta">${esc(m.role || role)}</div>${m.project ? `<div class="meta">${esc(m.project)}</div>` : ""}${m.joined ? `<div class="meta">Joined ${esc(m.joined)}</div>` : ""}${m.website ? `<a class="person-link" href="${esc(m.website)}" target="_blank" rel="noopener">Website ↗</a>` : ""}${personIcons(m)}</div>`).join("");
+    const people = peopleCards;
     // Fourth value: colour tone of the section (see .grp-* in style.css). Past members share one tone.
     const sections = [
       ["Principal Investigator", [{ name: "Prof. Ravi Kumar Gangwar", role: "Principal Investigator", project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: "cv.html?id=ravi" }], "Principal Investigator", "pi"],
@@ -497,6 +499,24 @@
       ${block(lead)}${block(present)}
     </div></section>
     ${past.length ? `<section class="section alt"><div class="container">${block(past)}</div></section>` : ""}`;
+  }
+
+  /* ---------- Project Team (Drone Lab) ---------- */
+  function team() {
+    const T = D.dronelab.team;
+    const sections = [
+      ["Faculty", D.dronelab.faculty.map((f) => (f.name === "Prof. Ravi Kumar Gangwar"
+        ? { ...f, project: "Professor, Department of Electronics Engineering", image: D.images.profile, email: P.emails[0], linkedin: P.links.linkedin, cv: "cv.html?id=ravi" } : f)), "Faculty", "pi"],
+      ["Project Staff", [...GRP.current_members.project_staff, ...T.staff], "Project Staff", "staff"],
+      ["Interns", T.interns, "Intern", "intern"],
+      ["Former Project Staff", T.former, "Project Staff", "past"],
+    ];
+    return pageHero("Drone Lab", "Project Team", "The team of the Drone Electronics Laboratory.") + `
+    <section class="section"><div class="container">
+      ${sections.map(([title, arr, role, tone]) => `<div class="grp grp-${tone}">
+        <div class="group-title"><h3>${title}</h3><span class="badge">${arr.length}</span></div>
+        <div class="grid grid-4">${peopleCards(arr, role)}</div></div>`).join("")}
+    </div></section>`;
   }
 
   /* ---------- Supervision ---------- */
@@ -610,7 +630,7 @@
     return pageHero("Drone Lab", "Drone Electronics Laboratory", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
     <section class="section"><div class="container">
       <div class="card"><div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p style="margin:0;text-align:justify">${esc(L.intro)}</p></div>
-        <div class="kv">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
+        <div class="kv kv3">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
       <div class="dl-stats">${L.stats.map(([n, l]) => `<div class="card"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("")}</div>
       <div class="slideshow" style="margin-top:24px" aria-roledescription="carousel">
         ${L.slides.map((p, i) => `<figure class="slide${i ? "" : " active"}"><img src="${esc(img(p.image))}" alt="${esc(p.caption)}" ${i ? 'loading="lazy"' : ""}><figcaption>${esc(p.caption)}</figcaption></figure>`).join("")}
@@ -802,7 +822,7 @@
   /* ---------- render this page ---------- */
   const VIEWS = {
     home: [home], about: [about], research: [research], projects: [projects, projectsMount], facilities: [facilities], publications: [publications, publicationsMount],
-    group: [group], teaching: [teaching], supervision: [supervision], administration: [administration], activities: [activities], awards: [awards], gallery: [gallery, galleryMount], dronelab: [dronelab, galleryMount], bootcamps: [bootcamps, bootcampsMount], uav: [uav, uavMount], fleet: [fleet, fleetMount],
+    group: [group], teaching: [teaching], supervision: [supervision], administration: [administration], activities: [activities], awards: [awards], gallery: [gallery, galleryMount], dronelab: [dronelab, galleryMount], bootcamps: [bootcamps, bootcampsMount], uav: [uav, uavMount], fleet: [fleet, fleetMount], team: [team],
   };
   // On computers, email links and icons copy the address and show a short note; if copying fails, the mailto link opens instead.
   const showToast = (msg, el) => {
@@ -822,6 +842,25 @@
     let ok = false; try { ok = document.execCommand("copy"); } catch (err) { ok = false; }
     ta.remove(); return ok;
   };
+  // CV links open in a pop-up over the current page, with a close button at the top right.
+  const cvViewer = () => {
+    let v = document.getElementById("cv-viewer");
+    if (v) return v;
+    v = document.createElement("div"); v.id = "cv-viewer"; v.className = "cv-viewer"; v.hidden = true;
+    v.innerHTML = '<div class="cvv-box"><button type="button" class="cvv-close" aria-label="Close CV">&times;</button><iframe title="CV"></iframe></div>';
+    document.body.appendChild(v);
+    const close = () => { v.hidden = true; v.querySelector("iframe").src = "about:blank"; document.body.style.overflow = ""; };
+    v.addEventListener("click", (e) => { if (e.target === v || e.target.closest(".cvv-close")) close(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !v.hidden) close(); });
+    return v;
+  };
+  document.addEventListener("click", (e) => {
+    const c = e.target.closest('a[href^="cv.html"]');
+    if (!c || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    const v = cvViewer(); v.querySelector("iframe").src = c.getAttribute("href");
+    v.hidden = false; document.body.style.overflow = "hidden"; v.querySelector(".cvv-close").focus();
+  });
   document.addEventListener("click", (e) => {
     const a = e.target.closest('a[href^="mailto:"]');
     if (!a || matchMedia("(pointer: coarse)").matches) return; // phones: let the mailto link open the mail-app chooser

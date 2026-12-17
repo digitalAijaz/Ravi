@@ -331,7 +331,7 @@
    },
    {
     "n": 13,
-    "name": "CNC Machine",
+    "name": "PCB Machine",
     "model": "VERIFY (source showed E4982A, likely a copy error)",
     "make": "not specified",
     "image": "images/equip/6.jpg"

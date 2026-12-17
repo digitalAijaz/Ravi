@@ -11,26 +11,6 @@
     "cv": "cv.html?id=nibash"
    },
    {
-    "name": "Aks Raj",
-    "joined": "2019",
-    "image": "images/research/5.jpg"
-   },
-   {
-    "name": "Rahul Singh",
-    "joined": "2020",
-    "image": "images/research/7.jpg"
-   },
-   {
-    "name": "Manish Rauniyar",
-    "joined": "2020",
-    "image": "images/research/8.jpg"
-   },
-   {
-    "name": "Sanghmitra",
-    "joined": "2021",
-    "image": "images/research/9.jpg"
-   },
-   {
     "name": "Zeeshan Alam",
     "joined": "2025",
     "image": "assets/images/cv-zeeshan.jpg",
@@ -48,9 +28,13 @@
     "cv": "cv.html?id=ankit"
    },
    {
-    "name": "M. Sanjay Vardhan",
-    "joined": "2025",
-    "role": "M.Tech. Student"
+    "name": "Deepak A G",
+    "joined": "2026",
+    "image": "assets/images/cv-deepak.jpg",
+    "role": "Ph.D. Scholar",
+    "email": "26DP0152@iitism.ac.in",
+    "linkedin": "https://www.linkedin.com/in/deepak-a-g-1b544076",
+    "cv": "cv.html?id=deepak"
    }
   ],
   "project_staff": [
@@ -85,20 +69,7 @@
     "project": "MeitY SwaYaan Project"
    }
   ],
-  "interns": [
-   {
-    "name": "Md. Kaif Nezami",
-    "joined": "2026",
-    "role": "Project Intern",
-    "project": "MeitY SwaYaan Project"
-   },
-   {
-    "name": "Vinay Singh",
-    "joined": "2026",
-    "role": "Project Intern",
-    "project": "MeitY SwaYaan Project"
-   }
-  ],
+  "interns": [],
   "alumni": [
    {
     "name": "Dr. Nikesh Kumar Sahu",
@@ -109,43 +80,13 @@
     "cv": "cv.html?id=nikesh"
    },
    {
-    "name": "Dr. Poonam Kumari",
-    "joined": "2017",
-    "image": "images/research/1.jpg",
-    "role": "Ph.D."
-   },
-   {
-    "name": "Dr. Kundan Kumar Suman",
-    "joined": "2018",
-    "image": "images/research/2.jpg",
-    "role": "Ph.D."
-   },
-   {
-    "name": "Dr. Tripta Kumari",
-    "joined": "2018",
-    "image": "images/research/3.jpg",
-    "role": "Ph.D."
-   },
-   {
     "name": "Dr. Amit Pandey",
     "joined": "2019",
-    "image": "images/research/4.jpg",
+    "image": "assets/images/cv-amit.jpg",
     "role": "Ph.D.",
     "email": "amitpandeynitn@gmail.com",
     "linkedin": "https://www.linkedin.com/in/amit-pandey-487a6a195/",
     "cv": "cv.html?id=amit"
-   },
-   {
-    "name": "Dr. Divyanshi Srivastava",
-    "joined": "2020",
-    "image": "images/research/6.jpg",
-    "role": "Ph.D."
-   },
-   {
-    "name": "Dr. Vivek Sangwan",
-    "joined": "2020",
-    "image": "images/research/0.jpg",
-    "role": "Post-Doctoral Fellow"
    },
    {
     "name": "Ravi Kumar Agrahari",
@@ -183,13 +124,7 @@
     "cv": "cv.html?id=danish"
    }
   ],
-  "former_project_staff": [
-   {
-    "name": "Sachin Maithani",
-    "joined": "2022",
-    "image": "images/research/10.jpg"
-   }
-  ]
+  "former_project_staff": []
  },
  "phd_supervision": [
   {
@@ -258,7 +193,7 @@
   {
    "n": 8,
    "name": "Nikesh Kumar Sahu",
-   "title": "Design and Development of dual-polarized Dielectric Resonator Antennas for MIMO Applications",
+   "title": "Dielectric Resonator Antennas with Improved Isolation Characteristics for MIMO Applications",
    "registered": "2016",
    "completed": "2022",
    "submitted": "",
@@ -449,7 +384,7 @@
   {
    "n": 19,
    "name": "Ravi Kumar Agrahari (2020-22)",
-   "title": "Broadband Conformal Antennas for Airborne Applications",
+   "title": "Broadband Conformal Antenna for Airborne Application",
    "status": "Completed"
   },
   {
@@ -467,7 +402,7 @@
   {
    "n": 22,
    "name": "Milind Yadav (2022-24)",
-   "title": "Design and Development of Full Duplex Tx/Rx antenna for Vehicular Applications",
+   "title": "Design and Development of Full-Duplex Tx/Rx Antennas for Vehicular Communications",
    "status": "Completed"
   },
   {
@@ -479,7 +414,7 @@
   {
    "n": 24,
    "name": "Deepak AG (2023-25)",
-   "title": "Full Duplex filtering antenna array for Vehicular Applications",
+   "title": "Full Duplex Filtering Antenna for Vehicular Application",
    "status": "Completed"
   },
   {
@@ -491,7 +426,7 @@
   {
    "n": 26,
    "name": "Ishu Kumar (2024-26)",
-   "title": "Design and Development of millimeter wave antennas for vehicular applications",
+   "title": "SIW based mm wave Antenna Arrays for Vehicular Applications",
    "status": "Completed"
   },
   {
