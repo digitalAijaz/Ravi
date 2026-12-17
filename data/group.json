@@ -176,7 +176,11 @@
    {
     "name": "Muhammed Danish M P",
     "joined": "2024",
-    "role": "M.Tech."
+    "image": "assets/images/cv-danish.jpg",
+    "role": "M.Tech.",
+    "email": "muhammeddanishmp308038@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/muhammed-danish-mp-64485a212",
+    "cv": "cv.html?id=danish"
    }
   ],
   "former_project_staff": [
