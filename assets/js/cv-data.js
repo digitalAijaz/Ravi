@@ -159,6 +159,23 @@ window.CV_DATA = {
     experience: "Reconfigurable Intelligent Surface (RIS) design and simulation, IIT Bhilai | 6 months\nIntegrated Sensing and Communication (ISAC), Thapar University | 6 months",
     skills: "CST, HFSS",
   },
+  amit: {
+    photo: "assets/images/cv-amit.jpg",
+    name: "Dr. Amit Kr Pandey",
+    role: "Alumni",
+    current_position: "Postdoctoral Researcher, Linköping University, Sweden",
+    joined: "2019",
+    email: "amitpandeynitn@gmail.com",
+    orcid: "https://orcid.org/0000-0001-5721-1341",
+    scholar: "https://scholar.google.com/citations?user=df0JTJoAAAAJ&hl=en",
+    linkedin: "https://www.linkedin.com/in/amit-pandey-487a6a195/",
+    summary: "Dr. Amit Kr Pandey received his Ph.D. in Electronics Engineering from the Indian Institute of Technology (ISM), Dhanbad, in May 2026. His doctoral research involved the design, analysis, and performance enhancement of substrate integrated waveguide (SIW)-based self-diplexing antennas for IoT applications. His research interests include SIW-based antennas, MIMO antenna systems, millimeter-wave antennas, and antenna arrays. His research contributions include publications in IEEE journals and patents in the field of antenna design.",
+    interests: "Substrate Integrated Waveguide (SIW) Antennas, Self-Diplexing Antennas, MIMO Antennas, Millimeter-Wave Antennas, Antenna Arrays",
+    thesis: "Design and Analysis of SIW-Based Self-Diplexing Antennas for IoT Applications | May 2026",
+    education: "Ph.D., Electronics Engineering, Indian Institute of Technology (ISM) Dhanbad | 2026\nM.Tech., Electronics Engineering, National Institute of Technology Nagaland | 2019",
+    experience: "Postdoctoral Researcher, Linköping University, Sweden | September 2026 to present\nSenior Project Associate (SPA), IIT (ISM) Dhanbad (DRDO-sponsored Project) | May 2024 to October 2025",
+    skills: "ANSYS HFSS, CST Studio Suite, Keysight ADS, MATLAB",
+  },
 };
 
 // The PI's CV is built from the site data (data/*.json, bundled in data.js), so it stays in step with the site.

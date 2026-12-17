@@ -130,7 +130,10 @@
     "name": "Dr. Amit Pandey",
     "joined": "2019",
     "image": "images/research/4.jpg",
-    "role": "Ph.D."
+    "role": "Ph.D.",
+    "email": "amitpandeynitn@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/amit-pandey-487a6a195/",
+    "cv": "cv.html?id=amit"
    },
    {
     "name": "Dr. Divyanshi Srivastava",
