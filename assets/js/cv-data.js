@@ -176,6 +176,23 @@ window.CV_DATA = {
     experience: "Postdoctoral Researcher, Linköping University, Sweden | September 2026 to present\nSenior Project Associate (SPA), IIT (ISM) Dhanbad (DRDO-sponsored Project) | May 2024 to October 2025",
     skills: "ANSYS HFSS, CST Studio Suite, Keysight ADS, MATLAB",
   },
+  danish: {
+    photo: "assets/images/cv-danish.jpg",
+    name: "Muhammed Danish M P",
+    role: "Alumni",
+    current_position: "RF Software Engineer, Qualcomm",
+    joined: "2024",
+    email: "muhammeddanishmp308038@gmail.com",
+    orcid: "",
+    scholar: "",
+    linkedin: "https://www.linkedin.com/in/muhammed-danish-mp-64485a212",
+    summary: "Working as an RF software engineer at Qualcomm Hyderabad. Part of the RF calibration team.",
+    interests: "Antenna arrays, Vivaldi antenna",
+    thesis: "Compact and conformal antenna for EW applications | 2026",
+    education: "M.Tech., RF and Microwave Engineering, IIT (ISM) Dhanbad | 2026",
+    experience: "RF Software Engineer, Qualcomm | 2026 to present",
+    skills: "HFSS, ADS, CST",
+  },
 };
 
 // The PI's CV is built from the site data (data/*.json, bundled in data.js), so it stays in step with the site.
