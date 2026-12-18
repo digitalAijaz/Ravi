@@ -69,8 +69,36 @@
     "project": "MeitY SwaYaan Project"
    }
   ],
-  "interns": [],
+  "interns": [
+   {
+    "name": "Md. Kaif Nezami",
+    "joined": "2026",
+    "image": "assets/images/cv-kaif.jpg",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project",
+    "email": "mdkaif.ece24@bitsindri.ac.in",
+    "linkedin": "https://www.linkedin.com/in/md-kaif-nezami-029507313",
+    "cv": "cv.html?id=kaif"
+   }
+  ],
   "alumni": [
+   {
+    "name": "Dr. Gourab Das",
+    "joined": "2014",
+    "image": "assets/images/cv-gourab.jpg",
+    "role": "Ph.D.",
+    "email": "gourabdas@pec.edu.in",
+    "linkedin": "https://www.linkedin.com/in/gourab-das-22126966/",
+    "cv": "cv.html?id=gourab"
+   },
+   {
+    "name": "Dr. Anand Sharma",
+    "joined": "2014",
+    "image": "assets/images/cv-anand.jpg",
+    "role": "Ph.D.",
+    "email": "anandsharma@mnnit.ac.in",
+    "cv": "cv.html?id=anand"
+   },
    {
     "name": "Dr. Nikesh Kumar Sahu",
     "joined": "2015",
@@ -87,6 +115,15 @@
     "email": "amitpandeynitn@gmail.com",
     "linkedin": "https://www.linkedin.com/in/amit-pandey-487a6a195/",
     "cv": "cv.html?id=amit"
+   },
+   {
+    "name": "Rishi Kashyap",
+    "joined": "2019",
+    "image": "assets/images/cv-rishi.jpg",
+    "role": "M.Tech.",
+    "email": "rishikashyapbcas@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/rishi-k-63489616a",
+    "cv": "cv.html?id=rishi"
    },
    {
     "name": "Ravi Kumar Agrahari",

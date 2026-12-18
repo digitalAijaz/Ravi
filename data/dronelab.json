@@ -817,24 +817,24 @@
   {
    "name": "Creality K2 Plus 3D Printer",
    "image": "assets/images/fleet/k2plus.webp"
+  },
+  {
+   "name": "Hantek 6022BL PC Oscilloscope",
+   "image": "assets/images/fleet/hantek6022bl.webp"
   }
  ],
  "team": {
-  "staff": [
-   {
-    "name": "Aks Raj",
-    "role": "Research Associate-I",
-    "project": "MeitY SwaYaan Project",
-    "joined": "2024",
-    "image": "images/research/5.jpg"
-   }
-  ],
+  "staff": [],
   "interns": [
    {
     "name": "Md. Kaif Nezami",
     "joined": "2026",
+    "image": "assets/images/cv-kaif.jpg",
     "role": "Project Intern",
-    "project": "MeitY SwaYaan Project"
+    "project": "MeitY SwaYaan Project",
+    "email": "mdkaif.ece24@bitsindri.ac.in",
+    "linkedin": "https://www.linkedin.com/in/md-kaif-nezami-029507313",
+    "cv": "cv.html?id=kaif"
    },
    {
     "name": "Vinay Singh",
@@ -843,13 +843,16 @@
     "project": "MeitY SwaYaan Project"
    }
   ],
-  "former": [
-   {
-    "name": "Sachin Maithani",
-    "joined": "2022",
-    "image": "images/research/10.jpg"
-   }
-  ]
+  "former": [],
+  "photos": {
+   "Prof. Ravi Kumar Gangwar": "assets/images/team/ravi.jpg",
+   "Prof. Jaisingh T": "assets/images/team/jaisingh.jpg",
+   "Prof. Jeevesh Kumar": "assets/images/team/jeevesh.jpg",
+   "Dr. Mohd Aijaz Siddiqui": "assets/images/team/aijaz.jpg",
+   "Nekkalapu Harichand": "assets/images/team/harichand.jpg",
+   "Jogesh Nammi": "assets/images/team/jogesh.jpg",
+   "Md. Kaif Nezami": "assets/images/team/kaif.jpg"
+  }
  },
  "faculty": [
   {
@@ -859,12 +862,20 @@
   {
    "name": "Prof. Jaisingh T",
    "role": "Co-Principal Investigator",
-   "project": "Associate Professor, Department of Electronics Engineering"
+   "project": "Associate Professor, Department of Electronics Engineering",
+   "image": "assets/images/cv-jaisingh.jpg",
+   "email": "jaisingh@iitism.ac.in",
+   "cv": "cv.html?id=jaisingh",
+   "linkedin": "https://in.linkedin.com/in/dr-jaisingh-thangaraj-2b315217"
   },
   {
    "name": "Prof. Jeevesh Kumar",
    "role": "Domain Expert",
-   "project": "Assistant Professor, Department of Electronics Engineering"
+   "project": "Assistant Professor, Department of Electronics Engineering",
+   "image": "assets/images/cv-jeevesh.jpg",
+   "email": "jeevesh@iitism.ac.in",
+   "linkedin": "https://www.linkedin.com/in/dr-jeevesh-kumar-727b1879",
+   "cv": "cv.html?id=jeevesh"
   }
  ]
 }

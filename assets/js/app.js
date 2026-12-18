@@ -511,9 +511,11 @@
       ["Interns", T.interns, "Intern", "intern"],
       ["Former Project Staff", T.former, "Project Staff", "past"],
     ];
+    // Team-page photos share one background; the originals stay on the Group and CV pages.
+    sections.forEach((sec) => { sec[1] = sec[1].map((m) => (T.photos[m.name] ? { ...m, image: T.photos[m.name] } : m)); });
     return pageHero("Drone Lab", "Project Team", "The team of the Drone Electronics Laboratory.") + `
     <section class="section"><div class="container">
-      ${sections.map(([title, arr, role, tone]) => `<div class="grp grp-${tone}">
+      ${sections.filter((x) => x[1].length).map(([title, arr, role, tone]) => `<div class="grp grp-${tone}">
         <div class="group-title"><h3>${title}</h3><span class="badge">${arr.length}</span></div>
         <div class="grid grid-4">${peopleCards(arr, role)}</div></div>`).join("")}
     </div></section>`;
