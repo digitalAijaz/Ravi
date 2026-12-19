@@ -516,7 +516,7 @@
     ];
     // Team-page photos share one background; the originals stay on the Group and CV pages.
     sections.forEach((sec) => { sec[1] = sec[1].map((m) => (T.photos[m.name] ? { ...m, image: T.photos[m.name] } : m)); });
-    return pageHero("Drone Lab", "Project Team", "The team of the Drone Electronics Laboratory.") + `
+    return pageHero("Drone Lab", "Project Team", "The team of the Drone Electronics Lab.") + `
     <section class="section"><div class="container">
       ${sections.filter((x) => x[1].length).map(([title, arr, role, tone]) => `<div class="grp grp-${tone}">
         <div class="group-title"><h3>${title}</h3><span class="badge">${arr.length}</span></div>
@@ -632,7 +632,7 @@
     const L = D.dronelab;
     const row = (x) => { const [m, side] = x.split(" | "); return `<li>${esc(m)}${side ? ` <span class="muted">· ${esc(side)}</span>` : ""}</li>`; };
     const box = (title, arr) => `<div class="card"><h3>${title}</h3><ul class="list-clean">${arr.map(row).join("")}</ul></div>`;
-    return pageHero("Drone Lab", "Drone Electronics Laboratory", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
+    return pageHero("Drone Lab", "Drone Electronics Lab", "Department of Electronics Engineering, IIT (ISM) Dhanbad") + `
     <section class="section"><div class="container">
       <div class="card"><div class="dl-intro"><img src="${esc(img("assets/images/dronelab/lab-logo.png"))}" alt="Drone Electronics Lab logo"><p style="margin:0;text-align:justify">${esc(L.intro)}</p></div>
         <div class="kv kv3">${L.facts.map(([k, v]) => `<div><span>${esc(k)}</span><b>${esc(v)}</b></div>`).join("")}</div></div>
@@ -699,7 +699,7 @@
   /* ---------- Drone Fleet & Facilities ---------- */
   function fleet() {
     const L = D.dronelab;
-    return pageHero("Drone Lab", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory.") + `
+    return pageHero("Drone Lab", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Lab.") + `
     <section class="section"><div class="container">
       <div class="group-title"><h3>Drone fleet</h3><span class="badge">${L.fleet.length}</span></div>
       <div class="grid grid-3">

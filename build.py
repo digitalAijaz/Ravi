@@ -29,11 +29,11 @@ PAGES = [
     ("activities.html", "activities", "Activities", "Invited talks, editorial roles, workshops organised and professional service."),
     ("awards.html", "awards", "Awards", "Awards, fellowships and honours."),
     ("gallery.html", "gallery", "Gallery", "Photos of the group's events, workshops and outreach."),
-    ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("team.html", "team", "Project Team", "Project team of the Drone Electronics Laboratory, IIT (ISM) Dhanbad."),
-    ("dronelab.html", "dronelab", "Drone Lab", "Drone Electronics Laboratory, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
+    ("bootcamps.html", "bootcamps", "Drone Bootcamps & Workshop", "Drone bootcamps and workshops conducted by the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("fleet.html", "fleet", "Drone Fleet & Facilities", "Drones and equipment of the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("uav.html", "uav", "UAV Systems", "Drone systems developed by the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("team.html", "team", "Project Team", "Project team of the Drone Electronics Lab, IIT (ISM) Dhanbad."),
+    ("dronelab.html", "dronelab", "Drone Lab", "Drone Electronics Lab, Department of Electronics Engineering, IIT (ISM) Dhanbad."),
 ]
 
 TEMPLATE = """<!doctype html>
