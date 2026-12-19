@@ -91,9 +91,12 @@
     ["home", "Home"],
     ["About", [["about", "Profile"], ["administration", "Administration"], ["teaching", "Teaching"], ["supervision", "Supervision"]]],
     ["Research", [["research", "Research Areas"], ["facilities", "Facilities"], ["publications", "Publications"]]],
-    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", [["dronelab", "Drone Electronics Lab"], ["uav", "UAV Systems"], ["bootcamps", "Drone Bootcamps & Workshop"], ["fleet", "Drone Fleet & Facilities"], ["team", "Project Team"]]],
+    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", DRONE_LAB_URL],
   ];
-  const pageUrl = (k) => (k === "home" ? "index.html" : k + ".html");
+  // Drone Electronics Lab has moved to its own website. Replace this URL with the
+  // actual address where the new Drone Lab site is hosted.
+  const DRONE_LAB_URL = "https://digitalaijaz.github.io/Ravi-DroneLab/";
+  const pageUrl = (k) => /^https?:/.test(k) ? k : (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
   const nav = document.getElementById("site-nav");
   const navLink = ([k, l]) => `<a href="${pageUrl(k)}"${k === PAGE ? ' class="active" aria-current="page"' : ""}>${l}</a>`;
@@ -876,3 +879,4 @@
   document.getElementById("app").innerHTML = view();
   if (mount) mount();
 })();
+
