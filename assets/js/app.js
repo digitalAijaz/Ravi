@@ -85,6 +85,9 @@
   };
 
   /* ---------- navigation ---------- */
+  // Drone Electronics Lab has moved to its own website. Replace this URL with the
+  // actual address where the new Drone Lab site is hosted.
+  const DRONE_LAB_URL = "https://digitalaijaz.github.io/Ravi-DroneLab/";
   // [page key, menu label] - each one is its own HTML file (index.html for home).
   // [page key, label] or [label, [[page key, label], ...]] for a drop-down
   const NAV = [
@@ -93,9 +96,6 @@
     ["Research", [["research", "Research Areas"], ["facilities", "Facilities"], ["publications", "Publications"]]],
     ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", DRONE_LAB_URL],
   ];
-  // Drone Electronics Lab has moved to its own website. Replace this URL with the
-  // actual address where the new Drone Lab site is hosted.
-  const DRONE_LAB_URL = "https://digitalaijaz.github.io/Ravi-DroneLab/";
   const pageUrl = (k) => /^https?:/.test(k) ? k : (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
   const nav = document.getElementById("site-nav");
