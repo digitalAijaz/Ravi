@@ -821,6 +821,46 @@
   {
    "name": "Hantek 6022BL PC Oscilloscope",
    "image": "assets/images/fleet/hantek6022bl.webp"
+  },
+  {
+   "name": "Here 3+ GPS Module",
+   "image": "assets/images/fleet/here3plus.webp"
+  },
+  {
+   "name": "Telemetry radio RFD900X",
+   "image": "assets/images/fleet/rfd900x.webp"
+  },
+  {
+   "name": "M8N GPS",
+   "image": "assets/images/fleet/m8n-gps.webp"
+  },
+  {
+   "name": "Raspberry Pi 4",
+   "image": "assets/images/fleet/raspberrypi4.webp"
+  },
+  {
+   "name": "NVIDIA Jetson Orin Nano",
+   "image": "assets/images/fleet/jetson-nano.webp"
+  },
+  {
+   "name": "Brahma Flight Controller",
+   "image": "assets/images/fleet/brahma-vishnu.webp"
+  },
+  {
+   "name": "FlySpark Flight Controller",
+   "image": "assets/images/fleet/flyspark.webp"
+  },
+  {
+   "name": "Pixhawk 2.4.8",
+   "image": "assets/images/fleet/pixhawk248.webp"
+  },
+  {
+   "name": "Cube Orange Pixhawk",
+   "image": "assets/images/fleet/cube.webp"
+  },
+  {
+   "name": "3-Axis Compass Module",
+   "image": "assets/images/fleet/gy271.webp"
   }
  ],
  "team": {
