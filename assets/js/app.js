@@ -94,7 +94,7 @@
     ["home", "Home"],
     ["About", [["about", "Profile"], ["administration", "Administration"], ["teaching", "Teaching"], ["supervision", "Supervision"]]],
     ["Research", [["research", "Research Areas"], ["facilities", "Facilities"], ["publications", "Publications"]]],
-    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], ["Drone Lab", DRONE_LAB_URL],
+    ["projects", "Projects"], ["group", "Group"], ["activities", "Activities"], ["awards", "Awards"], ["gallery", "Gallery"], [DRONE_LAB_URL, "Drone Lab"],
   ];
   const pageUrl = (k) => /^https?:/.test(k) ? k : (k === "home" ? "index.html" : k + ".html");
   const PAGE = document.body.dataset.page || "home";
