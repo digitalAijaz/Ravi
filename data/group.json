@@ -79,9 +79,28 @@
     "email": "mdkaif.ece24@bitsindri.ac.in",
     "linkedin": "https://www.linkedin.com/in/md-kaif-nezami-029507313",
     "cv": "cv.html?id=kaif"
+   },
+   {
+    "name": "Vinay Singh",
+    "joined": "2026",
+    "image": "assets/images/cv-vinay.jpg",
+    "role": "Project Intern",
+    "project": "MeitY SwaYaan Project",
+    "email": "vinaysingh45745@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vinay-singh-4a58a4280/",
+    "cv": "cv.html?id=vinay"
    }
   ],
   "alumni": [
+   {
+    "name": "Dr. Reena Kumari",
+    "joined": "2013",
+    "image": "assets/images/cv-reena.jpg",
+    "role": "Ph.D.",
+    "email": "reena.ece@mnit.ac.in",
+    "linkedin": "https://www.linkedin.com/in/dr-reena-kumari-317b862aa/",
+    "cv": "cv.html?id=reena"
+   },
    {
     "name": "Dr. Gourab Das",
     "joined": "2014",

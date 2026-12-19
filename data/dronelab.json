@@ -839,8 +839,12 @@
    {
     "name": "Vinay Singh",
     "joined": "2026",
+    "image": "assets/images/cv-vinay.jpg",
     "role": "Project Intern",
-    "project": "MeitY SwaYaan Project"
+    "project": "MeitY SwaYaan Project",
+    "email": "vinaysingh45745@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/vinay-singh-4a58a4280/",
+    "cv": "cv.html?id=vinay"
    }
   ],
   "former": [],
@@ -851,7 +855,8 @@
    "Dr. Mohd Aijaz Siddiqui": "assets/images/team/aijaz.jpg",
    "Nekkalapu Harichand": "assets/images/team/harichand.jpg",
    "Jogesh Nammi": "assets/images/team/jogesh.jpg",
-   "Md. Kaif Nezami": "assets/images/team/kaif.jpg"
+   "Md. Kaif Nezami": "assets/images/team/kaif.jpg",
+   "Vinay Singh": "assets/images/team/vinay.jpg"
   }
  },
  "faculty": [
