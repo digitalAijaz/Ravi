@@ -797,20 +797,32 @@
   }
 
   /* ---------- footer ---------- */
+  const quickLinks = [
+    ["#home", "Home"], ["#about", "About"], ["#research", "Research"],
+    ["#projects", "Projects"], ["#group", "Group"], ["#activities", "Activities"],
+    ["#awards", "Awards"], ["#gallery", "Gallery"], [DRONE_LAB_URL, "Drone Lab"],
+  ];
   document.getElementById("footer").innerHTML = `
     <div class="container">
       <div class="footer-grid">
-        <div><h4>${esc(P.name)}</h4><p>${esc(P.designation)}</p><p style="margin:0">${esc(P.address)}</p></div>
-        <div><h4>Contact</h4><ul>${P.emails.map((e) => `<li><a href="mailto:${esc(e)}">${esc(e)}</a></li>`).join("")}</ul></div>
-        <div><h4>Profiles</h4><ul>
-          <li><a href="${esc(P.links.google_scholar)}" target="_blank" rel="noopener">Google Scholar</a></li>
-          <li><a href="${esc(P.links.scopus)}" target="_blank" rel="noopener">Scopus</a></li>
-          <li><a href="${esc(P.links.irins)}" target="_blank" rel="noopener">IRINS</a></li>
-          <li><a href="${esc(P.links.linkedin)}" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="${esc(P.links.cv_pdf)}" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a></li>
-        </ul></div>
+        <div>
+          <h4>${esc(P.name)}</h4>
+          <p>${esc(P.designation)}</p>
+          <p class="muted" style="color:#9a98b0">${esc(P.address)}</p>
+        </div>
+        <div class="footer-links-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-quick-links">${quickLinks.map(([href, label]) => {
+            const ext = href.startsWith("http");
+            return `<li><a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(label)}</a></li>`;
+          }).join("")}</ul>
+        </div>
       </div>
-      <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${esc(P.name)}</span><span>Department of Electronics Engineering, IIT (ISM) Dhanbad</span><span>Created by Dr. Mohd Aijaz Siddiqui</span></div>
+      <div class="footer-bottom">
+        <span class="fb-copy">© ${new Date().getFullYear()} ${esc(P.name)}</span>
+        <span class="fb-dept">Department of Electronics Engineering, IIT (ISM) Dhanbad</span>
+        <span class="fb-credit">Created by Dr. Mohd Aijaz Siddiqui</span>
+      </div>
     </div>`;
 
   /* ---------- lightbox ---------- */
