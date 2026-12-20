@@ -809,8 +809,14 @@
       <div class="footer-grid">
         <div>
           <h4>${esc(P.name)}</h4>
-          <p>${esc(P.designation)}</p>
-          <p class="muted" style="color:#a39cc0">${esc(P.address)}</p>
+          <p>
+            Professor<br>
+            PI, RF & Microwave Research Group<br>
+            PI, Drone Electronics Lab<br>
+            Department of Electronics Engineering<br>
+            Indian Institute of Technology (Indian School of Mines) Dhanbad<br>
+            Dhanbad - 826004, Jharkhand, India
+          </p>
         </div>
         <div class="footer-links-col">
           <h4>Quick Links</h4>
