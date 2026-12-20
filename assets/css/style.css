@@ -459,9 +459,9 @@ td .s { color: var(--muted); font-size: .86rem; }
 .site-footer li { margin-bottom: 8px; }
 .footer-quick-links-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
 .footer-bottom { border-top: 1px solid rgba(255,255,255,.08); margin-top: 40px; padding-top: 20px; font-size: .84rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; }
-.footer-bottom .fb-copy, .footer-bottom .fb-copy a { color: #f0c46c; }
+.footer-bottom .fb-copy, .footer-bottom .fb-copy a { color: #87ceeb; }
 .footer-bottom .fb-dept { color: #8ee6c8; }
-.footer-bottom .fb-credit, .footer-bottom .fb-credit a { color: #ffb59f; }
+.footer-bottom .fb-credit, .footer-bottom .fb-credit a { color: #fff59d; }
 .footer-bottom a { text-decoration: none; }
 .footer-bottom a:hover { text-decoration: underline; text-underline-offset: 3px; filter: brightness(1.1); }
 @media (max-width: 760px) {
