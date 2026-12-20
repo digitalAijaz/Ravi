@@ -806,11 +806,10 @@
   /* ---------- footer ---------- */
   const quickLinks = [
     ["#home", "Home"], ["#research", "Research"], ["#group", "Group"],
-    ["#awards", "Awards"],
+    ["#awards", "Awards"], [DRONE_LAB_URL, "Drone Electronics Lab"],
   ];
   const quickLinks2 = [
     ["#about", "About"], ["#projects", "Projects"], ["#activities", "Activities"], ["#gallery", "Gallery"],
-    [DRONE_LAB_URL, "Drone Electronics Lab"],
   ];
   document.getElementById("footer").innerHTML = `
     <div class="container">
@@ -831,7 +830,8 @@
           <div class="footer-quick-links-split">
             <ul class="footer-quick-links">${quickLinks.map(([href, label]) => {
               const ext = href.startsWith("http");
-              return `<li><a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(label)}</a></li>`;
+              const cls = label === "Drone Electronics Lab" ? ' class="ql-last-mobile"' : "";
+              return `<li${cls}><a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(label)}</a></li>`;
             }).join("")}</ul>
             <ul class="footer-quick-links">${quickLinks2.map(([href, label]) => {
               const ext = href.startsWith("http");
