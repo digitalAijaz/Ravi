@@ -841,7 +841,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span class="fb-copy"><a href="${esc(P.links.linkedin)}" target="_blank" rel="noopener">© ${new Date().getFullYear()} ${esc(P.name)}</a></span>
+        <span class="fb-copy"><a href="${esc(P.links.linkedin)}" target="_blank" rel="noopener">© ${esc(P.name)} (${new Date().getFullYear()})</a></span>
         <span class="fb-dept">Department of Electronics Engineering, IIT (ISM) Dhanbad</span>
         <span class="fb-credit"><a href="https://www.linkedin.com/in/eraijaz/" target="_blank" rel="noopener">Created by Dr. Mohd Aijaz Siddiqui</a></span>
       </div>
