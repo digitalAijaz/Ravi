@@ -99,7 +99,8 @@
         "role": "Ph.D.",
         "email": "reena.ece@mnit.ac.in",
         "linkedin": "https://www.linkedin.com/in/dr-reena-kumari-317b862aa/",
-        "cv": "cv.html?id=reena"
+        "cv": "cv.html?id=reena",
+        "current_position": "Assistant Professor, MNIT Jaipur"
       },
       {
         "name": "Dr. Gourab Das",
@@ -108,7 +109,8 @@
         "role": "Ph.D.",
         "email": "gourabdas@pec.edu.in",
         "linkedin": "https://www.linkedin.com/in/gourab-das-22126966/",
-        "cv": "cv.html?id=gourab"
+        "cv": "cv.html?id=gourab",
+        "current_position": "Assistant Professor, PEC Chandigarh"
       },
       {
         "name": "Dr. Anand Sharma",
@@ -116,7 +118,8 @@
         "image": "assets/images/cv-anand.jpg",
         "role": "Ph.D.",
         "email": "anandsharma@mnnit.ac.in",
-        "cv": "cv.html?id=anand"
+        "cv": "cv.html?id=anand",
+        "current_position": "Assistant Professor, MNNIT Allahabad"
       },
       {
         "name": "Dr. Nikesh Kumar Sahu",
@@ -124,7 +127,8 @@
         "image": "assets/images/cv-nikesh.jpg",
         "role": "Ph.D.",
         "email": "nikesh.sahu100@gmail.com",
-        "cv": "cv.html?id=nikesh"
+        "cv": "cv.html?id=nikesh",
+        "current_position": "Lead - RF Design (Kavveri Defence & Wireless Technologies Ltd)"
       },
       {
         "name": "Dr. Amit Pandey",
@@ -133,7 +137,8 @@
         "role": "Ph.D.",
         "email": "amitpandeynitn@gmail.com",
         "linkedin": "https://www.linkedin.com/in/amit-pandey-487a6a195/",
-        "cv": "cv.html?id=amit"
+        "cv": "cv.html?id=amit",
+        "current_position": "Postdoctoral Researcher, Link?ping University, Sweden"
       },
       {
         "name": "Rishi Kashyap",
@@ -142,7 +147,8 @@
         "role": "M.Tech.",
         "email": "rishikashyapbcas@gmail.com",
         "linkedin": "https://www.linkedin.com/in/rishi-k-63489616a",
-        "cv": "cv.html?id=rishi"
+        "cv": "cv.html?id=rishi",
+        "current_position": "Senior Lead Engineer, Qualcomm"
       },
       {
         "name": "Ravi Kumar Agrahari",
@@ -150,7 +156,8 @@
         "image": "assets/images/cv-agrahari.jpg",
         "role": "M.Tech.",
         "email": "raviagrahari0307@gmail.com",
-        "cv": "cv.html?id=agrahari"
+        "cv": "cv.html?id=agrahari",
+        "current_position": "Assistant Director, Ministry of Defence, GoI"
       },
       {
         "name": "Milind Yadav",
@@ -159,7 +166,8 @@
         "role": "M.Tech.",
         "email": "milindy007@gmail.com",
         "linkedin": "https://www.linkedin.com/in/milind-yadav-17b446169",
-        "cv": "cv.html?id=milind"
+        "cv": "cv.html?id=milind",
+        "current_position": "Senior Engineer, Qualcomm"
       },
       {
         "name": "Sushmita Kumari",
@@ -168,7 +176,8 @@
         "role": "M.Tech.",
         "email": "sushmitak6140@gmail.com",
         "linkedin": "",
-        "cv": "cv.html?id=sushmita"
+        "cv": "cv.html?id=sushmita",
+        "current_position": "Deputy Engineer, BEL, Bengaluru"
       },
       {
         "name": "Ishu Kumar",
@@ -177,7 +186,8 @@
         "role": "M.Tech.",
         "email": "ishukumar174@gmail.com",
         "linkedin": "https://www.linkedin.com/in/ishu-kumar-b2096b217",
-        "cv": "cv.html?id=ishu"
+        "cv": "cv.html?id=ishu",
+        "current_position": "Project Engineer, HAL, Kanpur"
       },
       {
         "name": "Muhammed Danish M P",
@@ -186,7 +196,8 @@
         "role": "M.Tech.",
         "email": "muhammeddanishmp308038@gmail.com",
         "linkedin": "https://www.linkedin.com/in/muhammed-danish-mp-64485a212",
-        "cv": "cv.html?id=danish"
+        "cv": "cv.html?id=danish",
+        "current_position": "RF Software Engineer, Qualcomm"
       }
     ],
     "former_project_staff": []
