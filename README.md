@@ -1,4 +1,4 @@
-# Backup: people.iitism.ac.in/~ravi (Dr. Ravi Kumar Gangwar)
+# Backup: people.iitism.ac.in/~ravi (Prof. Ravi Kumar Gangwar)
 Backed up 2026-11-25. All 15 pages of the site are covered. Data is in `data/*.json`.
 
 | File | Contents |
