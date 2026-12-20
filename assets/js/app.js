@@ -799,10 +799,11 @@
   /* ---------- footer ---------- */
   const quickLinks = [
     ["#home", "Home"], ["#research", "Research"], ["#group", "Group"],
-    ["#awards", "Awards"], [DRONE_LAB_URL, "Drone Lab"],
+    ["#awards", "Awards"],
   ];
   const quickLinks2 = [
     ["#about", "About"], ["#projects", "Projects"], ["#activities", "Activities"], ["#gallery", "Gallery"],
+    [DRONE_LAB_URL, "Drone Electronics Lab"],
   ];
   document.getElementById("footer").innerHTML = `
     <div class="container">
