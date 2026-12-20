@@ -162,6 +162,15 @@
         "cv": "cv.html?id=milind"
       },
       {
+        "name": "Sushmita Kumari",
+        "joined": "2023",
+        "image": "assets/images/cv-sushmita.jpeg",
+        "role": "M.Tech.",
+        "email": "sushmitak6140@gmail.com",
+        "linkedin": "",
+        "cv": "cv.html?id=sushmita"
+      },
+      {
         "name": "Ishu Kumar",
         "joined": "2024",
         "image": "assets/images/cv-ishu.jpg",
@@ -178,15 +187,6 @@
         "email": "muhammeddanishmp308038@gmail.com",
         "linkedin": "https://www.linkedin.com/in/muhammed-danish-mp-64485a212",
         "cv": "cv.html?id=danish"
-      },
-      {
-        "name": "Sushmita Kumari",
-        "joined": "2023",
-        "image": "assets/images/cv-sushmita.jpeg",
-        "role": "M.Tech.",
-        "email": "sushmitak6140@gmail.com",
-        "linkedin": "",
-        "cv": "cv.html?id=sushmita"
       }
     ],
     "former_project_staff": []
