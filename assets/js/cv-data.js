@@ -126,6 +126,24 @@ window.CV_DATA = {
     skills: "CST Studio Suite, HFSS, MATLAB, Keysight ADS, LT Spice, Python, STM32, Arduino",
   },
 
+  sushmita: {
+    photo: "assets/images/cv-sushmita.jpeg",
+    name: "Sushmita Kumari",
+    role: "Alumni",
+    current_position: "Deputy Engineer, BEL, Bengaluru",
+    joined: "2023",
+    email: "sushmitak6140@gmail.com",
+    orcid: "",
+    scholar: "",
+    linkedin: "",
+    summary: "",
+    interests: "",
+    thesis: "SIW based self multiplication antenna array for IoV application | 2025",
+    education: "M.Tech., Electronics and Communication Engineering, IIT (ISM) Dhanbad | 2025",
+    experience: "Deputy Engineer, BEL, Bengaluru | 2025-present",
+    skills: "HFSS, MATLAB",
+  },
+
   zeeshan: {
     photo: "assets/images/cv-zeeshan.jpg",
     name: "Zeeshan Alam",
