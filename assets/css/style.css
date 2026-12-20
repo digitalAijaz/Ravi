@@ -448,14 +448,8 @@ td .s { color: var(--muted); font-size: .86rem; }
 .site-footer a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
 .site-footer ul { list-style: none; margin: 0; padding: 0; }
 .site-footer li { margin-bottom: 8px; }
-.footer-quick-links { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 28px; }
-.footer-quick-links li { margin-bottom: 0; }
-.footer-bottom { border-top: 1px solid rgba(255,255,255,.08); margin-top: 40px; padding-top: 20px; font-size: .84rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px 20px; }
-.footer-bottom .fb-copy { color: #f0c46c; }
-.footer-bottom .fb-dept { color: #8ee6c8; }
-.footer-bottom .fb-credit { color: #ffb59f; }
-@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } .footer-quick-links { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 420px) { .footer-quick-links { grid-template-columns: 1fr; } }
+.footer-quick-links-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
+@media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } .footer-quick-links-split { grid-template-columns: 1fr; } }
 
 .empty { text-align: center; color: var(--muted); padding: 48px 16px; border: 1px dashed var(--line); border-radius: var(--radius); }
 .muted { color: var(--muted); }

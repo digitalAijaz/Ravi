@@ -798,9 +798,11 @@
 
   /* ---------- footer ---------- */
   const quickLinks = [
-    ["#home", "Home"], ["#about", "About"], ["#research", "Research"],
-    ["#projects", "Projects"], ["#group", "Group"], ["#activities", "Activities"],
-    ["#awards", "Awards"], ["#gallery", "Gallery"], [DRONE_LAB_URL, "Drone Lab"],
+    ["#home", "Home"], ["#research", "Research"], ["#group", "Group"],
+    ["#awards", "Awards"], [DRONE_LAB_URL, "Drone Lab"],
+  ];
+  const quickLinks2 = [
+    ["#about", "About"], ["#projects", "Projects"], ["#activities", "Activities"], ["#gallery", "Gallery"],
   ];
   document.getElementById("footer").innerHTML = `
     <div class="container">
@@ -808,20 +810,21 @@
         <div>
           <h4>${esc(P.name)}</h4>
           <p>${esc(P.designation)}</p>
-          <p class="muted" style="color:#9a98b0">${esc(P.address)}</p>
+          <p class="muted" style="color:#a39cc0">${esc(P.address)}</p>
         </div>
         <div class="footer-links-col">
           <h4>Quick Links</h4>
-          <ul class="footer-quick-links">${quickLinks.map(([href, label]) => {
-            const ext = href.startsWith("http");
-            return `<li><a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(label)}</a></li>`;
-          }).join("")}</ul>
+          <div class="footer-quick-links-split">
+            <ul class="footer-quick-links">${quickLinks.map(([href, label]) => {
+              const ext = href.startsWith("http");
+              return `<li><a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(label)}</a></li>`;
+            }).join("")}</ul>
+            <ul class="footer-quick-links">${quickLinks2.map(([href, label]) => {
+              const ext = href.startsWith("http");
+              return `<li><a href="${esc(href)}"${ext ? ' target="_blank" rel="noopener"' : ""}>${esc(label)}</a></li>`;
+            }).join("")}</ul>
+          </div>
         </div>
-      </div>
-      <div class="footer-bottom">
-        <span class="fb-copy">© ${new Date().getFullYear()} ${esc(P.name)}</span>
-        <span class="fb-dept">Department of Electronics Engineering, IIT (ISM) Dhanbad</span>
-        <span class="fb-credit">Created by Dr. Mohd Aijaz Siddiqui</span>
       </div>
     </div>`;
 
