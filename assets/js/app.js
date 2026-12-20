@@ -115,6 +115,13 @@
     const open = nav.classList.toggle("open");
     toggle.setAttribute("aria-expanded", open);
   });
+  nav.addEventListener("click", (e) => {
+    const link = e.target.closest("a");
+    if (!link) return;
+    nav.classList.remove("open");
+    toggle.setAttribute("aria-expanded", "false");
+    nav.querySelectorAll(".nav-dd.open").forEach((d) => { d.classList.remove("open"); d.querySelector(".nav-dd-btn")?.setAttribute("aria-expanded", "false"); });
+  });
 
   /* ---------- dark / light theme ---------- */
   const themeBtn = document.querySelector(".theme-toggle");
