@@ -35,6 +35,15 @@
         "email": "26DP0152@iitism.ac.in",
         "linkedin": "https://www.linkedin.com/in/deepak-a-g-1b544076",
         "cv": "cv.html?id=deepak"
+      },
+      {
+        "name": "Motru Sanjay Vardhan",
+        "joined": "2025",
+        "image": "assets/images/cv-sanjay.jpg",
+        "role": "M.Tech Student",
+        "email": "sanjaymotru@gmail.com",
+        "linkedin": "https://www.linkedin.com/in/sanjay-vardhan-781702244",
+        "cv": "cv.html?id=sanjay"
       }
     ],
     "project_staff": [
